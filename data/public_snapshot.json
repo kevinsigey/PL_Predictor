@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:55:36.341349+00:00",
+  "generated_at": "2026-12-04T19:44:57.175799+00:00",
   "model_fingerprint": "38d8e310d6f6316d0951a40c95e0f4ed51eebba2ee04dd34a0c17d27ad09a9ad",
   "calibration": {
     "model": {
@@ -5510,9 +5510,31 @@
           "made_before_kickoff": true,
           "has_live_odds": false,
           "value_bet_flags": [],
-          "home_player_events": [],
-          "away_player_events": [],
-          "player_events_pending": true
+          "home_player_events": [
+            {
+              "name": "Bergvall",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "name": "Marmoush",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "away_player_events": [
+            {
+              "name": "Muniz",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "name": "Robinson",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "player_events_pending": false
         },
         {
           "event_id": "Q01Y-Amcu-10MX",
@@ -5696,9 +5718,31 @@
           "made_before_kickoff": true,
           "has_live_odds": false,
           "value_bet_flags": [],
-          "home_player_events": [],
-          "away_player_events": [],
-          "player_events_pending": true
+          "home_player_events": [
+            {
+              "name": "Bergvall",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "name": "Marmoush",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "away_player_events": [
+            {
+              "name": "Muniz",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "name": "Robinson",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "player_events_pending": false
         }
       ],
       "is_current": false,
@@ -10865,7 +10909,7 @@
       "away_2plus_prob": 0.5337505545054239,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -11080,7 +11124,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -11334,7 +11378,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -21226,7 +21270,7 @@
       "away_2plus_prob": 0.2562362600657897,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -21403,7 +21447,7 @@
       "away_2plus_prob": 0.6638200100923939,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -21616,7 +21660,7 @@
       "away_2plus_prob": 0.35151243990489045,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -61439,7 +61483,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -64292,7 +64336,7 @@
       "away_2plus_prob": 0.22551554439366484,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -68054,7 +68098,7 @@
       "away_2plus_prob": 0.31716775842961,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -75739,7 +75783,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -75984,7 +76028,7 @@
       "away_2plus_prob": 0.29506161371340167,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -76495,7 +76539,7 @@
       "away_2plus_prob": 0.5843703570063591,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -77029,7 +77073,7 @@
       "away_2plus_prob": 0.27783599003731774,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -77242,7 +77286,7 @@
       "away_2plus_prob": 0.3523985579894038,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -77455,7 +77499,7 @@
       "away_2plus_prob": 0.5581948994949464,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -77668,7 +77712,7 @@
       "away_2plus_prob": 0.5230362087438014,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -77845,7 +77889,7 @@
       "away_2plus_prob": 0.5123854421759466,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -78394,7 +78438,7 @@
       "away_2plus_prob": 0.24650174565348543,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -79347,7 +79391,7 @@
       "away_2plus_prob": 0.3614091111256681,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -79542,7 +79586,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -80105,7 +80149,7 @@
         "btts_no"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "btts_no",
@@ -80371,7 +80415,7 @@
       "away_2plus_prob": 0.5154244211871964,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -80563,7 +80607,7 @@
       "away_2plus_prob": 0.27525485259372906,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -80776,7 +80820,7 @@
       "away_2plus_prob": 0.39647470683398367,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -80989,7 +81033,7 @@
       "away_2plus_prob": 0.5815072399102114,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -81202,7 +81246,7 @@
       "away_2plus_prob": 0.4683220651717149,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -81415,7 +81459,7 @@
       "away_2plus_prob": 0.35737173827985036,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -95119,7 +95163,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -95385,7 +95429,7 @@
       "away_2plus_prob": 0.4262853432005136,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -95614,7 +95658,7 @@
       "away_2plus_prob": 0.37443286791837305,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -96156,7 +96200,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -96394,7 +96438,7 @@
         "under_2_5"
       ],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "under_2_5",
@@ -96611,7 +96655,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -96843,7 +96887,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -97043,7 +97087,7 @@
       "away_2plus_prob": 0.26727239639509043,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -97275,7 +97319,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "btts_yes",
@@ -97505,7 +97549,7 @@
       "away_2plus_prob": 0.4393140619400365,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -97718,7 +97762,7 @@
       "away_2plus_prob": 0.6913133289163377,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -97931,7 +97975,7 @@
       "away_2plus_prob": 0.3983449543867861,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -98450,7 +98494,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -98704,7 +98748,7 @@
         "btts_yes"
       ],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "btts_yes",
@@ -98955,7 +98999,7 @@
       "away_2plus_prob": 0.40894243111110856,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -99168,7 +99212,7 @@
       "away_2plus_prob": 0.3562530821539925,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -99381,7 +99425,7 @@
       "away_2plus_prob": 0.30257546782063777,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -99898,7 +99942,7 @@
       "away_2plus_prob": 0.39832529217117124,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -100736,7 +100780,7 @@
       "away_2plus_prob": 0.33224102480599715,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -101370,7 +101414,7 @@
       "away_2plus_prob": 0.5626247836614143,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -101547,7 +101591,7 @@
       "away_2plus_prob": 0.3179034856466289,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -101760,7 +101804,7 @@
       "away_2plus_prob": 0.2889865980932543,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -102260,7 +102304,7 @@
       "away_2plus_prob": 0.2759945084363564,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -102492,7 +102536,7 @@
         "btts_no"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-04T16:49:15.219346Z",
+      "odds_fetched_at": "2026-12-04T19:39:41.232273Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "btts_no",
@@ -117726,16 +117770,16 @@
           "player_id": 289,
           "name": "Crooks",
           "position": "MID",
-          "anytime_goal_prob": 0.061722040739505046,
+          "anytime_goal_prob": 0.0466581988298419,
           "anytime_goal_prob_pre_availability": 0.061722040739505046,
-          "anytime_assist_prob": 0.08497680084856207,
-          "anytime_goal_contribution_prob": 0.14145390002417935,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.0644347574098918,
+          "anytime_goal_contribution_prob": 0.10808654651695027,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
           "confidence": "position_avg",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 55.73023529411765,
+          "expected_minutes": 41.797676470588236,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -117747,21 +117791,21 @@
           "player_id": 586,
           "name": "Mendy",
           "position": "DEF",
-          "anytime_goal_prob": 0.05996639880882393,
+          "anytime_goal_prob": 0.04532064022717264,
           "anytime_goal_prob_pre_availability": 0.05996639880882393,
-          "anytime_assist_prob": 0.04143076261970924,
-          "anytime_goal_contribution_prob": 0.09891270779432593,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.03123683911292996,
+          "anytime_goal_contribution_prob": 0.07514180579283136,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
           "confidence": "current",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 70.67613941018767,
+          "expected_minutes": 53.00710455764076,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
-          "expected_shots": 0.07445983314366725,
-          "expected_shots_on_target": 0.07445983314366725,
-          "anytime_shot_on_target_prob": 0.07175524201597505,
+          "expected_shots": 0.055844874857750436,
+          "expected_shots_on_target": 0.055844874857750436,
+          "anytime_shot_on_target_prob": 0.054314175839421,
           "expected_saves": 0.0
         }
       ]
@@ -184567,42 +184611,21 @@
           "player_id": 289,
           "name": "Crooks",
           "position": "MID",
-          "anytime_goal_prob": 0.09023998603628225,
+          "anytime_goal_prob": 0.06847367305103502,
           "anytime_goal_prob_pre_availability": 0.09023998603628225,
-          "anytime_assist_prob": 0.10837230196874348,
-          "anytime_goal_contribution_prob": 0.18883277298864654,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.08243325886106412,
+          "anytime_goal_contribution_prob": 0.14526242389631527,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
           "confidence": "position_avg",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 55.73023529411765,
+          "expected_minutes": 41.797676470588236,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
-          "player_id": 586,
-          "name": "Mendy",
-          "position": "DEF",
-          "anytime_goal_prob": 0.07887016321035412,
-          "anytime_goal_prob_pre_availability": 0.07887016321035412,
-          "anytime_assist_prob": 0.056129284378974686,
-          "anytime_goal_contribution_prob": 0.13057252176947864,
-          "status": "a",
-          "news": "",
-          "confidence": "current",
-          "predicted_starter": true,
-          "confirmed_starter": false,
-          "expected_minutes": 70.67613941018767,
-          "is_penalty_taker": false,
-          "is_set_piece_taker": false,
-          "expected_shots": 0.07484911356632211,
-          "expected_shots_on_target": 0.07484911356632211,
-          "anytime_shot_on_target_prob": 0.0721165192040597,
           "expected_saves": 0.0
         },
         {
@@ -184624,6 +184647,27 @@
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
+          "player_id": 586,
+          "name": "Mendy",
+          "position": "DEF",
+          "anytime_goal_prob": 0.05975585546442508,
+          "anytime_goal_prob_pre_availability": 0.07887016321035412,
+          "anytime_assist_prob": 0.04239945633857045,
+          "anytime_goal_contribution_prob": 0.09962169601825765,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
+          "confidence": "current",
+          "predicted_starter": true,
+          "confirmed_starter": false,
+          "expected_minutes": 53.00710455764076,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.05613683517474158,
+          "expected_shots_on_target": 0.05613683517474158,
+          "anytime_shot_on_target_prob": 0.054590238270818436,
           "expected_saves": 0.0
         }
       ],
@@ -201768,16 +201812,16 @@
           "player_id": 289,
           "name": "Crooks",
           "position": "MID",
-          "anytime_goal_prob": 0.04582379881222509,
+          "anytime_goal_prob": 0.034568565812385876,
           "anytime_goal_prob_pre_availability": 0.04582379881222509,
-          "anytime_assist_prob": 0.06329315429685844,
-          "anytime_goal_contribution_prob": 0.10621662034039314,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.047855702674131195,
+          "anytime_goal_contribution_prob": 0.0807699654791284,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
           "confidence": "position_avg",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 55.73023529411765,
+          "expected_minutes": 41.797676470588236,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -201789,21 +201833,21 @@
           "player_id": 586,
           "name": "Mendy",
           "position": "DEF",
-          "anytime_goal_prob": 0.044509597687420355,
+          "anytime_goal_prob": 0.03357146006563483,
           "anytime_goal_prob_pre_availability": 0.044509597687420355,
-          "anytime_assist_prob": 0.03067377585597575,
-          "anytime_goal_contribution_prob": 0.0738180961204925,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.023094686646848772,
+          "anytime_goal_contribution_prob": 0.055890824361990554,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
           "confidence": "current",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 70.67613941018767,
+          "expected_minutes": 53.00710455764076,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
-          "expected_shots": 0.05482239051493743,
-          "expected_shots_on_target": 0.05482239051493743,
-          "anytime_shot_on_target_prob": 0.05334673237738674,
+          "expected_shots": 0.041116792886203075,
+          "expected_shots_on_target": 0.041116792886203075,
+          "anytime_shot_on_target_prob": 0.04028296472049209,
           "expected_saves": 0.0
         }
       ]
@@ -229917,16 +229961,16 @@
           "player_id": 289,
           "name": "Crooks",
           "position": "MID",
-          "anytime_goal_prob": 0.05289722969254329,
+          "anytime_goal_prob": 0.039941205652987755,
           "anytime_goal_prob_pre_availability": 0.05289722969254329,
-          "anytime_assist_prob": 0.07295834074072716,
-          "anytime_goal_contribution_prob": 0.12199627632512133,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.05523360293228252,
+          "anytime_goal_contribution_prob": 0.0929687118915965,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
           "confidence": "position_avg",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 55.73023529411765,
+          "expected_minutes": 41.797676470588236,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -229938,21 +229982,21 @@
           "player_id": 586,
           "name": "Mendy",
           "position": "DEF",
-          "anytime_goal_prob": 0.0513856824511445,
+          "anytime_goal_prob": 0.038792266258873775,
           "anytime_goal_prob_pre_availability": 0.0513856824511445,
-          "anytime_assist_prob": 0.03545227225729641,
-          "anytime_goal_contribution_prob": 0.08501621550405591,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.026708811260160337,
+          "anytime_goal_contribution_prob": 0.06446498220117192,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
           "confidence": "current",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 70.67613941018767,
+          "expected_minutes": 53.00710455764076,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
-          "expected_shots": 0.06351874536143484,
-          "expected_shots_on_target": 0.06351874536143484,
-          "anytime_shot_on_target_prob": 0.061543472571016,
+          "expected_shots": 0.04763905902107613,
+          "expected_shots_on_target": 0.04763905902107613,
+          "anytime_shot_on_target_prob": 0.04652212578650383,
           "expected_saves": 0.0
         }
       ]
@@ -230752,42 +230796,21 @@
           "player_id": 289,
           "name": "Crooks",
           "position": "MID",
-          "anytime_goal_prob": 0.09190661508539077,
+          "anytime_goal_prob": 0.06975384413837915,
           "anytime_goal_prob_pre_availability": 0.09190661508539077,
-          "anytime_assist_prob": 0.11035303353185166,
-          "anytime_goal_contribution_prob": 0.19211747484092534,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.08396244970747424,
+          "anytime_goal_contribution_prob": 0.14785959021548167,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
           "confidence": "position_avg",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 55.73023529411765,
+          "expected_minutes": 41.797676470588236,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
-          "player_id": 586,
-          "name": "Mendy",
-          "position": "DEF",
-          "anytime_goal_prob": 0.08033618916647989,
-          "anytime_goal_prob_pre_availability": 0.08033618916647989,
-          "anytime_assist_prob": 0.05718580664406714,
-          "anytime_goal_contribution_prob": 0.13292790603035154,
-          "status": "a",
-          "news": "",
-          "confidence": "current",
-          "predicted_starter": true,
-          "confirmed_starter": false,
-          "expected_minutes": 70.67613941018767,
-          "is_penalty_taker": false,
-          "is_set_piece_taker": false,
-          "expected_shots": 0.07630029967738643,
-          "expected_shots_on_target": 0.07630029967738643,
-          "anytime_shot_on_target_prob": 0.07346207426253226,
           "expected_saves": 0.0
         },
         {
@@ -230809,6 +230832,27 @@
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
+          "player_id": 586,
+          "name": "Mendy",
+          "position": "DEF",
+          "anytime_goal_prob": 0.06087841442145714,
+          "anytime_goal_prob_pre_availability": 0.08033618916647989,
+          "anytime_assist_prob": 0.04320348694174303,
+          "anytime_goal_contribution_prob": 0.1014517415807088,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
+          "confidence": "current",
+          "predicted_starter": true,
+          "confirmed_starter": false,
+          "expected_minutes": 53.00710455764076,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.05722522475803982,
+          "expected_shots_on_target": 0.05722522475803982,
+          "anytime_shot_on_target_prob": 0.055618652648164235,
           "expected_saves": 0.0
         }
       ],
@@ -235429,42 +235473,21 @@
           "player_id": 289,
           "name": "Crooks",
           "position": "MID",
-          "anytime_goal_prob": 0.08713994888653376,
+          "anytime_goal_prob": 0.06609403070156994,
           "anytime_goal_prob_pre_availability": 0.08713994888653376,
-          "anytime_assist_prob": 0.1046859597957781,
-          "anytime_goal_contribution_prob": 0.18270357949657,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.07958953838512572,
+          "anytime_goal_contribution_prob": 0.14042317569314544,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
           "confidence": "position_avg",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 55.73023529411765,
+          "expected_minutes": 41.797676470588236,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
-          "player_id": 586,
-          "name": "Mendy",
-          "position": "DEF",
-          "anytime_goal_prob": 0.07614419820660079,
-          "anytime_goal_prob_pre_availability": 0.07614419820660079,
-          "anytime_assist_prob": 0.05416608661013622,
-          "anytime_goal_contribution_prob": 0.12618585158181894,
-          "status": "a",
-          "news": "",
-          "confidence": "current",
-          "predicted_starter": true,
-          "confirmed_starter": false,
-          "expected_minutes": 70.67613941018767,
-          "is_penalty_taker": false,
-          "is_set_piece_taker": false,
-          "expected_shots": 0.07215687171687007,
-          "expected_shots_on_target": 0.07215687171687007,
-          "anytime_shot_on_target_prob": 0.06961506671902518,
           "expected_saves": 0.0
         },
         {
@@ -235486,6 +235509,27 @@
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
+          "player_id": 586,
+          "name": "Mendy",
+          "position": "DEF",
+          "anytime_goal_prob": 0.05766972800243175,
+          "anytime_goal_prob_pre_availability": 0.07614419820660079,
+          "anytime_assist_prob": 0.04090602810739008,
+          "anytime_goal_contribution_prob": 0.0962167165952087,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
+          "confidence": "current",
+          "predicted_starter": true,
+          "confirmed_starter": false,
+          "expected_minutes": 53.00710455764076,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.05411765378765256,
+          "expected_shots_on_target": 0.05411765378765256,
+          "anytime_shot_on_target_prob": 0.052679355916958825,
           "expected_saves": 0.0
         }
       ],
@@ -266498,8 +266542,8 @@
           "name": "Joelinton",
           "team": "Newcastle",
           "position": "MID",
-          "status": "i",
-          "chance_of_playing": 0,
+          "status": "d",
+          "chance_of_playing": 50,
           "minutes": 278,
           "starts": 3,
           "goals": 0,
@@ -266512,15 +266556,15 @@
           "ict": 9.5,
           "bps": 35,
           "bonus": 0,
-          "news": "Unspecified injury - Unknown return date",
+          "news": "Unspecified injury - 50% chance of playing",
           "quality_rating": 39.9,
           "form_rating": 0.0,
           "live_form_rating": 14.0,
           "live_form_vs_quality": -25.9,
           "overall_rating": 39.9,
-          "current_impact_rating": 0.0,
+          "current_impact_rating": 7.4,
           "rating_driver": "Expected goal involvements",
-          "rating_expected_minutes": 0.0,
+          "rating_expected_minutes": 33.5,
           "rating_status": "established",
           "rating_evidence_minutes": 5620.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -269506,8 +269550,8 @@
           "name": "Mendy",
           "team": "Hull",
           "position": "DEF",
-          "status": "a",
-          "chance_of_playing": 100,
+          "status": "d",
+          "chance_of_playing": 75,
           "minutes": 789,
           "starts": 10,
           "goals": 1,
@@ -269520,15 +269564,15 @@
           "ict": 33.1,
           "bps": 122,
           "bonus": 1,
-          "news": "",
+          "news": "Head injury - 75% chance of playing",
           "quality_rating": null,
           "form_rating": 7.4,
           "live_form_rating": 50.0,
           "live_form_vs_quality": null,
           "overall_rating": null,
-          "current_impact_rating": 41.3,
+          "current_impact_rating": 23.3,
           "rating_driver": "Bps",
-          "rating_expected_minutes": 74.4,
+          "rating_expected_minutes": 55.8,
           "rating_status": "provisional",
           "rating_evidence_minutes": 0.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -270786,8 +270830,8 @@
           "name": "Crooks",
           "team": "Hull",
           "position": "MID",
-          "status": "a",
-          "chance_of_playing": 100,
+          "status": "d",
+          "chance_of_playing": 75,
           "minutes": 528,
           "starts": 7,
           "goals": 0,
@@ -270800,15 +270844,15 @@
           "ict": 17.1,
           "bps": 47,
           "bonus": 0,
-          "news": "",
+          "news": "Head injury - 75% chance of playing",
           "quality_rating": null,
           "form_rating": 3.0,
           "live_form_rating": 24.8,
           "live_form_vs_quality": null,
           "overall_rating": null,
-          "current_impact_rating": 21.1,
+          "current_impact_rating": 11.9,
           "rating_driver": "Expected goal involvements",
-          "rating_expected_minutes": 76.7,
+          "rating_expected_minutes": 57.5,
           "rating_status": "provisional",
           "rating_evidence_minutes": 0.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -297307,7 +297351,7 @@
   "fpl": {
     "projections": {
       "gameweek": 14,
-      "generated_at": "2026-12-04T16:55:36.276529+00:00",
+      "generated_at": "2026-12-04T19:44:57.108302+00:00",
       "model_source": "hybrid_match_context_baseline",
       "data_freshness": "live official FPL API + independent pre-match scoreline model",
       "players": [
@@ -304192,38 +304236,6 @@
           ]
         },
         {
-          "player_id": 586,
-          "name": "Nobel Mendy",
-          "web_name": "Mendy",
-          "team": "Hull City",
-          "team_id": 11,
-          "position": "DEF",
-          "price": 4.1,
-          "status": "a",
-          "news": "",
-          "availability": 1.0,
-          "expected_minutes": 74.4,
-          "projected_points": 3.23,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": false,
-              "difficulty": 4,
-              "expected_goals": 1.16,
-              "clean_sheet_probability": 0.115,
-              "expected_minutes": 74.4,
-              "opponent": "Bournemouth",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "74 expected minutes",
-            "form 3.5",
-            "1.16 expected team goals"
-          ]
-        },
-        {
           "player_id": 591,
           "name": "Julio Enciso",
           "web_name": "Enciso",
@@ -305597,6 +305609,38 @@
             "70 expected minutes",
             "form 3.0",
             "0.95 expected team goals"
+          ]
+        },
+        {
+          "player_id": 586,
+          "name": "Nobel Mendy",
+          "web_name": "Mendy",
+          "team": "Hull City",
+          "team_id": 11,
+          "position": "DEF",
+          "price": 4.1,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
+          "availability": 0.75,
+          "expected_minutes": 55.8,
+          "projected_points": 2.97,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": false,
+              "difficulty": 4,
+              "expected_goals": 1.16,
+              "clean_sheet_probability": 0.115,
+              "expected_minutes": 55.8,
+              "opponent": "Bournemouth",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "56 expected minutes",
+            "form 3.5",
+            "1.16 expected team goals"
           ]
         },
         {
@@ -307584,38 +307628,6 @@
           ]
         },
         {
-          "player_id": 289,
-          "name": "Matt Crooks",
-          "web_name": "Crooks",
-          "team": "Hull City",
-          "team_id": 11,
-          "position": "MID",
-          "price": 4.3,
-          "status": "a",
-          "news": "",
-          "availability": 1.0,
-          "expected_minutes": 76.7,
-          "projected_points": 2.45,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": false,
-              "difficulty": 4,
-              "expected_goals": 1.16,
-              "clean_sheet_probability": 0.115,
-              "expected_minutes": 76.7,
-              "opponent": "Bournemouth",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "77 expected minutes",
-            "form 1.2",
-            "1.16 expected team goals"
-          ]
-        },
-        {
           "player_id": 589,
           "name": "Lucas Gourna-Douath",
           "web_name": "Gourna-Douath",
@@ -308029,6 +308041,38 @@
             "52 expected minutes",
             "form 1.2",
             "0.91 expected team goals"
+          ]
+        },
+        {
+          "player_id": 289,
+          "name": "Matt Crooks",
+          "web_name": "Crooks",
+          "team": "Hull City",
+          "team_id": 11,
+          "position": "MID",
+          "price": 4.3,
+          "status": "d",
+          "news": "Head injury - 75% chance of playing",
+          "availability": 0.75,
+          "expected_minutes": 57.5,
+          "projected_points": 2.31,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": false,
+              "difficulty": 4,
+              "expected_goals": 1.16,
+              "clean_sheet_probability": 0.115,
+              "expected_minutes": 57.5,
+              "opponent": "Bournemouth",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "58 expected minutes",
+            "form 1.2",
+            "1.16 expected team goals"
           ]
         },
         {
@@ -309469,6 +309513,38 @@
             "25 expected minutes",
             "form 0.0",
             "1.45 expected team goals"
+          ]
+        },
+        {
+          "player_id": 458,
+          "name": "Joelinton C\u00e1ssio Apolin\u00e1rio de Lira",
+          "web_name": "Joelinton",
+          "team": "Newcastle",
+          "team_id": 17,
+          "position": "MID",
+          "price": 5.4,
+          "status": "d",
+          "news": "Unspecified injury - 50% chance of playing",
+          "availability": 0.5,
+          "expected_minutes": 33.5,
+          "projected_points": 1.4,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": true,
+              "difficulty": 2,
+              "expected_goals": 1.57,
+              "clean_sheet_probability": 0.266,
+              "expected_minutes": 33.5,
+              "opponent": "Sunderland",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "34 expected minutes",
+            "form 0.0",
+            "1.57 expected team goals"
           ]
         },
         {
@@ -317961,38 +318037,6 @@
           "price": 4.0,
           "status": "u",
           "news": "Has joined FC Kaiserslautern on loan for the rest of the season",
-          "availability": 0.0,
-          "expected_minutes": 0.0,
-          "projected_points": 0.0,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": true,
-              "difficulty": 2,
-              "expected_goals": 1.57,
-              "clean_sheet_probability": 0.266,
-              "expected_minutes": 0.0,
-              "opponent": "Sunderland",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "0 expected minutes",
-            "form 0.0",
-            "1.57 expected team goals"
-          ]
-        },
-        {
-          "player_id": 458,
-          "name": "Joelinton C\u00e1ssio Apolin\u00e1rio de Lira",
-          "web_name": "Joelinton",
-          "team": "Newcastle",
-          "team_id": 17,
-          "position": "MID",
-          "price": 5.4,
-          "status": "i",
-          "news": "Unspecified injury - Unknown return date",
           "availability": 0.0,
           "expected_minutes": 0.0,
           "projected_points": 0.0,
