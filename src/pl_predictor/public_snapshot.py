@@ -174,6 +174,27 @@ def build_snapshot(previous: dict | None = None) -> dict:
         for fixture in gw_data.get("fixtures", [])
         if fixture.get("event_id") and fixture.get("finished")
     }
+    def verdict_disagrees(detail: object) -> bool:
+        # A finished row whose frozen "Match result" verdict disagrees with
+        # the probs it displays was built before the recorded-fixture-first
+        # lookup (#129). Rebuild it so the next snapshot self-heals instead
+        # of carrying the recomputed post-kickoff odds forward forever.
+        if not isinstance(detail, dict):
+            return False
+        post_match = detail.get("post_match") or {}
+        verdict = next(
+            (v.get("prediction") for v in post_match.get("verdicts", []) if v.get("label") == "Match result"),
+            None,
+        )
+        if verdict is None:
+            return False
+        probs = {
+            side: detail[side]["prob"]
+            for side in ("home_win", "draw", "away_win")
+            if isinstance(detail.get(side), dict) and isinstance(detail[side].get("prob"), (int, float))
+        }
+        return bool(probs) and max(probs, key=probs.get) != verdict
+
     def detail_needs_refresh(detail: object) -> bool:
         # Older/synthetic partial snapshots can omit fixture-detail fields;
         # retain their old reuse behaviour. Real fixture details include
@@ -181,7 +202,7 @@ def build_snapshot(previous: dict | None = None) -> dict:
         # reached the feed at the last snapshot run.
         if not isinstance(detail, dict) or "actual_stats" not in detail:
             return False
-        return detail.get("actual_stats") is None
+        return detail.get("actual_stats") is None or verdict_disagrees(detail)
 
     reusable_ids = {
         event_id
@@ -190,7 +211,11 @@ def build_snapshot(previous: dict | None = None) -> dict:
         and (
             # Whole gameweek carried forward untouched above — its detail
             # can't have changed either, finished or not.
-            event_id_to_gw.get(event_id) in reused_gameweeks
+            # Only the verdict check here, not detail_needs_refresh: its
+            # missing-box-score rule would rebuild every far-future fixture
+            # in a carried-forward gameweek on every run.
+            (event_id_to_gw.get(event_id) in reused_gameweeks
+             and not verdict_disagrees(previous_detail[event_id]))
             or (
                 event_id in finished_event_ids
                 and event_id in previous_finished_ids
@@ -249,6 +274,11 @@ def build_snapshot(previous: dict | None = None) -> dict:
                 fixture_detail_by_event_id[event_id] = routes.fixture_detail(event_id, read_only=True)
             except Exception as exc:  # noqa: BLE001 - one bad fixture shouldn't kill the whole snapshot
                 print(f"    ! skipped detail: {exc}")
+                # A transient failure must not silently drop a row the last
+                # snapshot had — 560649 disappearing flipped the export
+                # between 379 and 380 rows (#129).
+                if event_id in previous_detail:
+                    fixture_detail_by_event_id[event_id] = previous_detail[event_id]
                 continue
         if not reused_players:
             try:

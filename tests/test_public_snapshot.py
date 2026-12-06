@@ -322,3 +322,44 @@ def test_published_current_gameweek_matches_the_is_current_flag_actually_baked_i
     assert snapshot["current_gameweek"] == 1
     assert snapshot["fixtures_by_gameweek"]["1"]["is_current"] is True
     assert snapshot["fixtures_by_gameweek"]["2"]["is_current"] is False
+
+
+def test_stale_finished_row_in_a_reused_gameweek_is_rebuilt(monkeypatch):
+    """#129: a finished row whose frozen "Match result" verdict disagrees with
+    the probs it shows gets rebuilt even when its gameweek is carried forward
+    unchanged. Consistent finished rows and upcoming rows with no box score
+    in those gameweeks are still reused, or every far-future fixture would be
+    recomputed on every run."""
+    gameweeks = range(1, 11)
+    detail_calls: list[str] = []
+    _patch_common(
+        monkeypatch, _fake_wide_fixtures_by_gameweek(gameweeks), detail_calls, [],
+        current_gameweek=5, matchdays=list(gameweeks),
+    )
+
+    def finished(verdict: str, home: float, away: float) -> dict:
+        return {
+            "actual_stats": {"home": {}, "away": {}},
+            "home_win": {"prob": home}, "draw": {"prob": 0.2}, "away_win": {"prob": away},
+            "post_match": {"verdicts": [{"label": "Match result", "prediction": verdict}]},
+        }
+
+    previous = {
+        "model_fingerprint": "fp-fixed",
+        "fixtures_by_gameweek": {
+            str(gw): {"fixtures": [{"event_id": f"gw{gw}-a", "finished": gw < 3}]} for gw in gameweeks
+        },
+        "fixture_detail_by_event_id": {
+            "gw1-a": finished("away_win", home=0.48, away=0.32),  # stale: shows home, review says away
+            "gw2-a": finished("home_win", home=0.55, away=0.25),  # consistent
+            "gw3-a": {"actual_stats": None},  # upcoming, no box score yet
+        },
+        "fixture_players_by_event_id": {},
+    }
+
+    snapshot = public_snapshot.build_snapshot(previous)
+
+    assert "gw1-a" in detail_calls
+    assert snapshot["fixture_detail_by_event_id"]["gw1-a"]["computed"] == "fresh"
+    assert "gw2-a" not in detail_calls
+    assert "gw3-a" not in detail_calls
