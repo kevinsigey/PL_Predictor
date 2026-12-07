@@ -208,6 +208,9 @@ def build_snapshot(previous: dict | None = None) -> dict:
         event_id
         for event_id in event_ids
         if event_id in previous_detail
+        # A detail kept after a failed rebuild may predate the current model:
+        # never reuse it, retry the lookup every run until one succeeds.
+        and not (isinstance(previous_detail[event_id], dict) and previous_detail[event_id].get("_retained"))
         and (
             # Whole gameweek carried forward untouched above — its detail
             # can't have changed either, finished or not.
@@ -277,8 +280,11 @@ def build_snapshot(previous: dict | None = None) -> dict:
                 # A transient failure must not silently drop a row the last
                 # snapshot had — 560649 disappearing flipped the export
                 # between 379 and 380 rows (#129).
-                if event_id in previous_detail:
-                    fixture_detail_by_event_id[event_id] = previous_detail[event_id]
+                kept = previous_detail.get(event_id)
+                if isinstance(kept, dict):
+                    fixture_detail_by_event_id[event_id] = {**kept, "_retained": True}
+                elif kept is not None:
+                    fixture_detail_by_event_id[event_id] = kept
                 continue
         if not reused_players:
             try:
