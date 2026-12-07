@@ -363,3 +363,43 @@ def test_stale_finished_row_in_a_reused_gameweek_is_rebuilt(monkeypatch):
     assert snapshot["fixture_detail_by_event_id"]["gw1-a"]["computed"] == "fresh"
     assert "gw2-a" not in detail_calls
     assert "gw3-a" not in detail_calls
+
+
+def test_detail_kept_after_failed_rebuild_is_retried_next_run(monkeypatch):
+    """A detail kept because its rebuild raised may come from the old model;
+    the next run must retry it even though the fingerprint now matches."""
+    gameweeks = range(1, 11)
+    detail_calls: list[str] = []
+    _patch_common(
+        monkeypatch, _fake_wide_fixtures_by_gameweek(gameweeks), detail_calls, [],
+        current_gameweek=5, matchdays=list(gameweeks), model_fingerprint="fp-new",
+    )
+
+    def flaky_detail(event_id, read_only=False):
+        detail_calls.append(event_id)
+        if event_id == "gw9-a":
+            raise RuntimeError("feed down")
+        return {"event_id": event_id, "computed": "fresh"}
+
+    monkeypatch.setattr(routes, "fixture_detail", flaky_detail)
+    previous = {
+        "model_fingerprint": "fp-old",
+        "fixtures_by_gameweek": {str(gw): {"fixtures": [{"event_id": f"gw{gw}-a", "finished": False}]} for gw in gameweeks},
+        "fixture_detail_by_event_id": {"gw9-a": {"event_id": "gw9-a", "computed": "old-model"}},
+        "fixture_players_by_event_id": {},
+    }
+
+    first = public_snapshot.build_snapshot(previous)
+    # Row kept (no row-count flip), but flagged.
+    assert first["fixture_detail_by_event_id"]["gw9-a"]["computed"] == "old-model"
+    assert first["fixture_detail_by_event_id"]["gw9-a"]["_retained"] is True
+
+    _patch_common(
+        monkeypatch, _fake_wide_fixtures_by_gameweek(gameweeks), detail_calls, [],
+        current_gameweek=5, matchdays=list(gameweeks), model_fingerprint="fp-new",
+    )
+    detail_calls.clear()
+    second = public_snapshot.build_snapshot(first)
+    assert "gw9-a" in detail_calls
+    assert second["fixture_detail_by_event_id"]["gw9-a"]["computed"] == "fresh"
+    assert "_retained" not in second["fixture_detail_by_event_id"]["gw9-a"]
