@@ -1,63 +1,58 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { FixturesPage } from "./pages/FixturesPage";
 import { CalibrationPage } from "./pages/CalibrationPage";
-import { ModelSummaryPage } from "./pages/ModelSummaryPage";
 import { DataHubPage } from "./pages/DataHubPage";
-import { FPLPage } from "./pages/FPLPage";
 import { PUBLIC_MODE } from "./lib/publicMode";
 import { api } from "./api/client";
 import { AppFrame } from "./predictor-ui";
 import { SITES } from "./lib/sites";
 
-type Tab =
-  | "fixtures"
-  | "teams"
-  | "players"
-  | "power-rankings"
-  | "projected-table"
-  | "track-record"
-  | "fpl"
-  | "calibration";
+// Five tabs (2026-12-14 refine): Teams and Projected table merged into Table;
+// the public Model page folded into Track record. FPL is off the nav (FPLPage
+// is kept, unrouted). The calibration workbench stays a tab in local mode only.
+type Tab = "fixtures" | "table" | "players" | "power-rankings" | "track-record" | "calibration";
 
 const TABS: { id: Tab; label: string }[] = [
   { id: "fixtures", label: "Fixtures" },
-  { id: "teams", label: "Teams" },
+  { id: "table", label: "Table" },
   { id: "players", label: "Players" },
-  { id: "power-rankings", label: "Power rankings" },
-  { id: "projected-table", label: "Projected table" },
+  { id: "power-rankings", label: "Rankings" },
   { id: "track-record", label: "Track record" },
-  { id: "fpl", label: "FPL" },
-  { id: "calibration", label: PUBLIC_MODE ? "Model" : "Calibration & Backtest" },
+  ...(PUBLIC_MODE ? [] : [{ id: "calibration" as Tab, label: "Calibration & Backtest" }]),
 ];
 
-// Data Hub panels each have their own tab now; the aggregate "Data Hub" tab
-// is dropped. Old #hub deep links redirect to Teams, the first promoted tab.
+// Old links keep working.
+const ALIASES: Record<string, Tab> = { teams: "table", "projected-table": "table", hub: "table", calibration: "track-record", fpl: "fixtures" };
+
+function tabFromHash(hash: string): Tab | null {
+  const id = hash.replace(/^#/, "");
+  if (TABS.some((t) => t.id === id)) return id as Tab;
+  return ALIASES[id] ?? null;
+}
+
 const PANEL_FOR_TAB: Record<Tab, () => ReactNode> = {
   fixtures: () => <FixturesPage />,
-  teams: () => <DataHubPage initialTab="Team Hub" />,
+  table: () => <DataHubPage initialTab="Table" />,
   players: () => <DataHubPage initialTab="Player Hub" />,
   "power-rankings": () => <DataHubPage initialTab="Power Rankings" />,
-  "projected-table": () => <DataHubPage initialTab="Projected Table" />,
   "track-record": () => <DataHubPage initialTab="Track Record" />,
-  fpl: () => <FPLPage />,
-  calibration: () => (PUBLIC_MODE ? <ModelSummaryPage /> : <CalibrationPage />),
+  calibration: () => <CalibrationPage />,
 };
 
 function App() {
   // Hash tabs: read the initial tab from the URL, keep back/forward working.
   // The initial tab is mounted straight away so its panel renders on load.
-  const initialHash = window.location.hash.slice(1);
-  const initialTab = TABS.some((t) => t.id === initialHash) ? (initialHash as Tab) : "fixtures";
+  const initialTab = tabFromHash(window.location.hash) ?? "fixtures";
   const [tab, setTab] = useState<Tab>(initialTab);
   const [mountedTabs, setMountedTabs] = useState<Set<Tab>>(() => new Set([initialTab]));
 
   useEffect(() => {
     const onHashChange = () => {
-      const next = window.location.hash.slice(1);
-      if (!TABS.some((t) => t.id === next)) return;
+      const next = tabFromHash(window.location.hash);
+      if (!next) return;
       // Back/forward and in-page links reach tabs never clicked: mount them too.
-      setTab(next as Tab);
-      setMountedTabs((current) => new Set(current).add(next as Tab));
+      setTab(next);
+      setMountedTabs((current) => new Set(current).add(next));
     };
     window.addEventListener("hashchange", onHashChange);
     return () => window.removeEventListener("hashchange", onHashChange);
@@ -90,26 +85,9 @@ function App() {
       paperTradingHref="https://40-160-91-131.sslip.io/paper.html"
       onTab={selectTab}
     >
-      {mountedTabs.has("fixtures") && <div data-testid="page-fixtures" hidden={tab !== "fixtures"}>{PANEL_FOR_TAB.fixtures()}</div>}
-      {mountedTabs.has("teams") && (
-        <div data-testid="page-teams" hidden={tab !== "teams"}>{PANEL_FOR_TAB.teams()}</div>
-      )}
-      {mountedTabs.has("players") && (
-        <div data-testid="page-players" hidden={tab !== "players"}>{PANEL_FOR_TAB.players()}</div>
-      )}
-      {mountedTabs.has("power-rankings") && (
-        <div data-testid="page-power-rankings" hidden={tab !== "power-rankings"}>{PANEL_FOR_TAB["power-rankings"]()}</div>
-      )}
-      {mountedTabs.has("projected-table") && (
-        <div data-testid="page-projected-table" hidden={tab !== "projected-table"}>{PANEL_FOR_TAB["projected-table"]()}</div>
-      )}
-      {mountedTabs.has("track-record") && (
-        <div data-testid="page-track-record" hidden={tab !== "track-record"}>{PANEL_FOR_TAB["track-record"]()}</div>
-      )}
-      {mountedTabs.has("fpl") && <div data-testid="page-fpl" hidden={tab !== "fpl"}>{PANEL_FOR_TAB.fpl()}</div>}
-      {mountedTabs.has("calibration") && (
-        <div data-testid="page-calibration" hidden={tab !== "calibration"}>{PANEL_FOR_TAB.calibration()}</div>
-      )}
+      {TABS.filter(({ id }) => mountedTabs.has(id)).map(({ id }) => (
+        <div key={id} data-testid={`page-${id}`} hidden={tab !== id}>{PANEL_FOR_TAB[id]()}</div>
+      ))}
     </AppFrame>
   );
 }

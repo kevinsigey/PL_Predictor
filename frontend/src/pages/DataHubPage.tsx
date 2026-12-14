@@ -4,11 +4,11 @@ import type { PlayerHubResponse, ProjectedTableResponse, RankingsResponse, TeamH
 import { PowerRankings } from "../components/PowerRankings";
 import { ProjectedTable } from "../components/ProjectedTable";
 import { TrackRecordPanel } from "../components/TrackRecordPanel";
-import { TeamHub } from "../components/TeamHub";
+import { ModelSummaryPage } from "./ModelSummaryPage";
 import { PlayerHub } from "../components/PlayerHub";
 import { PUBLIC_MODE } from "../lib/publicMode";
 
-type Tab = "Team Hub" | "Player Hub" | "Power Rankings" | "Projected Table" | "Track Record";
+type Tab = "Table" | "Player Hub" | "Power Rankings" | "Track Record";
 type Panel = "rankings" | "table" | "trackRecord" | "teamHub" | "playerHub";
 
 // The live-results cache is refreshed by the backend every minute. Matching
@@ -25,14 +25,13 @@ function PanelUnavailable({ message, onRetry }: { message: string; onRetry: () =
   );
 }
 
-// Each tab owns one panel and fetches only that panel's endpoint. Hidden tabs
-// stay mounted, so the minute refresh skips them; they catch up when shown.
-const PANEL_FOR_TAB: Record<Tab, Panel> = {
-  "Team Hub": "teamHub",
-  "Player Hub": "playerHub",
-  "Power Rankings": "rankings",
-  "Projected Table": "table",
-  "Track Record": "trackRecord",
+// Each tab fetches only its own endpoints. Hidden tabs stay mounted, so the
+// minute refresh skips them; they catch up when shown.
+const PANELS_FOR_TAB: Record<Tab, Panel[]> = {
+  Table: ["table", "teamHub"],
+  "Player Hub": ["playerHub"],
+  "Power Rankings": ["rankings"],
+  "Track Record": ["trackRecord"],
 };
 
 export function DataHubPage({ initialTab }: { initialTab?: string }) {
@@ -46,8 +45,8 @@ export function DataHubPage({ initialTab }: { initialTab?: string }) {
   const [refreshing, setRefreshing] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   // The page tabs in AppFrame are the only navigation: the panel follows the route, never local state.
-  const tab = (initialTab ?? "Team Hub") as Tab;
-  const panel = PANEL_FOR_TAB[tab];
+  const tab = (initialTab ?? "Table") as Tab;
+  const panels = PANELS_FOR_TAB[tab];
 
   const load = useCallback((force = false) => {
     setRefreshing(true);
@@ -58,13 +57,14 @@ export function DataHubPage({ initialTab }: { initialTab?: string }) {
       teamHub: () => api.teamHub(force).then(setTeamHub),
       playerHub: () => api.playerHub(force).then(setPlayerHub),
     };
-    return fetchers[panel]()
-      .then(() => setErrors({}))
-      .catch((reason: unknown) => setErrors({
+    return Promise.all(panels.map((panel) => fetchers[panel]()
+      .then(() => setErrors((current) => ({ ...current, [panel]: undefined })))
+      .catch((reason: unknown) => setErrors((current) => ({
+        ...current,
         [panel]: reason instanceof Error ? reason.message : "This dashboard panel could not load.",
-      }))
+      })))))
       .finally(() => setRefreshing(false));
-  }, [panel]);
+  }, [panels]);
 
   useEffect(() => {
     void load();
@@ -108,11 +108,11 @@ export function DataHubPage({ initialTab }: { initialTab?: string }) {
         </div>
       )}
 
-      {tab === "Team Hub" && <section><h2 className="mb-3 text-lg font-semibold text-pl-text">Team Hub</h2>{errors.teamHub ? <PanelUnavailable message={errors.teamHub} onRetry={() => { void load(true); }} /> : teamHub ? <TeamHub data={teamHub} /> : <p className="py-10 text-center text-sm text-pl-text-faint">Loading team analytics…</p>}</section>}
       {tab === "Player Hub" && <section><h2 className="mb-3 text-lg font-semibold text-pl-text">Player Hub</h2>{errors.playerHub ? <PanelUnavailable message={errors.playerHub} onRetry={() => { void load(true); }} /> : playerHub ? <PlayerHub data={playerHub} /> : <p className="py-10 text-center text-sm text-pl-text-faint">Loading player analytics…</p>}</section>}
       {tab === "Power Rankings" && <section><h2 className="mb-3 text-lg font-semibold text-pl-text">Power Rankings</h2>{errors.rankings ? <PanelUnavailable message={errors.rankings} onRetry={() => { void load(true); }} /> : rankings ? <PowerRankings data={rankings} /> : <p className="py-10 text-center text-sm text-pl-text-faint">Loading power rankings…</p>}</section>}
-      {tab === "Projected Table" && <section><h2 className="mb-3 text-lg font-semibold text-pl-text">Projected Table</h2>{errors.table ? <PanelUnavailable message={errors.table} onRetry={() => { void load(true); }} /> : table ? <ProjectedTable data={table} /> : <p className="py-10 text-center text-sm text-pl-text-faint">Loading current table…</p>}</section>}
-      {tab === "Track Record" && <section><h2 className="mb-3 text-lg font-semibold text-pl-text">Track Record</h2>{errors.trackRecord ? <PanelUnavailable message={errors.trackRecord} onRetry={() => { void load(true); }} /> : trackRecord ? <TrackRecordPanel data={trackRecord} /> : <p className="py-10 text-center text-sm text-pl-text-faint">Loading track record…</p>}</section>}
+      {tab === "Table" && <section>{errors.table ? <PanelUnavailable message={errors.table} onRetry={() => { void load(true); }} /> : table ? <ProjectedTable data={table} teams={teamHub?.teams} /> : <p className="py-10 text-center text-sm text-pl-text-faint">Loading table…</p>}</section>}
+      {tab === "Track Record" && <section>{errors.trackRecord ? <PanelUnavailable message={errors.trackRecord} onRetry={() => { void load(true); }} /> : trackRecord ? <TrackRecordPanel data={trackRecord} /> : <p className="py-10 text-center text-sm text-pl-text-faint">Loading track record…</p>}
+        {PUBLIC_MODE && <details className="mt-6 rounded-xl border border-pl-border bg-pl-850/40"><summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-pl-text">Is it any good? How the model works</summary><div className="px-4 pb-4"><ModelSummaryPage /></div></details>}</section>}
     </div>
   );
 }

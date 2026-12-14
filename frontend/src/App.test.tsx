@@ -24,24 +24,25 @@ describe("App family frame", () => {
     render(<App />);
     const pages = screen.getByRole("tablist", { name: "Pages" });
     const labels = within(pages).getAllByRole("tab").map((b) => b.textContent);
-    expect(labels.slice(0, 3)).toEqual(["Fixtures", "Teams", "Players"]);
+    expect(labels.slice(0, 5)).toEqual(["Fixtures", "Table", "Players", "Rankings", "Track record"]);
     expect(within(pages).getByRole("tab", { name: "Fixtures" })).toHaveAttribute("aria-selected", "true");
-    expect(screen.queryByTestId("page-fpl")).not.toBeInTheDocument();
-    fireEvent.click(within(pages).getByRole("tab", { name: "FPL" }));
-    expect(within(pages).getByRole("tab", { name: "FPL" })).toHaveAttribute("aria-selected", "true");
-    expect(screen.getByTestId("page-fpl")).toBeVisible();
+    expect(screen.queryByTestId("page-table")).not.toBeInTheDocument();
+    fireEvent.click(within(pages).getByRole("tab", { name: "Table" }));
+    expect(within(pages).getByRole("tab", { name: "Table" })).toHaveAttribute("aria-selected", "true");
+    expect(screen.getByTestId("page-table")).toBeVisible();
     expect(screen.getByTestId("page-fixtures")).not.toBeVisible();
   });
 
   it("mounts a tab reached by the URL hash alone (back/forward, links)", () => {
     window.location.hash = "";
     render(<App />);
-    expect(screen.queryByTestId("page-projected-table")).not.toBeInTheDocument();
+    expect(screen.queryByTestId("page-table")).not.toBeInTheDocument();
     act(() => {
       window.location.hash = "#projected-table";
       window.dispatchEvent(new HashChangeEvent("hashchange"));
     });
-    expect(screen.getByTestId("page-projected-table")).toBeVisible();
+    // An old Projected table link lands on the merged Table tab.
+    expect(screen.getByTestId("page-table")).toBeVisible();
     window.location.hash = "";
   });
 });

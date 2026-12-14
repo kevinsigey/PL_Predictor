@@ -1,4 +1,6 @@
-import type { ProjectedTableResponse } from "../types";
+import { Fragment, useState } from "react";
+import type { ProjectedTableResponse, TeamHubTeam } from "../types";
+import { TeamDetailPanel } from "./TeamHub";
 import { TeamBadge } from "./TeamBadge";
 import { InfoTooltip } from "./InfoTooltip";
 import { GLOSSARY } from "../lib/glossary";
@@ -49,7 +51,11 @@ function PositionDelta({ position, delta }: { position: number | null; delta: nu
   );
 }
 
-export function ProjectedTable({ data }: { data: ProjectedTableResponse }) {
+// The Table tab: the projected finish, with each club's season detail (the
+// old Teams tab) one tap away under its row.
+export function ProjectedTable({ data, teams }: { data: ProjectedTableResponse; teams?: TeamHubTeam[] }) {
+  const [open, setOpen] = useState<string | null>(null);
+  const detail = new Map((teams ?? []).map((team) => [team.team, team]));
   return (
     <div>
       <h3 className="mb-2 flex items-center gap-1.5 text-sm text-pl-text-dim">
@@ -60,6 +66,7 @@ export function ProjectedTable({ data }: { data: ProjectedTableResponse }) {
         <table className="w-full min-w-[480px] text-sm">
           <thead>
             <tr className="border-b border-pl-border bg-pl-850/70 text-left text-xs uppercase tracking-wide text-pl-text-faint">
+              <th className="w-6 px-1 py-2" aria-label="Expand" />
               <th className="px-3 py-2">#</th>
               <th className="px-3 py-2">Team</th>
               <th className="px-3 py-2 text-right">Played</th>
@@ -68,9 +75,9 @@ export function ProjectedTable({ data }: { data: ProjectedTableResponse }) {
               <th className="px-3 py-2 text-right">Proj. GD</th>
               <th className="px-3 py-2 text-right">
                 <span className="inline-flex items-center gap-1">
-                  vs. projection
+                  Now
                   <InfoTooltip
-                    text="Their real current league position, plus how many places that differs from the model's end-of-season projection for them — a green ▲ means they're currently sitting better than the model expects them to finish, a red ▼ means worse. Blank until they've played their first match this season."
+                    text="Where they sit in the real table today. ▲ means higher than the model expects them to finish, ▼ lower."
                     align="left"
                   />
                 </span>
@@ -80,11 +87,21 @@ export function ProjectedTable({ data }: { data: ProjectedTableResponse }) {
           <tbody>
             {data.table.map((row) => {
               const zone = zoneFor(row.projected_position);
+              const team = detail.get(row.team);
+              const isOpen = open === row.team && team !== undefined;
               return (
+                <Fragment key={row.team}>
                 <tr
-                  key={row.team}
-                  className={`border-b border-pl-border/60 bg-pl-850/40 ${zone ? ZONE_STYLE[zone] : ""}`}
+                  onClick={team ? () => setOpen(isOpen ? null : row.team) : undefined}
+                  aria-expanded={team ? isOpen : undefined}
+                  className={`border-b border-pl-border/60 bg-pl-850/40 ${zone ? ZONE_STYLE[zone] : ""} ${team ? "cursor-pointer hover:bg-pl-900/40" : ""}`}
                 >
+                  <td className="px-1 py-2 text-center">
+                    {team && (
+                      <button type="button" aria-label={`${isOpen ? "Hide" : "Show"} ${row.team} detail`} onClick={(e) => { e.stopPropagation(); setOpen(isOpen ? null : row.team); }}
+                        className={`inline-block text-sm font-bold text-pl-text-faint transition-transform ${isOpen ? "rotate-90" : ""}`}>›</button>
+                    )}
+                  </td>
                   <td className="px-3 py-2 text-pl-text-faint">{row.projected_position}</td>
                   <td className="px-3 py-2">
                     <div className="flex items-center gap-2">
@@ -103,6 +120,12 @@ export function ProjectedTable({ data }: { data: ProjectedTableResponse }) {
                     <PositionDelta position={row.current_position} delta={row.position_delta} />
                   </td>
                 </tr>
+                {isOpen && (
+                  <tr className="border-b border-pl-border bg-pl-900/30">
+                    <td colSpan={8} className="p-3"><TeamDetailPanel selected={team} /></td>
+                  </tr>
+                )}
+                </Fragment>
               );
             })}
           </tbody>

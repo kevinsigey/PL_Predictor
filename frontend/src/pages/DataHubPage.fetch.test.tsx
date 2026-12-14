@@ -10,8 +10,8 @@ vi.mock("../api/client", () => ({
 }));
 
 describe("DataHubPage", () => {
-  it("fetches only the panel its tab shows", () => {
-    render(<DataHubPage initialTab="Projected Table" />);
-    expect(calls).toEqual(["projectedTable"]);
+  it("fetches only the panels its tab shows", () => {
+    render(<DataHubPage initialTab="Table" />);
+    expect(calls).toEqual(["projectedTable", "teamHub"]);
   });
 });
