@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { FixtureModal } from "./FixtureModal";
 import { api } from "../api/client";
 import type { FixtureDetail, PostMatchVerdict, TrackRecordResponse } from "../types";

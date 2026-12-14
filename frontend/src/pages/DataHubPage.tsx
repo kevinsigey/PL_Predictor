@@ -46,7 +46,7 @@ export function DataHubPage({ initialTab }: { initialTab?: string }) {
   const rootRef = useRef<HTMLDivElement>(null);
   // The page tabs in AppFrame are the only navigation: the panel follows the route, never local state.
   const tab = (initialTab ?? "Table") as Tab;
-  const panels = PANELS_FOR_TAB[tab];
+  const panels = PANELS_FOR_TAB[tab] ?? PANELS_FOR_TAB.Table;
 
   const load = useCallback((force = false) => {
     setRefreshing(true);

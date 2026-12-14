@@ -203,7 +203,6 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
     [detail],
   );
 
-
   // The flow's state, derived ONCE and used for BOTH the bundle below and the
   // `state` prop, because the rule this PR adds is a rule about the PAIR: the
   // bundle withholds the team names when the flow has nothing to say, and the
@@ -474,7 +473,7 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
                 model={{ home: detail.home_win.prob, draw: detail.draw.prob, away: detail.away_win.prob }}
                 showModel={false}
               />
-              {detail.recommended_bet ? (
+              {detail.recommended_bet && new Date(detail.commence_time).getTime() > Date.now() ? (
                 <p className="mt-2 text-sm text-pl-text">
                   <span className="font-semibold text-pl-cyan">Value bet:</span>{" "}
                   {marketName(detail.recommended_bet.market, detail.team_home, detail.team_away)} at {americanOdds(detail.recommended_bet.price)} ({detail.recommended_bet.bookmaker}) ·{" "}
@@ -482,7 +481,15 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
                   <span className="font-mono font-semibold text-pl-cyan">+{(detail.recommended_bet.edge * 100).toFixed(1)}% edge</span>
                 </p>
               ) : (
-                <p className="mt-2 text-sm text-pl-text-faint">No value bet: the model and the market roughly agree, or prices are missing.</p>
+                <p className="mt-2 text-sm text-pl-text-faint">
+                  {new Date(detail.commence_time).getTime() <= Date.now()
+                    ? "Kickoff has passed, so pre-match odds no longer give a value bet."
+                    : detail.odds_is_stale
+                      ? "Odds are out of date, so no value bet is shown."
+                      : detail.has_live_odds
+                        ? "No value bet: no price clears the edge filters."
+                        : "No value bet yet: live odds have not loaded."}
+                </p>
               )}
             </div>
           )}
@@ -755,7 +762,6 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
                 /></div>
               )}
               </details>
-
 
             </div>
           )}
