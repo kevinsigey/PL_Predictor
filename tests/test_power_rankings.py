@@ -91,3 +91,19 @@ def test_blended_form_ranking_preserves_a_preseason_prior_with_early_form():
 
     assert rankings[0]["team"] == "Arsenal"
     assert rankings[0]["ranking_method"] == "preseason_elo_pi_blend"
+
+
+def test_blend_is_established_at_ten_games_and_shows_this_seasons_strengths():
+    class ThisSeason:   # Hull now outscore Arsenal
+        def get_params(self):
+            return {"attack_Hull": 2.4, "defence_Hull": 0.5, "attack_Arsenal": 1.1, "defence_Arsenal": 1.0}
+
+    kwargs = dict(current_teams={"Arsenal", "Hull"}, form_weight=0.75)
+    elo, pi = Ratings({"Arsenal": 1770.0, "Hull": 1510.0}), Ratings({"Arsenal": 1.4, "Hull": 0.1})
+    rows = {r["team"]: r for r in power_rankings.blended_form_power_rankings(
+        StrongArsenalPrior(), elo, pi, games_played={"Arsenal": 15, "Hull": 9}, current_model=ThisSeason(), **kwargs)}
+    assert rows["Arsenal"]["confidence"] == "established" and rows["Hull"]["confidence"] == "limited"
+    assert rows["Hull"]["attack"] > rows["Arsenal"]["attack"]          # bars follow this season, not the prior
+    order = [r["team"] for r in power_rankings.blended_form_power_rankings(
+        StrongArsenalPrior(), elo, pi, games_played={"Arsenal": 15, "Hull": 9}, **kwargs)]
+    assert order[0] == "Arsenal"                                         # ranking order is unchanged by the bars

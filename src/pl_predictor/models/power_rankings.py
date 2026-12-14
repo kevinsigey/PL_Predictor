@@ -214,7 +214,8 @@ def elo_pi_power_rankings(elo, pi, current_teams: set[str], games_played: dict[s
 
 
 def blended_form_power_rankings(
-    prior_model, elo, pi, current_teams: set[str], form_weight: float, games_played: dict[str, int] | None = None
+    prior_model, elo, pi, current_teams: set[str], form_weight: float, games_played: dict[str, int] | None = None,
+    current_model=None,
 ) -> list[dict]:
     """Blend a fixed pre-season prior with an online Elo/Pi form signal.
 
@@ -245,19 +246,26 @@ def blended_form_power_rankings(
     prior_scores = standardise({team: prior_by_team[team]["net_strength"] for team in teams})
     form_scores = standardise({team: form_by_team[team]["net_strength"] for team in teams})
     rows = []
+    # The order stays the prior/form blend. The displayed attack and defence
+    # come from `current_model` when given (a fit that includes this season,
+    # shrunk toward average by games played); the pre-season prior alone
+    # would freeze them at last season's values.
+    shown = {row["team"]: row for row in power_rankings(current_model, current_teams, games_played)} if current_model else {}
     for team in teams:
         prior_row = prior_by_team[team]
         form_row = form_by_team[team]
+        games = form_row["games_played"] or 0
         rows.append(
             {
                 **prior_row,
+                **({"attack": shown[team]["attack"], "defence": shown[team]["defence"]} if team in shown else {}),
                 "net_strength": float((1.0 - form_weight) * prior_scores[team] + form_weight * form_scores[team]),
                 "elo": form_row["elo"],
                 "pi": form_row["pi"],
                 "form_weight": form_weight,
                 "ranking_method": "preseason_elo_pi_blend",
                 "games_played": form_row["games_played"],
-                "confidence": "limited" if form_row["games_played"] else "preseason",
+                "confidence": "established" if games >= _ESTABLISHED_GAMES_THRESHOLD else ("limited" if games else "preseason"),
             }
         )
     return sorted(rows, key=lambda row: -row["net_strength"])

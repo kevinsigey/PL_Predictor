@@ -54,7 +54,10 @@ function App() {
   useEffect(() => {
     const onHashChange = () => {
       const next = window.location.hash.slice(1);
-      if (TABS.some((t) => t.id === next)) setTab(next as Tab);
+      if (!TABS.some((t) => t.id === next)) return;
+      // Back/forward and in-page links reach tabs never clicked: mount them too.
+      setTab(next as Tab);
+      setMountedTabs((current) => new Set(current).add(next as Tab));
     };
     window.addEventListener("hashchange", onHashChange);
     return () => window.removeEventListener("hashchange", onHashChange);

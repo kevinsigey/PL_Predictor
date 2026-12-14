@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { api } from "../api/client";
 import type { PlayerHubResponse, ProjectedTableResponse, RankingsResponse, TeamHubResponse, TrackRecordResponse } from "../types";
 import { PowerRankings } from "../components/PowerRankings";
@@ -25,6 +25,16 @@ function PanelUnavailable({ message, onRetry }: { message: string; onRetry: () =
   );
 }
 
+// Each tab owns one panel and fetches only that panel's endpoint. Hidden tabs
+// stay mounted, so the minute refresh skips them; they catch up when shown.
+const PANEL_FOR_TAB: Record<Tab, Panel> = {
+  "Team Hub": "teamHub",
+  "Player Hub": "playerHub",
+  "Power Rankings": "rankings",
+  "Projected Table": "table",
+  "Track Record": "trackRecord",
+};
+
 export function DataHubPage({ initialTab }: { initialTab?: string }) {
   const [rankings, setRankings] = useState<RankingsResponse | null>(null);
   const [table, setTable] = useState<ProjectedTableResponse | null>(null);
@@ -34,39 +44,34 @@ export function DataHubPage({ initialTab }: { initialTab?: string }) {
   const [errors, setErrors] = useState<Partial<Record<Panel, string>>>({});
   const [refreshError, setRefreshError] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
+  const rootRef = useRef<HTMLDivElement>(null);
   // The page tabs in AppFrame are the only navigation: the panel follows the route, never local state.
   const tab = (initialTab ?? "Team Hub") as Tab;
+  const panel = PANEL_FOR_TAB[tab];
 
   const load = useCallback((force = false) => {
     setRefreshing(true);
-    return Promise.allSettled([
-      api.rankings(force),
-      api.projectedTable(force),
-      api.trackRecord(force),
-      api.teamHub(force),
-      api.playerHub(force),
-    ]).then(([rankingsResult, tableResult, trackResult, teamResult, playerResult]) => {
-      if (rankingsResult.status === "fulfilled") setRankings(rankingsResult.value);
-      if (tableResult.status === "fulfilled") setTable(tableResult.value);
-      if (trackResult.status === "fulfilled") setTrackRecord(trackResult.value);
-      if (teamResult.status === "fulfilled") setTeamHub(teamResult.value);
-      if (playerResult.status === "fulfilled") setPlayerHub(playerResult.value);
-      const message = (result: PromiseSettledResult<unknown>) => result.status === "rejected"
-        ? (result.reason instanceof Error ? result.reason.message : "This dashboard panel could not load.")
-        : undefined;
-      setErrors({
-        rankings: message(rankingsResult),
-        table: message(tableResult),
-        trackRecord: message(trackResult),
-        teamHub: message(teamResult),
-        playerHub: message(playerResult),
-      });
-    }).finally(() => setRefreshing(false));
-  }, []);
+    const fetchers: Record<Panel, () => Promise<void>> = {
+      rankings: () => api.rankings(force).then(setRankings),
+      table: () => api.projectedTable(force).then(setTable),
+      trackRecord: () => api.trackRecord(force).then(setTrackRecord),
+      teamHub: () => api.teamHub(force).then(setTeamHub),
+      playerHub: () => api.playerHub(force).then(setPlayerHub),
+    };
+    return fetchers[panel]()
+      .then(() => setErrors({}))
+      .catch((reason: unknown) => setErrors({
+        [panel]: reason instanceof Error ? reason.message : "This dashboard panel could not load.",
+      }))
+      .finally(() => setRefreshing(false));
+  }, [panel]);
 
   useEffect(() => {
     void load();
-    const id = window.setInterval(() => { void load(true); }, REFRESH_INTERVAL_MS);
+    const id = window.setInterval(() => {
+      // offsetParent is null while this tab's wrapper is hidden.
+      if (!document.hidden && rootRef.current?.offsetParent) void load(true);
+    }, REFRESH_INTERVAL_MS);
     return () => window.clearInterval(id);
   }, [load]);
 
@@ -81,12 +86,8 @@ export function DataHubPage({ initialTab }: { initialTab?: string }) {
     }
   };
 
-  if (!rankings && !table && !trackRecord && !teamHub && !playerHub && refreshing) {
-    return <div className="py-16 text-center text-pl-text-faint">Loading data hub…</div>;
-  }
-
   return (
-    <div>
+    <div ref={rootRef}>
       {refreshError && <p className="mb-3 rounded-lg border border-loss/40 bg-loss/10 px-3 py-2 text-sm text-loss">{refreshError}</p>}
       {!PUBLIC_MODE && (
         <div className="mb-6 flex justify-end">

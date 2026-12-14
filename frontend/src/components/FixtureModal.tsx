@@ -580,7 +580,7 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
                   </div>
                 )}
                 {!(detail.post_match && !detail.actual_stats) && (
-                  <p className="mt-2 text-sm text-pl-text-faint">{detail.actual_stats ? "Final team totals reported by the match-data feed. Possession is shown whenever the source provides it." : "Rest is fixture congestion; the other rows are each team&apos;s rolling per-match profile, not live betting lines."}</p>
+                  <p className="mt-2 text-sm text-pl-text-faint">{detail.actual_stats ? "Final team totals reported by the match-data feed. Possession is shown whenever the source provides it." : "Rest is fixture congestion; the other rows are each team's rolling per-match profile, not live betting lines."}</p>
                 )}
               </section>
 

@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { fireEvent, render, screen, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, within } from "@testing-library/react";
 import App from "./App";
 
 vi.mock("./api/client", () => {
@@ -31,5 +31,17 @@ describe("App family frame", () => {
     expect(within(pages).getByRole("tab", { name: "FPL" })).toHaveAttribute("aria-selected", "true");
     expect(screen.getByTestId("page-fpl")).toBeVisible();
     expect(screen.getByTestId("page-fixtures")).not.toBeVisible();
+  });
+
+  it("mounts a tab reached by the URL hash alone (back/forward, links)", () => {
+    window.location.hash = "";
+    render(<App />);
+    expect(screen.queryByTestId("page-projected-table")).not.toBeInTheDocument();
+    act(() => {
+      window.location.hash = "#projected-table";
+      window.dispatchEvent(new HashChangeEvent("hashchange"));
+    });
+    expect(screen.getByTestId("page-projected-table")).toBeVisible();
+    window.location.hash = "";
   });
 });
