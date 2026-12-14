@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { FixtureModal } from "./FixtureModal";
 import { api } from "../api/client";
 import type { FixtureDetail, PostMatchVerdict, TrackRecordResponse } from "../types";
@@ -201,27 +201,8 @@ describe("FixtureModal's instant block, before any request", () => {
     expect(screen.getByText(/Predicted shots on target/)).toBeInTheDocument();
   });
 
-  it("carries the record as hits over settled picks made before kickoff", async () => {
-    // Headline 71 at 53.5% (every counted pick); the pre-kickoff subset is 12 at
-    // 50%. The strip must show the SUBSET -- 6/12 -- because its label says
-    // "made before kickoff". Reading the headline would print 38/71 under that
-    // heading, which is the mislabel the 2026-10-01 reversal makes possible.
-    vi.mocked(api.trackRecord).mockResolvedValue(trackRecord(71, 0.535, { n_resolved_fixtures: 12, pct_correct_overall: 0.5 }));
-    await openModal();
-
-    // hits = Math.round(0.5 * 12) = 6, settled = 12. The strip prints the two
-    // counts and never a derived percentage.
-    expect(await screen.findByTestId("record-fill")).toBeInTheDocument();
-    expect(screen.getByText("6/12")).toBeInTheDocument();
-    expect(screen.queryByText("38/71")).toBeNull();
-    expect(screen.getByText("Picks made before kickoff")).toBeInTheDocument();
-    // Scoped to the STRIP, not the page: a bare "50%" is a model probability
-    // elsewhere on this modal. The point is that the strip derives no
-    // percentage of its own from its two counts.
-    const strip = screen.getByText("Picks made before kickoff").parentElement!;
-    expect(strip).not.toHaveTextContent(/%/);
-  });
-
+  // The site-wide record strip left the fixture page (2026-12-14): it is the
+  // site's record, not this fixture's, and lives on the Track record tab.
   it("shows no record strip when the payload predates the pre_kickoff field", async () => {
     // `pre_kickoff` is optional in the type, so a public_snapshot.json baked
     // before the reversal can be live for minutes after a deploy. Falling back
@@ -234,42 +215,6 @@ describe("FixtureModal's instant block, before any request", () => {
 
     expect(screen.queryByText("Picks made before kickoff")).toBeNull();
     expect(screen.queryByText("38/71")).toBeNull();
-  });
-
-  it("shows no record strip when the track record has resolved nothing", async () => {
-    mockApi();
-    vi.mocked(api.trackRecord).mockResolvedValue(trackRecord(0, null));
-    await openModal();
-
-    const strip = (await screen.findByText("Picks made before kickoff")).parentElement!;
-    await waitFor(() => expect(strip).toHaveTextContent("—"));
-    // Nothing settled reads as a dash. "0/0" would be a claim about a record
-    // that does not exist yet.
-    expect(strip).not.toHaveTextContent("0/0");
-    expect(screen.queryByTestId("record-fill")).toBeNull();
-  });
-
-  it("shows no record strip at all while the record is still loading, so it never flashes 0/0", async () => {
-    mockApi();
-    // Held pending: the record request is a real request this page makes, and
-    // until it resolves there is no record to state. `record` is null in that
-    // window by construction, so `InstantBlock` receives no `extras.record`.
-    let resolveRecord: (v: TrackRecordResponse) => void = () => {};
-    vi.mocked(api.trackRecord).mockReturnValue(
-      new Promise<TrackRecordResponse>((r) => { resolveRecord = r; }) as never,
-    );
-    await openModal();
-
-    // The block is on screen with no record row: absent, not "0/0" and not a dash.
-    expect(screen.getByTestId("instant-block")).toBeInTheDocument();
-    expect(screen.queryByText("Picks made before kickoff")).toBeNull();
-    expect(screen.queryByTestId("record-fill")).toBeNull();
-
-    // And it arrives when it arrives, so the null above was a loading state and
-    // not a fixture that carries no record.
-    resolveRecord(trackRecord(71, 0.535));
-    expect(await screen.findByTestId("record-fill")).toBeInTheDocument();
-    expect(screen.getByText("38/71")).toBeInTheDocument();
   });
 
   it("accents the bar segment the bundle names, for all three outcomes", async () => {
@@ -343,7 +288,7 @@ describe("FixtureModal's instant block, before any request", () => {
     // block states is enumerated here rather than sampled: a count over a
     // sampled list cannot see a figure that was duplicated and never sampled.
     expect(before).toEqual({
-      tiles: 1, totalGoals: 1, btts: 1, fills: 3, labels: 3, legends: 1, marketFills: 3, record: 1,
+      tiles: 1, totalGoals: 1, btts: 1, fills: 3, labels: 3, legends: 1, marketFills: 3, record: 0,
     });
 
     fireEvent.click(screen.getByRole("button", { name: /ai summary/i }));

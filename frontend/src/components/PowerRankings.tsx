@@ -1,4 +1,4 @@
-import type { Key } from "react";
+import { useState, type Key } from "react";
 import { CartesianGrid, Legend, Line, LineChart, ReferenceArea, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import type { RankingsResponse, TeamRanking } from "../types";
 import { TeamBadge } from "./TeamBadge";
@@ -100,6 +100,7 @@ function RankingRow({ rank, team, attackScore, defenceScore, confidence, fitted 
 }
 
 export function PowerRankings({ data }: { data: RankingsResponse }) {
+  const [focusTeam, setFocusTeam] = useState<string | null>(null);
   const clampScore = (value: number) => Math.min(100, Math.max(0, value));
   const attackScore = (value: number) => clampScore(value * 50);
   const defenceScore = (value: number) => clampScore(-value * 62.5);
@@ -186,13 +187,14 @@ export function PowerRankings({ data }: { data: RankingsResponse }) {
         <h3 className="mb-2 flex items-center gap-1.5 text-sm font-semibold text-pl-text-dim">
           Elo rating this season
           <InfoTooltip text={GLOSSARY.ratingsTrend} align="left" />
+          <span className="font-normal text-pl-text-faint">· tap a team to pick out its line{focusTeam && <> · <button type="button" className="underline" onClick={() => setFocusTeam(null)}>show all</button></>}</span>
         </h3>
         {teams.length === 0 ? (
           <p className="text-xs text-pl-text-faint">
             No matches played yet this season — the trend will fill in once the season kicks off.
           </p>
         ) : (
-          <div className="clip-corner-lg h-96 rounded-xl border border-pl-border bg-pl-850/70 p-4">
+          <div className="clip-corner-lg h-[28rem] rounded-xl border border-pl-border bg-pl-850/70 p-2 sm:h-[38rem] sm:p-4">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={chartData} margin={{ top: 10, right: 30, bottom: 0, left: 0 }}>
                 <CartesianGrid stroke="var(--color-pl-border)" strokeDasharray="3 3" />
@@ -218,14 +220,19 @@ export function PowerRankings({ data }: { data: RankingsResponse }) {
                   contentStyle={{ background: "var(--color-pl-900)", border: "1px solid var(--color-pl-border)", borderRadius: 8 }}
                   labelStyle={{ color: "var(--color-pl-text-faint)" }}
                 />
-                <Legend wrapperStyle={{ fontSize: 10 }} />
+                <Legend
+                  wrapperStyle={{ fontSize: 10, cursor: "pointer" }}
+                  onClick={(entry) => setFocusTeam((current) => (current === entry.value ? null : String(entry.value)))}
+                />
                 {teams.map((team) => (
                   <Line
                     key={team}
                     type="monotone"
                     dataKey={team}
                     stroke={teamColor(team)}
-                    strokeWidth={1.5}
+                    strokeWidth={focusTeam === team ? 3.5 : 1.5}
+                    strokeOpacity={focusTeam && focusTeam !== team ? 0.12 : 1}
+                    onClick={() => setFocusTeam((current) => (current === team ? null : team))}
                     connectNulls
                     dot={(dotProps: { key?: Key | null; cx?: number; cy?: number; index?: number }) => (
                       <TeamCrestDot key={dotProps.key ?? `${team}-${dotProps.index}`} {...dotProps} team={team} lastIndex={lastIndexByTeam[team] ?? -1} />

@@ -413,6 +413,7 @@ def _calibrate_role_priors(player_seasons: pd.DataFrame, seasons: list[str]) -> 
             "quality_rating": round(float(min(95.0, max(30.0, quality))), 1),
             "evidence_minutes": round(evidence_minutes, 1),
             "rating_status": status,
+            "qualifying_seasons": qualifying_seasons,
             "rating_driver": ROLE_LABELS.get(str(latest["position"]), {}).get(
                 str(latest["rating_driver_key"]), str(latest["rating_driver_key"]).replace("_", " ").title()
             ),
@@ -452,6 +453,19 @@ def rate_bootstrap_elements(
         # season output earns the separate Form lift, rather than replacing
         # a validated prior after one or two matches.
         quality = float(prior["quality_rating"]) if status == "established" else None
+        # This season's minutes count as evidence too (they used not to, so a
+        # player who had started every match still read Provisional/Limited).
+        # A full current season is one more qualifying season; Quality then
+        # blends the prior with this season's role output, still capped at 76
+        # until there are two qualifying seasons.
+        if status != "established":
+            current_minutes = _number(element.get("minutes"))
+            past = prior.get("qualifying_seasons", 1 if status == "limited" else 0)
+            seasons = int(past) + (current_minutes >= _PROVISIONAL_MINUTES)
+            if float(prior.get("evidence_minutes", 0.0)) + current_minutes >= _PROVISIONAL_MINUTES:
+                status = "established" if seasons >= 2 else "limited"
+                blended, _ = _quality_score(element, position, prior_quality=prior.get("quality_rating"))
+                quality = blended if seasons >= 2 else min(76.0, blended)
         driver = prior.get("rating_driver") or current_driver
         form = _form_score(element, position)
         live_form = _live_fpl_form_score(element, position)
@@ -470,7 +484,7 @@ def rate_bootstrap_elements(
             "rating_driver": driver,
             "rating_expected_minutes": round(expected_minutes, 1),
             "rating_status": status,
-            "rating_evidence_minutes": round(float(prior.get("evidence_minutes", 0.0)), 1),
+            "rating_evidence_minutes": round(float(prior.get("evidence_minutes", 0.0)) + _number(element.get("minutes")), 1),
             "rating_model_source": "data_led_multiseason_role_evidence",
         }
     return result

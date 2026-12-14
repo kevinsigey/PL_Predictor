@@ -9,7 +9,7 @@
 //
 // The adapter lives in `lib/recordModel.ts`; the backend contract is unchanged.
 
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import type { TrackRecordByMarket, TrackRecordResponse, ValueBetSummary } from "../types";
 import { InfoTooltip } from "./InfoTooltip";
 import { MissesTable } from "./MissesTable";
@@ -187,9 +187,6 @@ export function TrackRecordPanel({ data }: { data: TrackRecordResponse }) {
         </button>
       </h2>
 
-      {/* Calibration chart as hero: full width under the header, above the record. */}
-      <CalibrationBlock series={model.calibration ?? []} markets={model.markets} />
-
       <RecordBlock id="tr-record" title="Record" caption="Every counted pick, whenever it was made; the figure beside each market is the pre-kickoff subset.">
         {model.markets.length > 0 ? (
           <>
@@ -224,6 +221,9 @@ export function TrackRecordPanel({ data }: { data: TrackRecordResponse }) {
         />
       </div>
 
+      {/* Record first, then "does 70% mean 70%" (Kevin, 2026-12-14). */}
+      <CalibrationBlock series={model.calibration ?? []} markets={model.markets} />
+
       {value_bets && <AgainstTheOdds bets={value_bets} />}
 
       <RecordBlock id="tr-week" title="By gameweek">
@@ -253,27 +253,39 @@ export function TrackRecordPanel({ data }: { data: TrackRecordResponse }) {
         </RecordBlock>
       )}
 
-      <div className="flex flex-col gap-5">
-        {gameweeks.map((group) => (
-          <div key={group.gameweek ?? "none"} aria-labelledby={`tr-gw-${group.gameweek ?? "none"}-h`}>
-            <h3 id={`tr-gw-${group.gameweek ?? "none"}-h`} className="mb-1 flex items-center gap-2 text-sm font-semibold text-pl-text-dim">
-              {group.gameweek ? `Gameweek ${group.gameweek}` : "No gameweek data"}
-              <span className="text-xs font-normal text-pl-text-dim">
-                {group.pct_correct === null
-                  ? "No pre-kickoff picks"
-                  : `${((group.pct_correct ?? 0) * 100).toFixed(0)}% correct (${Math.round(group.pct_correct * group.n_fixtures)}/${group.n_fixtures})`}
-              </span>
-            </h3>
-            {group.pct_correct !== null && group.pct_correct_by_market && (
-              <p className="mb-2 text-xs text-pl-text-faint">
-                Exact score {((group.pct_correct_by_market.exact_score ?? 0) * 100).toFixed(0)}% &middot; Goals O/U 2.5{" "}
-                {((group.pct_correct_by_market.over_under_2_5 ?? 0) * 100).toFixed(0)}% &middot; BTTS {((group.pct_correct_by_market.btts ?? 0) * 100).toFixed(0)}%
-              </p>
-            )}
-            <GameweekResultsGrid results={group.fixtures} onSelect={setSelected} />
+      {/* Latest three gameweeks open; the rest fold away. */}
+      {([gameweeks.slice(0, 3), gameweeks.slice(3)] as const).map((list, part) => {
+        const groups = (
+          <div className="flex flex-col gap-5">
+        {list.map((group) => (
+              <div key={group.gameweek ?? "none"} aria-labelledby={`tr-gw-${group.gameweek ?? "none"}-h`}>
+                <h3 id={`tr-gw-${group.gameweek ?? "none"}-h`} className="mb-1 flex items-center gap-2 text-sm font-semibold text-pl-text-dim">
+                  {group.gameweek ? `Gameweek ${group.gameweek}` : "No gameweek data"}
+                  <span className="text-xs font-normal text-pl-text-dim">
+                    {group.pct_correct === null
+                      ? "No pre-kickoff picks"
+                      : `${((group.pct_correct ?? 0) * 100).toFixed(0)}% correct (${Math.round(group.pct_correct * group.n_fixtures)}/${group.n_fixtures})`}
+                  </span>
+                </h3>
+                {group.pct_correct !== null && group.pct_correct_by_market && (
+                  <p className="mb-2 text-xs text-pl-text-faint">
+                    Exact score {((group.pct_correct_by_market.exact_score ?? 0) * 100).toFixed(0)}% &middot; Goals O/U 2.5{" "}
+                    {((group.pct_correct_by_market.over_under_2_5 ?? 0) * 100).toFixed(0)}% &middot; BTTS {((group.pct_correct_by_market.btts ?? 0) * 100).toFixed(0)}%
+                  </p>
+                )}
+                <GameweekResultsGrid results={group.fixtures} onSelect={setSelected} />
+              </div>
+            ))}
           </div>
-        ))}
-      </div>
+        );
+        if (part === 0) return <Fragment key="recent">{groups}</Fragment>;
+        return list.length === 0 ? null : (
+          <details key="earlier" className="rounded-xl border border-pl-border bg-pl-850/30">
+            <summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-pl-text">Earlier gameweeks ({list.length})</summary>
+            <div className="p-4 pt-0">{groups}</div>
+          </details>
+        );
+      })}
 
       {selected && <FixtureModal eventId={selected} onClose={() => setSelected(null)} explain={api.explain} loadContext={api.loadContext} />}
 

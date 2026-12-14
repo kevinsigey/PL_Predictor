@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { Explanation, MatchupContext } from "../predictor-ui";
 import { FixtureExplainer, SignalRows, type Signal } from "../predictor-ui";
 import { panelFacts } from "../predictor-ui/lib/panelFacts";
-import type { FixtureDetail, FixturePlayerReview, FixturePlayers, FixturePostMatch, FixtureValueBetSnapshot, TrackRecordSummary } from "../types";
+import type { FixtureDetail, FixturePlayerReview, FixturePlayers, FixturePostMatch, FixtureValueBetSnapshot } from "../types";
 import {
   fetchSignals,
   api,
@@ -44,6 +44,14 @@ function americanOdds(decimalOdds: number) {
 
 function marketType(market: string) {
   return ["home_win", "draw", "away_win"].includes(market) ? "Match result" : "Goals total";
+}
+
+function marketName(market: string, home: string, away: string): string {
+  const names: Record<string, string> = {
+    home_win: `${home} win`, draw: "Draw", away_win: `${away} win`,
+    over_2_5: "Over 2.5 goals", under_2_5: "Under 2.5 goals", btts_yes: "Both teams score", btts_no: "Not both teams score",
+  };
+  return names[market] ?? market.replaceAll("_", " ");
 }
 
 function OverUnderRow({ label, lam, line, over, postMatchHit, modelCall }: { label: string; lam: number; line: number; over: number; postMatchHit?: boolean; modelCall?: boolean }) {
@@ -179,7 +187,6 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
   const [playerReview, setPlayerReview] = useState<FixturePlayerReview | null>(null);
   const [playerReviewError, setPlayerReviewError] = useState<string | null>(null);
   const [playerReviewLoading, setPlayerReviewLoading] = useState(false);
-  const [recordSummary, setRecordSummary] = useState<TrackRecordSummary | null>(null);
   // Spec §4's signal rows. `[]` and never null once settled, and `[]` is also what
   // every failure leaves behind -- see the effect below.
   const [signals, setSignals] = useState<Signal[]>([]);
@@ -195,33 +202,6 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
         : { tiles: [], segments: [], legend: [] as never[] },
     [detail],
   );
-
-  // The record strip's two numbers, read out of the track record rather than
-  // computed by this page. `RecordStrip` prints `hits/settled` and reads the
-  // proportion off the bar's width, so a percentage is never derived here: the
-  // strip exists because the facts carry two counts and no third number.
-  //
-  // It reads `pre_kickoff`, NOT the headline. The label says "made before
-  // kickoff" and that is a claim: since the 2026-10-01 reversal
-  // `n_resolved_fixtures` / `pct_correct_overall` count every recorded pick,
-  // whenever it was made, so reading the headline here would put picks made
-  // after the start under a heading saying they were made before it — on the
-  // surface a reader trusts most, beside a started fixture's stored pick.
-  //
-  // `null` until the fetch resolves, so the strip never flashes 0/0 at a
-  // record that has not arrived yet, and `null` when `pre_kickoff` is absent
-  // (a snapshot baked before the field existed) rather than falling back to the
-  // headline — a fallback here is precisely the mislabel above.
-  const record = useMemo(() => {
-    const pre = recordSummary?.pre_kickoff;
-    if (!recordSummary || !pre) return null;
-    const settled = pre.n_resolved_fixtures;
-    return {
-      label: "Picks made before kickoff",
-      hits: Math.round((pre.pct_correct_overall ?? 0) * settled),
-      settled,
-    };
-  }, [recordSummary]);
 
   // The flow's state, derived ONCE and used for BOTH the bundle below and the
   // `state` prop, because the rule this PR adds is a rule about the PAIR: the
@@ -365,14 +345,6 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
     return () => { cancelled = true; };
   }, [eventId]);
 
-  // The track record is the site's, not this fixture's, so it is fetched once
-  // when the modal opens and never re-fetched as the reader moves between
-  // fixtures. One request, and it is not the explainer's: it asks for a record
-  // the site already publishes, and the block is on screen before it lands.
-  // Guarded by the same `cancelled` flag the detail fetch uses, so an unmount
-  // mid-flight cannot setState. A failure here costs one strip -- the modal is
-  // complete without it, so it says nothing rather than reporting an error
-  // about a figure the reader never asked for.
   // The signal rows (spec §4). Fetched here, on open, rather than from behind any
   // paid control: §2 makes signals INSTANT — computed from stored data, "no model
   // call" — so putting them behind a click would make a free computed row a paid
@@ -435,19 +407,6 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
   }, [eventId, detail]);
 
   useEffect(() => {
-    let cancelled = false;
-    api
-      .trackRecord()
-      .then((response) => {
-        if (!cancelled) setRecordSummary(response.summary);
-      })
-      .catch(() => {});
-    return () => {
-      cancelled = true;
-    };
-  }, []);
-
-  useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -474,36 +433,8 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
               this modal is the evidence for. The flow renders from facts this
               modal already holds, with no request; the AI summary sits behind
               the button and costs nothing until a reader asks. */}
-          {detail && !detail.post_match && (
-            <div className="mb-4 rounded-xl border border-pl-border bg-pl-850/50 px-4 py-3">
-              <MarketHeadline
-                home={detail.team_home}
-                away={detail.team_away}
-                market={detail.has_live_odds && !detail.odds_is_stale && detail.home_win.implied != null && detail.draw.implied != null && detail.away_win.implied != null ? { home: detail.home_win.implied, draw: detail.draw.implied, away: detail.away_win.implied } : null}
-                model={{ home: detail.home_win.prob, draw: detail.draw.prob, away: detail.away_win.prob }}
-                showModel={false}
-              />
-            </div>
-          )}
-          {explain && detail && (
-            <div className="mb-6">
-              <FixtureExplainer
-                sport={sport}
-                state={flowState}
-                bundle={flowBundle}
-                request={() => explain(sport, eventId)}
-                loadContext={loadContext}
-                fixtureId={eventId}
-                extras={{ tiles: panel.tiles, segments: panel.segments, legend: panel.legend, record: record ?? undefined, moment: "kickoff" }}
-              />
-            </div>
-          )}
-
-          {error && <div className="text-sm text-loss">{error}</div>}
-          {!detail && !error && <div className="flex h-64 items-center justify-center text-pl-text-faint">Loading…</div>}
-
           {detail && (
-            <div className="flex flex-col gap-6">
+            <div className="mb-4">
               <div className="flex items-center justify-center gap-10">
                 <div className="flex flex-col items-center gap-2">
                   <TeamBadge team={detail.team_home} size="lg" />
@@ -531,6 +462,56 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
                 </div>
               </div>
 
+            </div>
+          )}
+          {detail && !detail.post_match && (
+            <div className="mb-4 rounded-xl border border-pl-border bg-pl-850/50 px-4 py-3">
+              <MarketHeadline
+                home={detail.team_home}
+                away={detail.team_away}
+                market={detail.has_live_odds && !detail.odds_is_stale && detail.home_win.implied != null && detail.draw.implied != null && detail.away_win.implied != null ? { home: detail.home_win.implied, draw: detail.draw.implied, away: detail.away_win.implied } : null}
+                model={{ home: detail.home_win.prob, draw: detail.draw.prob, away: detail.away_win.prob }}
+                showModel={false}
+              />
+              {detail.recommended_bet && new Date(detail.commence_time).getTime() > Date.now() ? (
+                <p className="mt-2 text-sm text-pl-text">
+                  <span className="font-semibold text-pl-cyan">Value bet:</span>{" "}
+                  {marketName(detail.recommended_bet.market, detail.team_home, detail.team_away)} at {americanOdds(detail.recommended_bet.price)} ({detail.recommended_bet.bookmaker}) ·{" "}
+                  model {(detail.recommended_bet.probability * 100).toFixed(0)}% vs market {(detail.recommended_bet.implied_probability * 100).toFixed(0)}% ·{" "}
+                  <span className="font-mono font-semibold text-pl-cyan">+{(detail.recommended_bet.edge * 100).toFixed(1)}% edge</span>
+                </p>
+              ) : (
+                <p className="mt-2 text-sm text-pl-text-faint">
+                  {new Date(detail.commence_time).getTime() <= Date.now()
+                    ? "Kickoff has passed, so pre-match odds no longer give a value bet."
+                    : detail.odds_is_stale
+                      ? "Odds are out of date, so no value bet is shown."
+                      : detail.has_live_odds
+                        ? "No value bet: no price clears the edge filters."
+                        : "No value bet yet: live odds have not loaded."}
+                </p>
+              )}
+            </div>
+          )}
+          {explain && detail && (
+            <div className="mb-6">
+              <FixtureExplainer
+                sport={sport}
+                state={flowState}
+                bundle={flowBundle}
+                request={() => explain(sport, eventId)}
+                loadContext={loadContext}
+                fixtureId={eventId}
+                extras={{ tiles: panel.tiles, segments: panel.segments, legend: panel.legend, moment: "kickoff" }}
+              />
+            </div>
+          )}
+
+          {error && <div className="text-sm text-loss">{error}</div>}
+          {!detail && !error && <div className="flex h-64 items-center justify-center text-pl-text-faint">Loading…</div>}
+
+          {detail && (
+            <div className="flex flex-col gap-6">
               {detail.data_confidence === "new" && (
                 <div className="flex items-center gap-2 rounded-lg bg-pl-850/60 px-3 py-2 text-sm text-pl-text-dim">
                   <span className="rounded bg-pl-700/60 px-1.5 py-0.5 font-semibold text-pl-text-dim">new team</span>
@@ -580,7 +561,7 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
                   </div>
                 )}
                 {!(detail.post_match && !detail.actual_stats) && (
-                  <p className="mt-2 text-sm text-pl-text-faint">{detail.actual_stats ? "Final team totals reported by the match-data feed. Possession is shown whenever the source provides it." : "Rest is fixture congestion; the other rows are each team&apos;s rolling per-match profile, not live betting lines."}</p>
+                  <p className="mt-2 text-sm text-pl-text-faint">{detail.actual_stats ? "Final team totals reported by the match-data feed. Possession is shown whenever the source provides it." : "Rest is fixture congestion; the other rows are each team's rolling per-match profile, not live betting lines."}</p>
                 )}
               </section>
 
@@ -607,7 +588,9 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
                 </section>
               )}
 
-              <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+              <details className="group rounded-xl border border-pl-border bg-pl-850/30">
+              <summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-pl-text">Scorelines, head-to-head &amp; more calls</summary>
+              <div className="grid grid-cols-1 gap-6 p-4 pt-0 lg:grid-cols-2">
                 <div className="flex flex-col gap-6">
                   <section>
                     <h3 className="mb-2 flex items-center gap-1.5 text-sm font-semibold text-pl-text-dim">
@@ -680,18 +663,6 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
                       )}
                     </h3>
                     <div className="flex flex-col gap-1.5">
-                      {!detail.post_match && detail.recommended_bet && (
-                        <div className="flex flex-col gap-0.5 rounded-lg bg-pl-850/60 px-3 py-2 text-sm">
-                          <span className="text-pl-text-dim">Best observed price</span>
-                          <span className="font-semibold text-pl-text">
-                            {americanOdds(detail.recommended_bet.price)} at {detail.recommended_bet.bookmaker} ·{" "}
-                            <span className="font-mono font-semibold text-pl-cyan">
-                              +{(detail.recommended_bet.edge * 100).toFixed(1)}%
-                            </span>{" "}
-                            edge
-                          </span>
-</div>
-                      )}
                       {hasNumber(detail.home_2plus_prob) && (
                         <MarketBar
                           label={
@@ -759,10 +730,13 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
                   </section>
                 </div>
               </div>
+              </details>
 
-              <section>
+              <details className="rounded-xl border border-pl-border bg-pl-850/30">
+              <summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-pl-text">Likely scorers &amp; assists</summary>
+              <section className="p-4 pt-0">
                 <h3 className="mb-2 flex items-center gap-1.5 text-sm font-semibold text-pl-text-dim">
-                  Likely scorers &amp; assists
+                  Anytime scorer odds
                   <InfoTooltip text={GLOSSARY.anytimeScorer} align="left" />
                   <InfoTooltip text={GLOSSARY.playerAvailability} align="left" />
                 </h3>
@@ -779,15 +753,15 @@ export function FixtureModal({ eventId, onClose, explain, loadContext, sport = "
               </section>
 
               {players && (
-                <ModelTopCalls
+                <div className="p-4 pt-0"><ModelTopCalls
                   homeTeam={detail.team_home}
                   awayTeam={detail.team_away}
                   homePlayers={players.home_players}
                   awayPlayers={players.away_players}
                   kickoff={detail.commence_time}
-                />
+                /></div>
               )}
-
+              </details>
 
             </div>
           )}

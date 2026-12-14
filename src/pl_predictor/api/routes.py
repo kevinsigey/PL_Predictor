@@ -2322,6 +2322,12 @@ def get_power_rankings():
             current_teams=current_teams or set(),
             form_weight=0.75,
             games_played=games_played,
+            # Attack/defence bars: a time-decayed fit including this season,
+            # refit only when a new result lands (the key carries the count).
+            current_model=_cached(
+                f"rankings_current_dc_{current_season}_{len(season_matches)}",
+                lambda: scoreline.fit_dixon_coles(matches_df), ttl=24 * 3600,
+            ),
         ),
         ttl=_LIVE_CACHE_TTL_SECONDS,
     )

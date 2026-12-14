@@ -214,7 +214,8 @@ def elo_pi_power_rankings(elo, pi, current_teams: set[str], games_played: dict[s
 
 
 def blended_form_power_rankings(
-    prior_model, elo, pi, current_teams: set[str], form_weight: float, games_played: dict[str, int] | None = None
+    prior_model, elo, pi, current_teams: set[str], form_weight: float, games_played: dict[str, int] | None = None,
+    current_model=None,
 ) -> list[dict]:
     """Blend a fixed pre-season prior with an online Elo/Pi form signal.
 
@@ -245,19 +246,34 @@ def blended_form_power_rankings(
     prior_scores = standardise({team: prior_by_team[team]["net_strength"] for team in teams})
     form_scores = standardise({team: form_by_team[team]["net_strength"] for team in teams})
     rows = []
+    # The order stays the prior/form blend. The displayed attack and defence
+    # come from `current_model` when given (a fit that includes this season,
+    # shrunk toward average by games played); the pre-season prior alone
+    # would freeze them at last season's values.
+    # Teams the prior already knew keep the fit's own values; only teams new to
+    # the league are shrunk toward average until they have games (power_rankings()).
+    if current_model:
+        raw = {row["team"]: row for row in _raw_parameters(current_model, current_teams)}
+        shrunk = {row["team"]: row for row in power_rankings(current_model, current_teams, games_played)}
+        shown = {team: (raw[team] if prior_by_team.get(team, {}).get("fitted") and team in raw else shrunk[team])
+                 for team in shrunk}
+    else:
+        shown = {}
     for team in teams:
         prior_row = prior_by_team[team]
         form_row = form_by_team[team]
+        games = form_row["games_played"] or 0
         rows.append(
             {
                 **prior_row,
+                **({key: shown[team][key] for key in ("attack", "defence", "fitted")} if team in shown else {}),
                 "net_strength": float((1.0 - form_weight) * prior_scores[team] + form_weight * form_scores[team]),
                 "elo": form_row["elo"],
                 "pi": form_row["pi"],
                 "form_weight": form_weight,
                 "ranking_method": "preseason_elo_pi_blend",
                 "games_played": form_row["games_played"],
-                "confidence": "limited" if form_row["games_played"] else "preseason",
+                "confidence": "established" if games >= _ESTABLISHED_GAMES_THRESHOLD else ("limited" if games else "preseason"),
             }
         )
     return sorted(rows, key=lambda row: -row["net_strength"])
