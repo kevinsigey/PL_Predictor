@@ -250,7 +250,15 @@ def blended_form_power_rankings(
     # come from `current_model` when given (a fit that includes this season,
     # shrunk toward average by games played); the pre-season prior alone
     # would freeze them at last season's values.
-    shown = {row["team"]: row for row in power_rankings(current_model, current_teams, games_played)} if current_model else {}
+    # Teams the prior already knew keep the fit's own values; only teams new to
+    # the league are shrunk toward average until they have games (power_rankings()).
+    if current_model:
+        raw = {row["team"]: row for row in _raw_parameters(current_model, current_teams)}
+        shrunk = {row["team"]: row for row in power_rankings(current_model, current_teams, games_played)}
+        shown = {team: (raw[team] if prior_by_team.get(team, {}).get("fitted") and team in raw else shrunk[team])
+                 for team in shrunk}
+    else:
+        shown = {}
     for team in teams:
         prior_row = prior_by_team[team]
         form_row = form_by_team[team]
@@ -258,7 +266,7 @@ def blended_form_power_rankings(
         rows.append(
             {
                 **prior_row,
-                **({"attack": shown[team]["attack"], "defence": shown[team]["defence"]} if team in shown else {}),
+                **({key: shown[team][key] for key in ("attack", "defence", "fitted")} if team in shown else {}),
                 "net_strength": float((1.0 - form_weight) * prior_scores[team] + form_weight * form_scores[team]),
                 "elo": form_row["elo"],
                 "pi": form_row["pi"],

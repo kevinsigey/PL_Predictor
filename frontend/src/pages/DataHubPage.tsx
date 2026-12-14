@@ -72,7 +72,14 @@ export function DataHubPage({ initialTab }: { initialTab?: string }) {
       // offsetParent is null while this tab's wrapper is hidden.
       if (!document.hidden && rootRef.current?.offsetParent) void load(true);
     }, REFRESH_INTERVAL_MS);
-    return () => window.clearInterval(id);
+    // A hidden tab skips the minute refresh, so catch up when it is shown again
+    // (unforced: the client's 45 s read cache absorbs quick tab flicks).
+    const root = rootRef.current;
+    const observer = root && "IntersectionObserver" in window
+      ? new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) void load(); })
+      : null;
+    if (root && observer) observer.observe(root);
+    return () => { window.clearInterval(id); observer?.disconnect(); };
   }, [load]);
 
   const refresh = async () => {

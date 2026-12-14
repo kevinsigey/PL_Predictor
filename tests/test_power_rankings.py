@@ -107,3 +107,19 @@ def test_blend_is_established_at_ten_games_and_shows_this_seasons_strengths():
     order = [r["team"] for r in power_rankings.blended_form_power_rankings(
         StrongArsenalPrior(), elo, pi, games_played={"Arsenal": 15, "Hull": 9}, **kwargs)]
     assert order[0] == "Arsenal"                                         # ranking order is unchanged by the bars
+
+
+def test_blend_bars_keep_known_teams_unshrunk_and_mark_promoted_sides_fitted():
+    class ThisSeason:   # includes promoted Coventry, unknown to the prior
+        def get_params(self):
+            return {"attack_Hull": 1.0, "defence_Hull": 0.9, "attack_Arsenal": 2.0, "defence_Arsenal": 0.2,
+                    "attack_Coventry": 1.6, "defence_Coventry": 1.2}
+
+    teams = {"Arsenal", "Hull", "Coventry"}
+    rows = {r["team"]: r for r in power_rankings.blended_form_power_rankings(
+        StrongArsenalPrior(), Ratings({"Arsenal": 1770.0, "Hull": 1510.0, "Coventry": 1500.0}),
+        Ratings({"Arsenal": 1.4, "Hull": 0.1, "Coventry": 0.0}), current_teams=teams, form_weight=0.75,
+        games_played={"Arsenal": 15, "Hull": 15, "Coventry": 15}, current_model=ThisSeason())}
+    assert rows["Arsenal"]["attack"] == 2.0                      # known team: the fit's own value
+    assert rows["Coventry"]["fitted"] is True                    # no "placeholder rating" badge
+    assert 1.0 < rows["Coventry"]["attack"] < 1.6                # promoted: shrunk toward average
