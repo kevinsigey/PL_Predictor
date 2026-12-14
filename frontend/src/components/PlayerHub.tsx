@@ -6,7 +6,7 @@ import { GLOSSARY } from "../lib/glossary";
 type SortKey = keyof Pick<PlayerHubPlayer, "name" | "team" | "position" | "overall_rating" | "quality_rating" | "form_rating" | "live_form_rating" | "live_form_vs_quality" | "current_impact_rating" | "minutes" | "starts" | "goals" | "assists" | "xg" | "xa" | "xgi" | "threat" | "creativity" | "ict" | "bps" | "bonus">;
 
 const COLUMNS: Array<{ key: SortKey; label: string; tooltip?: string; numeric?: boolean; core?: true; cell: (p: PlayerHubPlayer) => ReactNode }> = [
-  { key: "name", label: "Player" , cell: (p) => <td className="px-2 py-2 font-semibold text-pl-text">{p.name}<span className="ml-1 text-xs font-normal text-pl-text-faint">{p.rating_driver ?? ""}</span></td>, core: true },
+  { key: "name", label: "Player" , cell: (p) => <td className="px-2 py-2 font-semibold text-pl-text">{p.name}{p.rating_driver && <span className="block text-xs font-normal text-pl-text-faint">{p.rating_driver}</span>}</td>, core: true },
   { key: "team", label: "Team" , cell: (p) => <td className="px-2 py-2">{p.team}</td>, core: true },
   { key: "position", label: "Pos" , cell: (p) => <td className="px-2 py-2">{p.position}</td>, core: true },
   { key: "overall_rating", label: "Overall", tooltip: "Overall combines multi-season observed, role-aware Quality with a capped current Form lift. It never uses FPL point projections or match predictions; players with limited evidence are labelled rather than ranked.", numeric: true , cell: (p) => <OverallCell player={p} />, core: true },
@@ -68,6 +68,7 @@ export function PlayerHub({ data }: { data: PlayerHubResponse }) {
   const [availabilityFilter, setAvailabilityFilter] = useState("ALL");
   const [minimumOverall, setMinimumOverall] = useState("");
   const [groupBy, setGroupBy] = useState<GroupBy>("none");
+  const [showFilters, setShowFilters] = useState(false);
   const [page, setPage] = useState(1);
   const teams = useMemo(() => [...new Set(data.players.map((player) => player.team))].sort(), [data.players]);
   const players = useMemo(() => {
@@ -103,6 +104,7 @@ export function PlayerHub({ data }: { data: PlayerHubResponse }) {
     }
     setPage(1);
   };
+  const activeFilters = [teamFilter !== "ALL", availabilityFilter !== "ALL", minimumOverall !== "", groupBy !== "none"].filter(Boolean).length;
   const updateFilter = (setValue: (value: string) => void, value: string) => { setValue(value); setPage(1); };
 
   return (
@@ -110,7 +112,7 @@ export function PlayerHub({ data }: { data: PlayerHubResponse }) {
       <div className="mb-3 flex flex-wrap items-end justify-between gap-3">
         <div>
           <h3 className="text-lg font-semibold text-pl-text">Player ratings &amp; form</h3>
-          <p className="mt-1 text-sm text-pl-text-dim">Overall is durable Quality plus a capped current-form lift. Read Quality beside it, then Live Form and vs Quality to see who is outperforming their usual level. This season's minutes count. Provisional means fewer than 900 Premier League minutes in total, so no Overall yet; one full season (≥900 minutes) is rated but capped at 76 Quality until a second.</p>
+          <p className="mt-1 text-sm text-pl-text-dim"><b className="text-pl-text">Overall</b> = how good a player usually is, nudged by current form. <b className="text-pl-text">Form</b> = recent games only. <b className="text-pl-text">Provisional</b> = under 900 Premier League minutes, so no Overall yet.</p>
           <p className="mt-1 text-xs text-pl-text-faint">Rated on {(data.rating_model_source ?? "season form").replaceAll("_", " ")}, {data.data_freshness ?? "cached FPL data"}</p>
         </div>
         <label className="text-xs font-semibold text-pl-text-faint">
@@ -119,17 +121,22 @@ export function PlayerHub({ data }: { data: PlayerHubResponse }) {
         </label>
       </div>
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-          {Object.entries(data.leaderboards ?? {}).map(([position, leaders]) => <div key={position} className="rounded-xl border border-pl-border bg-pl-850/40 p-3"><p className="flex items-center gap-1 text-xs font-semibold text-pl-text-dim">Top {position} form<InfoTooltip text="Sorted by Live Form, not Overall. Players with Provisional or Limited evidence can still feature here because this panel reports what they are doing now, but they do not receive an Overall rank until their role evidence is sustained." align="left" /></p>{leaders.map((player) => <div key={player.id} className="mt-2 flex items-center justify-between text-xs"><span className="min-w-0 truncate font-semibold text-pl-text">{player.name}</span><span className="shrink-0 text-pl-text-dim">{player.quality_rating === null ? <span className="text-pl-pink">Provisional</span> : <>Q {(player.quality_rating ?? 0).toFixed(0)} · </>}<span className="text-pl-pink">{(player.live_form_rating ?? 0).toFixed(0)}</span></span></div>)}</div>)}
+          {Object.entries(data.leaderboards ?? {}).map(([position, leaders]) => <div key={position} className="rounded-xl border border-pl-border bg-pl-850/40 p-3"><p className="flex items-center gap-1 text-xs font-semibold text-pl-text-dim">Top {position} form<InfoTooltip text="Sorted by Live Form, not Overall. Players with Provisional or Limited evidence can still feature here because this panel reports what they are doing now, but they do not receive an Overall rank until their role evidence is sustained." align="left" /></p>{leaders.map((player) => <div key={player.id} className="mt-2 flex items-center justify-between text-xs"><span className="min-w-0 truncate font-semibold text-pl-text">{player.name}</span><span className="shrink-0 text-pl-text-dim">{player.quality_rating === null ? <span className="text-pl-pink">Provisional · </span> : <>Quality {(player.quality_rating ?? 0).toFixed(0)} · </>}<span className="text-pl-pink">Form {(player.live_form_rating ?? 0).toFixed(0)}</span></span></div>)}</div>)}
       </div>
       <div className="flex flex-wrap items-end gap-3 rounded-xl border border-pl-border bg-pl-850/40 p-3 text-xs text-pl-text-dim">
         <div className="flex gap-1 rounded-lg border border-pl-border p-1">
           {["ALL", "GK", "DEF", "MID", "FWD"].map((position) => <button key={position} onClick={() => updateFilter(setPositionFilter, position)} className={`rounded-md px-2 py-1.5 font-semibold ${positionFilter === position ? "bg-pl-pink text-pr-accent-ink" : "hover:text-pl-text"}`}>{position === "ALL" ? "All positions" : position}</button>)}
         </div>
+        <button type="button" aria-pressed={allStats} onClick={() => setAllStats((v) => !v)} className={`rounded-lg border border-pl-border px-2 py-1.5 font-semibold ${allStats ? "bg-pl-pink text-pr-accent-ink" : "hover:text-pl-text"}`}>{allStats ? "Fewer stats" : "More stats"}</button>
+        <button type="button" aria-expanded={showFilters} onClick={() => setShowFilters((v) => !v)} className={`rounded-lg border border-pl-border px-2 py-1.5 font-semibold ${showFilters ? "bg-pl-pink text-pr-accent-ink" : "hover:text-pl-text"}`}>Filters{activeFilters > 0 ? ` (${activeFilters})` : ""}</button>
+        {showFilters && (
+          <div className="flex w-full flex-wrap items-end gap-3">
         <label>Team <select value={teamFilter} onChange={(event) => updateFilter(setTeamFilter, event.target.value)} className="ml-1 rounded border border-pl-border bg-pl-900 px-2 py-1.5 text-pl-text"><option value="ALL">All</option>{teams.map((team) => <option key={team} value={team}>{team}</option>)}</select></label>
         <label>Status <select value={availabilityFilter} onChange={(event) => updateFilter(setAvailabilityFilter, event.target.value)} className="ml-1 rounded border border-pl-border bg-pl-900 px-2 py-1.5 text-pl-text"><option value="ALL">All</option><option value="READY">Available</option><option value="FLAGGED">Flagged</option></select></label>
         <label>Min overall <input value={minimumOverall} onChange={(event) => updateFilter(setMinimumOverall, event.target.value)} inputMode="numeric" placeholder="Any" className="ml-1 w-14 rounded border border-pl-border bg-pl-900 px-2 py-1.5 text-pl-text" /></label>
-        <button type="button" aria-pressed={allStats} onClick={() => setAllStats((v) => !v)} className={`rounded-lg border border-pl-border px-2 py-1.5 font-semibold ${allStats ? "bg-pl-pink text-pr-accent-ink" : "hover:text-pl-text"}`}>{allStats ? "Fewer stats" : "More stats"}</button>
-        <div className="ml-auto flex gap-1 rounded-lg border border-pl-border p-1"><span className="px-1 py-1.5 text-pl-text-faint">Group</span>{(["none", "team", "position"] as GroupBy[]).map((mode) => <button key={mode} onClick={() => { setGroupBy(mode); setPage(1); }} className={`rounded-md px-2 py-1.5 font-semibold capitalize ${groupBy === mode ? "bg-pl-pink text-pr-accent-ink" : "hover:text-pl-text"}`}>{mode}</button>)}</div>
+        <div className="flex gap-1 rounded-lg border border-pl-border p-1"><span className="px-1 py-1.5 text-pl-text-faint">Group</span>{(["none", "team", "position"] as GroupBy[]).map((mode) => <button key={mode} onClick={() => { setGroupBy(mode); setPage(1); }} className={`rounded-md px-2 py-1.5 font-semibold capitalize ${groupBy === mode ? "bg-pl-pink text-pr-accent-ink" : "hover:text-pl-text"}`}>{mode}</button>)}</div>
+          </div>
+        )}
       </div>
       <div className="overflow-x-auto rounded-xl border border-pl-border">
         <table className={`w-full text-left text-xs ${allStats ? "min-w-[1220px]" : "min-w-[560px]"}`}>
