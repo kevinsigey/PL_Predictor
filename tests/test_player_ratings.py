@@ -287,8 +287,10 @@ def test_missing_history_does_not_make_the_current_top_rank_elite():
         [_element(1, xg=2, xa=2), _element(2, xg=1, xa=1)], {3: "MID"}
     )
 
-    assert {row["rating_status"] for row in ratings.values()} == {"provisional"}
-    assert {row["overall_rating"] for row in ratings.values()} == {None}
+    # A full current season with no history is rated now (2026-12-14), but
+    # Quality stays capped until a second qualifying season.
+    assert {row["rating_status"] for row in ratings.values()} == {"limited"}
+    assert all(row["quality_rating"] <= 76.0 for row in ratings.values())
 
 
 def test_form_needs_minutes_underlying_and_actual_evidence():
@@ -423,3 +425,22 @@ def test_historical_form_does_not_carry_fpl_element_ids_between_seasons():
     new_season_first_match = form[form["season"] == "2024-25"].iloc[0]
 
     assert pd.isna(new_season_first_match["goals_per90_last3"])
+
+
+def test_current_season_minutes_count_toward_rating_status():
+    from pl_predictor.models import player_ratings as pr
+    base = {"id": 1, "element_type": 2, "web_name": "Hill", "first_name": "A", "second_name": "Hill",
+            "minutes": 1350, "starts": 15, "status": "a", "chance_of_playing_next_round": 100}
+    # one past qualifying season + a full current season -> established, rated
+    one_past = {"quality_rating": 60.0, "evidence_minutes": 2500.0, "rating_status": "limited", "qualifying_seasons": 1}
+    # new to the league but a full current season -> limited, rated (capped)
+    new = {}
+    for prior, status in ((one_past, "established"), (new, "limited")):
+        key = pr._element_name_key(base)
+        row = pr.rate_bootstrap_elements([base], {2: "DEF"}, historical_priors={key: prior} if prior else {})[1]
+        assert row["rating_status"] == status
+        assert row["overall_rating"] is not None
+    # few minutes anywhere -> still provisional, unrated
+    short = {**base, "minutes": 200, "starts": 2}
+    row = pr.rate_bootstrap_elements([short], {2: "DEF"}, historical_priors={})[1]
+    assert row["rating_status"] == "provisional" and row["overall_rating"] is None

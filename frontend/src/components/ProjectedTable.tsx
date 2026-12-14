@@ -33,14 +33,12 @@ function ordinal(n: number): string {
   }
 }
 
-function PositionDelta({ position, delta }: { position: number | null; delta: number | null }) {
-  if (position === null || delta === null) {
-    return <span className="text-pl-text-faint">—</span>;
-  }
+// The predicted finish, and how far the club's real position today is from it.
+function PositionDelta({ predicted, delta }: { predicted: number; delta: number | null }) {
   return (
     <span className="inline-flex items-center gap-1.5">
-      <span className="text-pl-text-dim">{ordinal(position)}</span>
-      {delta === 0 ? (
+      <span className="text-pl-text-dim">{ordinal(predicted)}</span>
+      {delta === null ? null : delta === 0 ? (
         <span className="text-pl-text-faint">on track</span>
       ) : (
         <span className={`inline-flex items-center gap-0.5 font-semibold ${delta > 0 ? "text-win" : "text-loss"}`}>
@@ -56,6 +54,10 @@ function PositionDelta({ position, delta }: { position: number | null; delta: nu
 export function ProjectedTable({ data, teams }: { data: ProjectedTableResponse; teams?: TeamHubTeam[] }) {
   const [open, setOpen] = useState<string | null>(null);
   const detail = new Map((teams ?? []).map((team) => [team.team, team]));
+  // Live league order; before a ball is kicked, fall back to the prediction.
+  const rows = [...data.table].sort(
+    (a, b) => (a.current_position ?? a.projected_position) - (b.current_position ?? b.projected_position),
+  );
   return (
     <div>
       <h3 className="mb-2 flex items-center gap-1.5 text-sm text-pl-text-dim">
@@ -75,9 +77,9 @@ export function ProjectedTable({ data, teams }: { data: ProjectedTableResponse; 
               <th className="px-3 py-2 text-right">Proj. GD</th>
               <th className="px-3 py-2 text-right">
                 <span className="inline-flex items-center gap-1">
-                  Now
+                  Predicted finish
                   <InfoTooltip
-                    text="Where they sit in the real table today. ▲ means higher than the model expects them to finish, ▼ lower."
+                    text="Where the model expects them to finish. ▲ means they sit higher today than that, ▼ lower."
                     align="left"
                   />
                 </span>
@@ -85,8 +87,9 @@ export function ProjectedTable({ data, teams }: { data: ProjectedTableResponse; 
             </tr>
           </thead>
           <tbody>
-            {data.table.map((row) => {
-              const zone = zoneFor(row.projected_position);
+            {rows.map((row) => {
+              const position = row.current_position ?? row.projected_position;
+              const zone = zoneFor(position);
               const team = detail.get(row.team);
               const isOpen = open === row.team && team !== undefined;
               return (
@@ -102,7 +105,7 @@ export function ProjectedTable({ data, teams }: { data: ProjectedTableResponse; 
                         className={`inline-block text-sm font-bold text-pl-text-faint transition-transform ${isOpen ? "rotate-90" : ""}`}>›</button>
                     )}
                   </td>
-                  <td className="px-3 py-2 text-pl-text-faint">{row.projected_position}</td>
+                  <td className="px-3 py-2 text-pl-text-faint">{position}</td>
                   <td className="px-3 py-2">
                     <div className="flex items-center gap-2">
                       <TeamBadge team={row.team} size="sm" />
@@ -117,7 +120,7 @@ export function ProjectedTable({ data, teams }: { data: ProjectedTableResponse; 
                     {row.projected_goal_diff}
                   </td>
                   <td className="px-3 py-2 text-right">
-                    <PositionDelta position={row.current_position} delta={row.position_delta} />
+                    <PositionDelta predicted={row.projected_position} delta={row.position_delta} />
                   </td>
                 </tr>
                 {isOpen && (
