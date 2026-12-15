@@ -78,11 +78,11 @@ function MetricBar({ score, color, direction }: { score: number; color: string; 
   );
 }
 
-function RankingRow({ rank, team, attackScore, defenceScore, confidence, fitted }: { rank: number; team: string; attackScore: number; defenceScore: number; confidence: TeamRanking["confidence"]; fitted: boolean }) {
+function RankingRow({ rank, team, rating, attackScore, defenceScore, confidence, fitted }: { rank: number; team: string; rating: number; attackScore: number; defenceScore: number; confidence: TeamRanking["confidence"]; fitted: boolean }) {
   const badge = badgeFor(confidence, fitted);
 
   return (
-    <div className="grid grid-cols-[1.25rem_1.5rem_minmax(6rem,1fr)_auto_minmax(5rem,1fr)_1px_minmax(5rem,1fr)] items-center gap-2 rounded-lg bg-pl-850/60 px-3 py-2">
+    <div className="grid grid-cols-[1.25rem_1.5rem_minmax(5rem,1fr)_auto_2.25rem_minmax(4rem,1fr)_1px_minmax(4rem,1fr)] items-center gap-2 rounded-lg bg-pl-850/60 px-3 py-2">
       <span className="text-right text-xs font-semibold text-pl-text-faint">{rank}</span>
       <TeamBadge team={team} size="sm" />
       <span className="truncate text-sm text-pl-text">{team}</span>
@@ -92,6 +92,7 @@ function RankingRow({ rank, team, attackScore, defenceScore, confidence, fitted 
           <InfoTooltip text={badge.tooltip} align="left" />
         </span>
       )}
+      <span className="col-start-5 text-center font-mono text-base font-bold tabular-nums text-pl-text">{rating}</span>
       <MetricBar score={attackScore} color="bg-win" direction="left" />
       <span className="h-8 bg-pl-text-faint/60" aria-hidden="true" />
       <MetricBar score={defenceScore} color="bg-pl-pink" direction="right" />
@@ -104,6 +105,9 @@ export function PowerRankings({ data }: { data: RankingsResponse }) {
   const clampScore = (value: number) => Math.min(100, Math.max(0, value));
   const attackScore = (value: number) => clampScore(value * 50);
   const defenceScore = (value: number) => clampScore(-value * 62.5);
+  // net_strength is a league z-score (0 = average); 10 points per SD keeps
+  // the whole table inside 0-100 on the same "50 = average" scale as the bars.
+  const ratingScore = (value: number) => Math.round(clampScore(50 + value * 10));
   const teams = Object.keys(data.ratings_history);
 
   const chartData: Record<string, number | string>[] = [];
@@ -158,12 +162,18 @@ export function PowerRankings({ data }: { data: RankingsResponse }) {
           By attack and defence strength
           <InfoTooltip text={GLOSSARY.powerRankings} align="left" />
         </h3>
-        <div className="mb-2 grid grid-cols-[1.25rem_1.5rem_minmax(6rem,1fr)_auto_minmax(5rem,1fr)_1px_minmax(5rem,1fr)] gap-2 px-3 text-xs font-semibold uppercase tracking-wide text-pl-text-faint">
-          <span className="col-start-5 flex items-center justify-center gap-1 text-center">
+        <p className="mb-2 text-xs text-pl-text-faint">
+          All scores 0–100, 50 = league average, higher is better. <b className="text-pl-text-dim">Rating</b> sets the order and
+          blends last season with this one; <b className="text-pl-text-dim">Attack</b> and <b className="text-pl-text-dim">Defence</b> are this season only,
+          so a team can sit below one with smaller bars.
+        </p>
+        <div className="mb-2 grid grid-cols-[1.25rem_1.5rem_minmax(5rem,1fr)_auto_2.25rem_minmax(4rem,1fr)_1px_minmax(4rem,1fr)] gap-2 px-3 text-xs font-semibold uppercase tracking-wide text-pl-text-faint">
+          <span className="col-start-5 text-center text-pl-text">Rating</span>
+          <span className="col-start-6 flex items-center justify-center gap-1 text-center">
             Attack
             <InfoTooltip text="Fixed 0–100 conversion of the model's attacking-strength value. 50 is typical league-level attack; higher means stronger." />
           </span>
-          <span className="col-start-7 flex items-center justify-center gap-1 text-center">
+          <span className="col-start-8 flex items-center justify-center gap-1 text-center">
             Defence
             <InfoTooltip text="Fixed 0–100 conversion of the model's defensive-strength value. 50 is typical league-level defence; higher means stronger." />
           </span>
@@ -174,6 +184,7 @@ export function PowerRankings({ data }: { data: RankingsResponse }) {
               key={r.team}
               rank={i + 1}
               team={r.team}
+              rating={ratingScore(r.net_strength)}
               attackScore={attackScore(r.attack)}
               defenceScore={defenceScore(r.defence)}
               confidence={r.confidence}
