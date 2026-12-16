@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:45:19.288488+00:00",
+  "generated_at": "2026-12-16T18:56:00.204584+00:00",
   "model_fingerprint": "38d8e310d6f6316d0951a40c95e0f4ed51eebba2ee04dd34a0c17d27ad09a9ad",
   "calibration": {
     "model": {
@@ -7311,9 +7311,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.49,
-            "draw": 0.25,
-            "away": 0.26
+            "home": 0.493969792827765,
+            "draw": 0.2513568788900346,
+            "away": 0.25467332828124245
           },
           "value_bet_flags": [
             "home_win"
@@ -7361,9 +7361,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.7755642912882168,
-            "draw": 0.13715027406267502,
-            "away": 0.08728543464821892
+            "home": 0.7785182708168151,
+            "draw": 0.1323889673768008,
+            "away": 0.08909276180577547
           },
           "value_bet_flags": [
             "btts_yes"
@@ -7387,9 +7387,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.7015018055170201,
-            "draw": 0.18406029273380747,
-            "away": 0.11443790174819403
+            "home": 0.7036409503470247,
+            "draw": 0.18555943986897688,
+            "away": 0.11079960978340885
           },
           "value_bet_flags": []
         },
@@ -7411,9 +7411,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.5079885887117139,
-            "draw": 0.2460057056436484,
-            "away": 0.2460057056436484
+            "home": 0.5091487661099126,
+            "draw": 0.24696504883089082,
+            "away": 0.24388618505820095
           },
           "value_bet_flags": []
         },
@@ -7435,9 +7435,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.7356634529361495,
-            "draw": 0.16707585424946422,
-            "away": 0.09726069281344028
+            "home": 0.7415238336739257,
+            "draw": 0.1637953949067949,
+            "away": 0.09468077141830579
           },
           "value_bet_flags": []
         },
@@ -7464,7 +7464,8 @@
             "away": 0.26408516822578293
           },
           "value_bet_flags": [
-            "away_win"
+            "away_win",
+            "over_2_5"
           ]
         },
         {
@@ -7485,9 +7486,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.41149070350463723,
-            "draw": 0.28636140492932743,
-            "away": 0.30214789156564476
+            "home": 0.413747545374682,
+            "draw": 0.28431924100424594,
+            "away": 0.3019332136201169
           },
           "value_bet_flags": [
             "home_win"
@@ -7511,9 +7512,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.715713372212964,
-            "draw": 0.16707802575069963,
-            "away": 0.11720860203537355
+            "home": 0.7078658241128398,
+            "draw": 0.16853837637930494,
+            "away": 0.12359579950686062
           },
           "value_bet_flags": [
             "btts_yes"
@@ -7537,9 +7538,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.4763098034868417,
-            "draw": 0.2468827468959787,
-            "away": 0.27680744961618337
+            "home": 0.47263903919494776,
+            "draw": 0.2537308423453367,
+            "away": 0.2736301184589077
           },
           "value_bet_flags": []
         }
@@ -7720,9 +7721,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.2354403276887757,
-            "draw": 0.2354403276887757,
-            "away": 0.5291193446214801
+            "home": 0.2338287989623156,
+            "draw": 0.2338287989623156,
+            "away": 0.5323424020747228
           },
           "value_bet_flags": [
             "home_win"
@@ -7773,9 +7774,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.44967160824668984,
-            "draw": 0.2610127090243864,
-            "away": 0.28931568272793295
+            "home": 0.45372279945495386,
+            "draw": 0.2577258782273374,
+            "away": 0.28855132231675856
           },
           "value_bet_flags": [
             "home_win"
@@ -7833,9 +7834,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.18631650821484827,
-            "draw": 0.26460482995516016,
-            "away": 0.5490786618290298
+            "home": 0.2039204179683822,
+            "draw": 0.26197636221699727,
+            "away": 0.5341032198136761
           },
           "value_bet_flags": [
             "home_win"
@@ -7859,9 +7860,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.3431274505434735,
-            "draw": 0.2745189684745078,
-            "away": 0.38235358098104116
+            "home": 0.3755989649768367,
+            "draw": 0.25856319317717436,
+            "away": 0.36583784184502677
           },
           "value_bet_flags": []
         },
@@ -7883,9 +7884,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.21948651717131368,
-            "draw": 0.23894985020722675,
-            "away": 0.5415636326205054
+            "home": 0.20677575476403287,
+            "draw": 0.22616958825613842,
+            "away": 0.5670546569807566
           },
           "value_bet_flags": [
             "away_win"
@@ -7933,9 +7934,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.23898131986149318,
-            "draw": 0.23898131986149318,
-            "away": 0.5220373602760585
+            "home": 0.2396396763276105,
+            "draw": 0.2396396763276105,
+            "away": 0.5207206473438515
           },
           "value_bet_flags": [
             "home_win"
@@ -8007,9 +8008,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.3074493477243718,
-            "draw": 0.25909556475034673,
-            "away": 0.4334550875244113
+            "home": 0.307281812413679,
+            "draw": 0.2585464934060244,
+            "away": 0.43417169417933604
           },
           "value_bet_flags": [
             "away_win"
@@ -8033,9 +8034,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.3042581509205784,
-            "draw": 0.2464070402966494,
-            "away": 0.44933480878194737
+            "home": 0.3040780535856782,
+            "draw": 0.24576203673604283,
+            "away": 0.45015990967733455
           },
           "value_bet_flags": [
             "home_win"
@@ -8059,9 +8060,9 @@
           "made_before_kickoff": true,
           "has_live_odds": true,
           "market_probs": {
-            "home": 0.2262327643662995,
-            "draw": 0.23593695123890632,
-            "away": 0.5378302843938453
+            "home": 0.22698344598162074,
+            "draw": 0.23660229664830976,
+            "away": 0.5364142573691277
           },
           "value_bet_flags": [
             "away_win"
@@ -12090,7 +12091,7 @@
       "away_2plus_prob": 0.5412838901212208,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -28738,18 +28739,18 @@
       "team_away": "Coventry",
       "home_win": {
         "prob": 0.688873758329223,
-        "implied": 0.7015018055170201,
-        "edge": -0.012628047187797087
+        "implied": 0.7036409503470247,
+        "edge": -0.014767192017801634
       },
       "draw": {
         "prob": 0.18081647557612335,
-        "implied": 0.18406029273380747,
-        "edge": -0.0032438171576841257
+        "implied": 0.18555943986897688,
+        "edge": -0.004742964292853535
       },
       "away_win": {
         "prob": 0.1303097660946537,
-        "implied": 0.11443790174819403,
-        "edge": 0.015871864346459666
+        "implied": 0.11079960978340885,
+        "edge": 0.01951015631124485
       },
       "over_2_5": {
         "prob": 0.6140308014814364,
@@ -28777,7 +28778,7 @@
       "away_2plus_prob": 0.22217862192726132,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -28972,7 +28973,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -29208,7 +29209,7 @@
       "away_2plus_prob": 0.37471693198061573,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -29397,13 +29398,13 @@
       },
       "over_2_5": {
         "prob": 0.5131235555808349,
-        "implied": 0.46499999999977776,
-        "edge": 0.04812355558105713
+        "implied": 0.46,
+        "edge": 0.05312355558083487
       },
       "under_2_5": {
         "prob": 0.48687644441916533,
-        "implied": 0.5349999999998066,
-        "edge": -0.0481235555806413
+        "implied": 0.54,
+        "edge": -0.0531235555808347
       },
       "btts_yes_prob": 0.5522850598666449,
       "top_scoreline": "1-1",
@@ -29420,10 +29421,11 @@
       "home_2plus_prob": 0.4239231886705697,
       "away_2plus_prob": 0.36668007817752624,
       "value_bet_flags": [
-        "away_win"
+        "away_win",
+        "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -29623,8 +29625,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 2.127659574468085,
-          "clv_pct": 2.1739130434782483
+          "closing_price": 2.1739130434782608,
+          "clv_pct": 0.0
         }
       ]
     },
@@ -29674,7 +29676,7 @@
       "away_2plus_prob": 0.2063165761790347,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -70637,18 +70639,18 @@
       "team_away": "Ipswich",
       "home_win": {
         "prob": 0.7036557733981792,
-        "implied": 0.7356634529361495,
-        "edge": -0.032007679537970346
+        "implied": 0.7415238336739257,
+        "edge": -0.03786806027574652
       },
       "draw": {
         "prob": 0.17138389680929683,
-        "implied": 0.16707585424946422,
-        "edge": 0.004308042559832609
+        "implied": 0.1637953949067949,
+        "edge": 0.007588501902501932
       },
       "away_win": {
         "prob": 0.12496032979252385,
-        "implied": 0.09726069281344028,
-        "edge": 0.027699636979083564
+        "implied": 0.09468077141830579,
+        "edge": 0.030279558374218057
       },
       "over_2_5": {
         "prob": 0.6463075483325723,
@@ -70676,7 +70678,7 @@
       "away_2plus_prob": 0.2339172292925475,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -74441,7 +74443,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -81480,7 +81482,7 @@
       "away_2plus_prob": 0.29809378157547606,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -81693,7 +81695,7 @@
       "away_2plus_prob": 0.28329281485682933,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -82872,18 +82874,18 @@
       "team_away": "Hull",
       "home_win": {
         "prob": 0.7387223903862064,
-        "implied": 0.7755642912882168,
-        "edge": -0.03684190090201045
+        "implied": 0.7785182708168151,
+        "edge": -0.03979588043060878
       },
       "draw": {
         "prob": 0.14938531852594808,
-        "implied": 0.13715027406267502,
-        "edge": 0.01223504446327306
+        "implied": 0.1323889673768008,
+        "edge": 0.01699635114914727
       },
       "away_win": {
         "prob": 0.1118922910878454,
-        "implied": 0.08728543464821892,
-        "edge": 0.024606856439626484
+        "implied": 0.08909276180577547,
+        "edge": 0.022799529282069936
       },
       "over_2_5": {
         "prob": 0.7225985292926373,
@@ -82913,7 +82915,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "btts_yes",
@@ -82921,7 +82923,7 @@
         "implied_probability": 0.4999999999997503,
         "edge": 0.09251335349485579,
         "price": 1.9607843137254901,
-        "bookmaker": "POLYMARKET_INT"
+        "bookmaker": "OG_COM"
       },
       "score_grid": [
         [
@@ -83423,18 +83425,18 @@
       "team_away": "Chelsea",
       "home_win": {
         "prob": 0.17735909128723426,
-        "implied": 0.2262327643662995,
-        "edge": -0.04887367307906523
+        "implied": 0.22698344598162074,
+        "edge": -0.049624354694386474
       },
       "draw": {
         "prob": 0.19872422462233655,
-        "implied": 0.23593695123890632,
-        "edge": -0.03721272661656977
+        "implied": 0.23660229664830976,
+        "edge": -0.03787807202597321
       },
       "away_win": {
         "prob": 0.6239166840904291,
-        "implied": 0.5378302843938453,
-        "edge": 0.08608639969658383
+        "implied": 0.5364142573691277,
+        "edge": 0.08750242672130137
       },
       "over_2_5": {
         "prob": 0.6284958861167254,
@@ -83464,14 +83466,14 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
         "probability": 0.6239166840904291,
-        "implied_probability": 0.5378302843938453,
-        "edge": 0.08608639969658383,
-        "price": 1.7241379310344829,
+        "implied_probability": 0.5364142573691277,
+        "edge": 0.08750242672130137,
+        "price": 1.6949152542372883,
         "bookmaker": "KALSHI"
       },
       "score_grid": [
@@ -83628,8 +83630,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 1.7241379310344829,
-          "clv_pct": 0.0
+          "closing_price": 1.6949152542372883,
+          "clv_pct": 1.724137931034475
         }
       ]
     },
@@ -83997,13 +83999,13 @@
       },
       "over_2_5": {
         "prob": 0.5175497375899243,
-        "implied": 0.4849999999997824,
-        "edge": 0.0325497375901419
+        "implied": 0.4797514956283027,
+        "edge": 0.03779824196162157
       },
       "under_2_5": {
         "prob": 0.48245026241007566,
-        "implied": 0.5149999999997951,
-        "edge": -0.03254973758971941
+        "implied": 0.5202485043711975,
+        "edge": -0.03779824196112186
       },
       "btts_yes_prob": 0.5430020977740518,
       "top_scoreline": "1-1",
@@ -84021,7 +84023,7 @@
       "away_2plus_prob": 0.3135913903537057,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -84214,8 +84216,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 2.0408163265306123,
-          "clv_pct": 0.0
+          "closing_price": 2.05,
+          "clv_pct": -0.44798407167744303
         }
       ]
     },
@@ -84265,7 +84267,7 @@
       "away_2plus_prob": 0.3732350560497073,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -84485,18 +84487,18 @@
       "team_away": "Bournemouth",
       "home_win": {
         "prob": 0.17449700380275318,
-        "implied": 0.3074493477243718,
-        "edge": -0.13295234392161864
+        "implied": 0.307281812413679,
+        "edge": -0.13278480861092584
       },
       "draw": {
         "prob": 0.19499844361402655,
-        "implied": 0.25909556475034673,
-        "edge": -0.06409712113632018
+        "implied": 0.2585464934060244,
+        "edge": -0.06354804979199788
       },
       "away_win": {
         "prob": 0.6305045525832205,
-        "implied": 0.4334550875244113,
-        "edge": 0.19704946505880916
+        "implied": 0.43417169417933604,
+        "edge": 0.19633285840388442
       },
       "over_2_5": {
         "prob": 0.64130112644758,
@@ -84526,14 +84528,14 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
         "probability": 0.6305045525832205,
-        "implied_probability": 0.4334550875244113,
-        "edge": 0.19704946505880916,
-        "price": 2.0833333333333335,
+        "implied_probability": 0.43417169417933604,
+        "edge": 0.19633285840388442,
+        "price": 2.127659574468085,
         "bookmaker": "KALSHI"
       },
       "score_grid": [
@@ -84711,8 +84713,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 2.0833333333333335,
-          "clv_pct": 0.0
+          "closing_price": 2.127659574468085,
+          "clv_pct": -2.083333333333326
         }
       ]
     },
@@ -84762,7 +84764,7 @@
       "away_2plus_prob": 0.33640102978448916,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -84978,7 +84980,7 @@
         "btts_no"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "under_2_5",
@@ -85838,7 +85840,7 @@
       "away_2plus_prob": 0.2574169560656597,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -86791,7 +86793,7 @@
       "away_2plus_prob": 0.30932389241219044,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -87665,7 +87667,7 @@
       "away_2plus_prob": 0.519103447972712,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -87873,7 +87875,7 @@
       "away_2plus_prob": 0.33070840057651757,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -88047,18 +88049,18 @@
       "team_away": "Aston Villa",
       "home_win": {
         "prob": 0.46781437612886495,
-        "implied": 0.4763098034868417,
-        "edge": -0.00849542735797676
+        "implied": 0.47263903919494776,
+        "edge": -0.004824663066082813
       },
       "draw": {
         "prob": 0.23634357611809853,
-        "implied": 0.2468827468959787,
-        "edge": -0.010539170777880164
+        "implied": 0.2537308423453367,
+        "edge": -0.017387266227238185
       },
       "away_win": {
         "prob": 0.2958420477530365,
-        "implied": 0.27680744961618337,
-        "edge": 0.019034598136853154
+        "implied": 0.2736301184589077,
+        "edge": 0.022211929294128796
       },
       "over_2_5": {
         "prob": 0.5848124437712289,
@@ -88086,7 +88088,7 @@
       "away_2plus_prob": 0.3803273553470819,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -88260,18 +88262,18 @@
       "team_away": "Man City",
       "home_win": {
         "prob": 0.31659726439684327,
-        "implied": 0.2354403276887757,
-        "edge": 0.08115693670806756
+        "implied": 0.2338287989623156,
+        "edge": 0.08276846543452768
       },
       "draw": {
         "prob": 0.22462322342323512,
-        "implied": 0.2354403276887757,
-        "edge": -0.010817104265540584
+        "implied": 0.2338287989623156,
+        "edge": -0.009205575539080468
       },
       "away_win": {
         "prob": 0.45877951217992147,
-        "implied": 0.5291193446214801,
-        "edge": -0.07033983244155867
+        "implied": 0.5323424020747228,
+        "edge": -0.07356288989480136
       },
       "over_2_5": {
         "prob": 0.6526334755957857,
@@ -88301,13 +88303,13 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
         "probability": 0.31659726439684327,
-        "implied_probability": 0.2354403276887757,
-        "edge": 0.08115693670806756,
+        "implied_probability": 0.2338287989623156,
+        "edge": 0.08276846543452768,
         "price": 4.166666666666667,
         "bookmaker": "KALSHI"
       },
@@ -88486,8 +88488,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 1.87,
-          "clv_pct": -37.818679268747665
+          "closing_price": 1.8518518518518516,
+          "clv_pct": -37.20930232558138
         }
       ]
     },
@@ -88537,7 +88539,7 @@
       "away_2plus_prob": 0.3845456057847346,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -88711,18 +88713,18 @@
       "team_away": "Liverpool",
       "home_win": {
         "prob": 0.48238262592087694,
-        "implied": 0.3042581509205784,
-        "edge": 0.17812447500029854
+        "implied": 0.3040780535856782,
+        "edge": 0.17830457233519875
       },
       "draw": {
         "prob": 0.2182579432566418,
-        "implied": 0.2464070402966494,
-        "edge": -0.028149097040007592
+        "implied": 0.24576203673604283,
+        "edge": -0.027504093479401026
       },
       "away_win": {
         "prob": 0.2993594308224813,
-        "implied": 0.44933480878194737,
-        "edge": -0.14997537795946608
+        "implied": 0.45015990967733455,
+        "edge": -0.15080047885485326
       },
       "over_2_5": {
         "prob": 0.6748322854287189,
@@ -88752,14 +88754,14 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
         "probability": 0.48238262592087694,
-        "implied_probability": 0.3042581509205784,
-        "edge": 0.17812447500029854,
-        "price": 2.857142857142857,
+        "implied_probability": 0.3040780535856782,
+        "edge": 0.17830457233519875,
+        "price": 2.941176470588235,
         "bookmaker": "KALSHI"
       },
       "score_grid": [
@@ -88937,8 +88939,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 2.857142857142857,
-          "clv_pct": 0.0
+          "closing_price": 2.941176470588235,
+          "clv_pct": -2.857142857142847
         }
       ]
     },
@@ -88988,7 +88990,7 @@
       "away_2plus_prob": 0.3735652836612283,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -103657,7 +103659,7 @@
       "away_2plus_prob": 0.35235220312027815,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -104838,7 +104840,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -105035,18 +105037,18 @@
       "team_away": "Man City",
       "home_win": {
         "prob": 0.16955602483727064,
-        "implied": 0.21948651717131368,
-        "edge": -0.049930492334043036
+        "implied": 0.20677575476403287,
+        "edge": -0.03721972992676223
       },
       "draw": {
         "prob": 0.1983909972569719,
-        "implied": 0.23894985020722675,
-        "edge": -0.04055885295025485
+        "implied": 0.22616958825613842,
+        "edge": -0.02777859099916652
       },
       "away_win": {
         "prob": 0.6320529779057574,
-        "implied": 0.5415636326205054,
-        "edge": 0.09048934528525199
+        "implied": 0.5670546569807566,
+        "edge": 0.0649983209250008
       },
       "over_2_5": {
         "prob": 0.6157612478739857,
@@ -105076,14 +105078,14 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
         "probability": 0.6320529779057574,
-        "implied_probability": 0.5415636326205054,
-        "edge": 0.09048934528525199,
-        "price": 1.7241379310344829,
+        "implied_probability": 0.5670546569807566,
+        "edge": 0.0649983209250008,
+        "price": 1.639344262295082,
         "bookmaker": "KALSHI"
       },
       "score_grid": [
@@ -105261,8 +105263,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 1.7241379310344829,
-          "clv_pct": 0.0
+          "closing_price": 1.639344262295082,
+          "clv_pct": 5.1724137931034475
         }
       ]
     },
@@ -105273,18 +105275,18 @@
       "team_away": "Leeds",
       "home_win": {
         "prob": 0.4001422434763941,
-        "implied": 0.18631650821484827,
-        "edge": 0.21382573526154583
+        "implied": 0.2039204179683822,
+        "edge": 0.1962218255080119
       },
       "draw": {
         "prob": 0.25456112538936776,
-        "implied": 0.26460482995516016,
-        "edge": -0.0100437045657924
+        "implied": 0.26197636221699727,
+        "edge": -0.007415236827629512
       },
       "away_win": {
         "prob": 0.3452966311342382,
-        "implied": 0.5490786618290298,
-        "edge": -0.20378203069479156
+        "implied": 0.5341032198136761,
+        "edge": -0.18880658867943795
       },
       "over_2_5": {
         "prob": 0.5201716703999579,
@@ -105314,14 +105316,14 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
         "probability": 0.4001422434763941,
-        "implied_probability": 0.18631650821484827,
-        "edge": 0.21382573526154583,
-        "price": 4.761904761904762,
+        "implied_probability": 0.2039204179683822,
+        "edge": 0.1962218255080119,
+        "price": 4.166666666666667,
         "bookmaker": "KALSHI"
       },
       "score_grid": [
@@ -105463,8 +105465,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 4.761904761904762,
-          "clv_pct": 0.0
+          "closing_price": 4.166666666666667,
+          "clv_pct": 14.28571428571428
         }
       ]
     },
@@ -106206,18 +106208,18 @@
       "team_away": "Brighton",
       "home_win": {
         "prob": 0.37374315250655726,
-        "implied": 0.3431274505434735,
-        "edge": 0.030615701963083775
+        "implied": 0.3755989649768367,
+        "edge": -0.0018558124702794387
       },
       "draw": {
         "prob": 0.24424878979257228,
-        "implied": 0.2745189684745078,
-        "edge": -0.030270178681935517
+        "implied": 0.25856319317717436,
+        "edge": -0.014314403384602076
       },
       "away_win": {
         "prob": 0.38200805770087054,
-        "implied": 0.38235358098104116,
-        "edge": -0.00034552328017062317
+        "implied": 0.36583784184502677,
+        "edge": 0.016170215855843773
       },
       "over_2_5": {
         "prob": 0.5707173297722055,
@@ -106245,7 +106247,7 @@
       "away_2plus_prob": 0.44077519409728183,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -106419,18 +106421,18 @@
       "team_away": "Man United",
       "home_win": {
         "prob": 0.506974324068245,
-        "implied": 0.715713372212964,
-        "edge": -0.208739048144719
+        "implied": 0.7078658241128398,
+        "edge": -0.20089150004459477
       },
       "draw": {
         "prob": 0.2181650722901753,
-        "implied": 0.16707802575069963,
-        "edge": 0.051087046539475656
+        "implied": 0.16853837637930494,
+        "edge": 0.04962669591087035
       },
       "away_win": {
         "prob": 0.27486060364157966,
-        "implied": 0.11720860203537355,
-        "edge": 0.15765200160620613
+        "implied": 0.12359579950686062,
+        "edge": 0.15126480413471904
       },
       "over_2_5": {
         "prob": 0.6576693324223256,
@@ -106460,7 +106462,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "btts_yes",
@@ -106468,7 +106470,7 @@
         "implied_probability": 0.5649999999998293,
         "edge": 0.08628874042997148,
         "price": 1.7543859649122808,
-        "bookmaker": "POLYMARKET_INT"
+        "bookmaker": "OG_COM"
       },
       "score_grid": [
         [
@@ -106696,7 +106698,7 @@
       "away_2plus_prob": 0.337117323217678,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -106870,18 +106872,18 @@
       "team_away": "Crystal Palace",
       "home_win": {
         "prob": 0.48881742628331337,
-        "implied": 0.41149070350463723,
-        "edge": 0.07732672277867614
+        "implied": 0.413747545374682,
+        "edge": 0.07506988090863137
       },
       "draw": {
         "prob": 0.24564254244079872,
-        "implied": 0.28636140492932743,
-        "edge": -0.04071886248852871
+        "implied": 0.28431924100424594,
+        "edge": -0.038676698563447215
       },
       "away_win": {
         "prob": 0.26554003127588777,
-        "implied": 0.30214789156564476,
-        "edge": -0.03660786028975699
+        "implied": 0.3019332136201169,
+        "edge": -0.036393182344229114
       },
       "over_2_5": {
         "prob": 0.5231113834386756,
@@ -106911,13 +106913,13 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
         "probability": 0.48881742628331337,
-        "implied_probability": 0.41149070350463723,
-        "edge": 0.07732672277867614,
+        "implied_probability": 0.413747545374682,
+        "edge": 0.07506988090863137,
         "price": 2.380952380952381,
         "bookmaker": "POLYMARKET"
       },
@@ -107427,18 +107429,18 @@
       "team_away": "Brentford",
       "home_win": {
         "prob": 0.32263951124182166,
-        "implied": 0.23898131986149318,
-        "edge": 0.08365819138032848
+        "implied": 0.2396396763276105,
+        "edge": 0.08299983491421117
       },
       "draw": {
         "prob": 0.2551869789617048,
-        "implied": 0.23898131986149318,
-        "edge": 0.0162056591002116
+        "implied": 0.2396396763276105,
+        "edge": 0.01554730263409429
       },
       "away_win": {
         "prob": 0.4221735097964735,
-        "implied": 0.5220373602760585,
-        "edge": -0.09986385047958501
+        "implied": 0.5207206473438515,
+        "edge": -0.09854713754737798
       },
       "over_2_5": {
         "prob": 0.5118975193469785,
@@ -107468,14 +107470,14 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
         "probability": 0.32263951124182166,
-        "implied_probability": 0.23898131986149318,
-        "edge": 0.08365819138032848,
-        "price": 3.7037037037037033,
+        "implied_probability": 0.2396396763276105,
+        "edge": 0.08299983491421117,
+        "price": 3.571428571428571,
         "bookmaker": "KALSHI"
       },
       "score_grid": [
@@ -107617,8 +107619,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 3.7037037037037033,
-          "clv_pct": 0.0
+          "closing_price": 3.571428571428571,
+          "clv_pct": 3.703703703703698
         }
       ]
     },
@@ -108329,7 +108331,7 @@
       "away_2plus_prob": 0.25265681390083494,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -108467,18 +108469,18 @@
       "team_away": "Nott'm Forest",
       "home_win": {
         "prob": 0.5622672285986567,
-        "implied": 0.44967160824668984,
-        "edge": 0.11259562035196691
+        "implied": 0.45372279945495386,
+        "edge": 0.10854442914370288
       },
       "draw": {
         "prob": 0.22091549354702122,
-        "implied": 0.2610127090243864,
-        "edge": -0.04009721547736517
+        "implied": 0.2577258782273374,
+        "edge": -0.036810384680316166
       },
       "away_win": {
         "prob": 0.21681727785432217,
-        "implied": 0.28931568272793295,
-        "edge": -0.07249840487361078
+        "implied": 0.28855132231675856,
+        "edge": -0.07173404446243639
       },
       "over_2_5": {
         "prob": 0.5843096444960295,
@@ -108508,13 +108510,13 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
         "probability": 0.5622672285986567,
-        "implied_probability": 0.44967160824668984,
-        "edge": 0.11259562035196691,
+        "implied_probability": 0.45372279945495386,
+        "edge": 0.10854442914370288,
         "price": 2.1739130434782608,
         "bookmaker": "KALSHI"
       },
@@ -109167,7 +109169,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -109343,18 +109345,18 @@
       "team_away": "Newcastle",
       "home_win": {
         "prob": 0.6004488073339408,
-        "implied": 0.49,
-        "edge": 0.1104488073339408
+        "implied": 0.493969792827765,
+        "edge": 0.1064790145061758
       },
       "draw": {
         "prob": 0.20239368936102856,
-        "implied": 0.25,
-        "edge": -0.047606310638971444
+        "implied": 0.2513568788900346,
+        "edge": -0.04896318952900605
       },
       "away_win": {
         "prob": 0.1971575033050303,
-        "implied": 0.26,
-        "edge": -0.06284249669496972
+        "implied": 0.25467332828124245,
+        "edge": -0.05751582497621216
       },
       "over_2_5": {
         "prob": 0.6439737149559969,
@@ -109384,15 +109386,15 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
         "probability": 0.6004488073339408,
-        "implied_probability": 0.49,
-        "edge": 0.1104488073339408,
-        "price": 2.0408163265306123,
-        "bookmaker": "KALSHI"
+        "implied_probability": 0.493969792827765,
+        "edge": 0.1064790145061758,
+        "price": 2.0,
+        "bookmaker": "PROPHET_X"
       },
       "score_grid": [
         [
@@ -109569,8 +109571,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 2.0408163265306123,
-          "clv_pct": -27.941176470588246
+          "closing_price": 2.0,
+          "clv_pct": -26.470588235294123
         },
         {
           "market": "btts_no",
@@ -109596,28 +109598,28 @@
       "team_away": "Tottenham",
       "home_win": {
         "prob": 0.5175531719183151,
-        "implied": 0.5079885887117139,
-        "edge": 0.00956458320660114
+        "implied": 0.5091487661099126,
+        "edge": 0.008404405808402515
       },
       "draw": {
         "prob": 0.23661172364383457,
-        "implied": 0.2460057056436484,
-        "edge": -0.009393981999813839
+        "implied": 0.24696504883089082,
+        "edge": -0.010353325187056256
       },
       "away_win": {
         "prob": 0.24583510443785028,
-        "implied": 0.2460057056436484,
-        "edge": -0.000170601205798121
+        "implied": 0.24388618505820095,
+        "edge": 0.0019489193796493332
       },
       "over_2_5": {
         "prob": 0.5457563258569345,
-        "implied": 0.5749999999998385,
-        "edge": -0.029243674142904075
+        "implied": 0.584999999999849,
+        "edge": -0.03924367414291452
       },
       "under_2_5": {
         "prob": 0.45424367414306543,
-        "implied": 0.4249999999997823,
-        "edge": 0.02924367414328316
+        "implied": 0.414999999999788,
+        "edge": 0.03924367414327745
       },
       "btts_yes_prob": 0.5567415175775706,
       "top_scoreline": "1-1",
@@ -109635,7 +109637,7 @@
       "away_2plus_prob": 0.3101167061668436,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-16T03:38:12.647550Z",
+      "odds_fetched_at": "2026-12-16T18:48:51.967041Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -109828,8 +109830,8 @@
           "won": null,
           "final_score": null,
           "result_source": null,
-          "closing_price": 2.380952380952381,
-          "clv_pct": 0.8000000000000007
+          "closing_price": 2.4390243902439024,
+          "clv_pct": -1.6000000000000014
         }
       ]
     },
@@ -313421,7 +313423,7 @@
   "fpl": {
     "projections": {
       "gameweek": 16,
-      "generated_at": "2026-12-16T03:45:19.227389+00:00",
+      "generated_at": "2026-12-16T18:56:00.146355+00:00",
       "model_source": "hybrid_match_context_baseline",
       "data_freshness": "live official FPL API + independent pre-match scoreline model",
       "players": [
