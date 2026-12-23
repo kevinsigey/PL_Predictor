@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:45:03.978341+00:00",
+  "generated_at": "2026-12-23T17:49:39.629773+00:00",
   "model_fingerprint": "38d8e310d6f6316d0951a40c95e0f4ed51eebba2ee04dd34a0c17d27ad09a9ad",
   "calibration": {
     "model": {
@@ -12836,7 +12836,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "btts_yes",
@@ -32605,7 +32605,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -32858,7 +32858,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -33451,7 +33451,7 @@
       "away_2plus_prob": 0.20421721253414105,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -33645,7 +33645,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -33881,7 +33881,7 @@
       "away_2plus_prob": 0.44171906577170506,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -68217,7 +68217,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -71731,7 +71731,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -74973,7 +74973,7 @@
       "away_2plus_prob": 0.25042865123169894,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -75172,7 +75172,7 @@
       "away_2plus_prob": 0.3020254076915574,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -75615,7 +75615,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -82058,7 +82058,7 @@
       "away_2plus_prob": 0.34223110894944714,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -82867,7 +82867,7 @@
       "away_2plus_prob": 0.34065761723111415,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -83098,7 +83098,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -84015,7 +84015,7 @@
       "away_2plus_prob": 0.3050979817154137,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -84888,7 +84888,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -85118,7 +85118,7 @@
       "away_2plus_prob": 0.46496908241294205,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -85675,7 +85675,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -85944,7 +85944,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -86195,7 +86195,7 @@
       "away_2plus_prob": 0.3093435767935476,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -86408,7 +86408,7 @@
       "away_2plus_prob": 0.5727392587342014,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -86618,7 +86618,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -87501,7 +87501,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -87737,7 +87737,7 @@
       "away_2plus_prob": 0.2452074510275514,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -88693,7 +88693,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -89280,7 +89280,7 @@
       "away_2plus_prob": 0.4634341810830064,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -89802,7 +89802,7 @@
       "away_2plus_prob": 0.4166504012211285,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -89989,7 +89989,7 @@
         "under_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "under_2_5",
@@ -90221,7 +90221,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -90457,7 +90457,7 @@
       "away_2plus_prob": 0.3413202723333041,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -90997,7 +90997,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -91233,7 +91233,7 @@
       "away_2plus_prob": 0.37869026175501125,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -91448,7 +91448,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -91684,7 +91684,7 @@
       "away_2plus_prob": 0.3366195198508172,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -105724,7 +105724,7 @@
       "away_2plus_prob": 0.6150915135645492,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -106554,7 +106554,7 @@
       "away_2plus_prob": 0.3282915459600876,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -107733,7 +107733,7 @@
       "away_2plus_prob": 0.47079729671385573,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -107965,7 +107965,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -108218,7 +108218,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -108430,7 +108430,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -109000,7 +109000,7 @@
       "away_2plus_prob": 0.28602667318920744,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -109604,7 +109604,7 @@
       "away_2plus_prob": 0.2752551594412774,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -109819,7 +109819,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -110397,7 +110397,7 @@
       "away_2plus_prob": 0.3383293549209074,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -111281,7 +111281,7 @@
         "btts_no"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "under_2_5",
@@ -112172,7 +112172,7 @@
       "away_2plus_prob": 0.2548612379550777,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -112351,7 +112351,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -112587,7 +112587,7 @@
       "away_2plus_prob": 0.28702632649471255,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -113224,7 +113224,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "btts_yes",
@@ -115174,7 +115174,7 @@
       "away_2plus_prob": 0.21518785423913744,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-23T15:40:15.378462Z",
+      "odds_fetched_at": "2026-12-23T17:47:28.242140Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -138039,27 +138039,6 @@
     "32C7-AmBt-TNUD": {
       "home_players": [
         {
-          "player_id": 223,
-          "name": "Mateta",
-          "position": "FWD",
-          "anytime_goal_prob": 0.3306163810176208,
-          "anytime_goal_prob_pre_availability": 0.41444624062293933,
-          "anytime_assist_prob": 0.1253847363554671,
-          "anytime_goal_contribution_prob": 0.4145468696043948,
-          "status": "d",
-          "news": "Thigh injury - 75% chance of playing",
-          "confidence": "prior_season",
-          "predicted_starter": true,
-          "confirmed_starter": false,
-          "expected_minutes": 50.383189655172416,
-          "is_penalty_taker": true,
-          "is_set_piece_taker": false,
-          "expected_shots": 0.16058618127985652,
-          "expected_shots_on_target": 0.0,
-          "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
           "player_id": 211,
           "name": "Yeremy",
           "position": "MID",
@@ -138075,27 +138054,6 @@
           "expected_minutes": 60.885062240663906,
           "is_penalty_taker": false,
           "is_set_piece_taker": true,
-          "expected_shots": 0.0,
-          "expected_shots_on_target": 0.0,
-          "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
-          "player_id": 222,
-          "name": "Strand Larsen",
-          "position": "FWD",
-          "anytime_goal_prob": 0.1420115298825525,
-          "anytime_goal_prob_pre_availability": 0.1420115298825525,
-          "anytime_assist_prob": 0.08795287383437211,
-          "anytime_goal_contribution_prob": 0.21747408154613834,
-          "status": "a",
-          "news": "",
-          "confidence": "current",
-          "predicted_starter": false,
-          "confirmed_starter": false,
-          "expected_minutes": 32.207572815533986,
-          "is_penalty_taker": false,
-          "is_set_piece_taker": false,
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
@@ -138165,6 +138123,27 @@
           "expected_saves": 0.0
         },
         {
+          "player_id": 222,
+          "name": "Strand Larsen",
+          "position": "FWD",
+          "anytime_goal_prob": 0.10852105838813486,
+          "anytime_goal_prob_pre_availability": 0.1420115298825525,
+          "anytime_assist_prob": 0.06671785031294009,
+          "anytime_goal_contribution_prob": 0.16799861697173357,
+          "status": "d",
+          "news": "Ankle injury - 75% chance of playing",
+          "confidence": "current",
+          "predicted_starter": false,
+          "confirmed_starter": false,
+          "expected_minutes": 24.15567961165049,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.0,
+          "expected_shots_on_target": 0.0,
+          "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
           "player_id": 224,
           "name": "Nketiah",
           "position": "FWD",
@@ -138199,6 +138178,27 @@
           "predicted_starter": true,
           "confirmed_starter": false,
           "expected_minutes": 75.61955503512881,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.0,
+          "expected_shots_on_target": 0.0,
+          "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
+          "player_id": 241,
+          "name": "McNeil",
+          "position": "MID",
+          "anytime_goal_prob": 0.0858417590431707,
+          "anytime_goal_prob_pre_availability": 0.0858417590431707,
+          "anytime_assist_prob": 0.09026043683408291,
+          "anytime_goal_contribution_prob": 0.1683540812074109,
+          "status": "a",
+          "news": "",
+          "confidence": "current",
+          "predicted_starter": false,
+          "confirmed_starter": false,
+          "expected_minutes": 46.85890243902439,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -139407,27 +139407,6 @@
     "4gQ0-Bbgl-UWk6": {
       "home_players": [
         {
-          "player_id": 223,
-          "name": "Mateta",
-          "position": "FWD",
-          "anytime_goal_prob": 0.37379755912733814,
-          "anytime_goal_prob_pre_availability": 0.4642613140017744,
-          "anytime_assist_prob": 0.14965687305251862,
-          "anytime_goal_contribution_prob": 0.4675130583261954,
-          "status": "d",
-          "news": "Thigh injury - 75% chance of playing",
-          "confidence": "prior_season",
-          "predicted_starter": true,
-          "confirmed_starter": false,
-          "expected_minutes": 50.383189655172416,
-          "is_penalty_taker": true,
-          "is_set_piece_taker": false,
-          "expected_shots": 0.1943214993458136,
-          "expected_shots_on_target": 0.0,
-          "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
           "player_id": 211,
           "name": "Yeremy",
           "position": "MID",
@@ -139443,27 +139422,6 @@
           "expected_minutes": 60.885062240663906,
           "is_penalty_taker": false,
           "is_set_piece_taker": true,
-          "expected_shots": 0.0,
-          "expected_shots_on_target": 0.0,
-          "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
-          "player_id": 222,
-          "name": "Strand Larsen",
-          "position": "FWD",
-          "anytime_goal_prob": 0.16917894364905928,
-          "anytime_goal_prob_pre_availability": 0.16917894364905928,
-          "anytime_assist_prob": 0.10542271723256247,
-          "anytime_goal_contribution_prob": 0.2567663569436034,
-          "status": "a",
-          "news": "",
-          "confidence": "current",
-          "predicted_starter": false,
-          "confirmed_starter": false,
-          "expected_minutes": 32.207572815533986,
-          "is_penalty_taker": false,
-          "is_set_piece_taker": false,
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
@@ -139533,6 +139491,27 @@
           "expected_saves": 0.0
         },
         {
+          "player_id": 222,
+          "name": "Strand Larsen",
+          "position": "FWD",
+          "anytime_goal_prob": 0.12977687262985682,
+          "anytime_goal_prob_pre_availability": 0.16917894364905928,
+          "anytime_assist_prob": 0.08015765387254425,
+          "anytime_goal_contribution_prob": 0.19953191686547578,
+          "status": "d",
+          "news": "Ankle injury - 75% chance of playing",
+          "confidence": "current",
+          "predicted_starter": false,
+          "confirmed_starter": false,
+          "expected_minutes": 24.15567961165049,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.0,
+          "expected_shots_on_target": 0.0,
+          "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
           "player_id": 224,
           "name": "Nketiah",
           "position": "FWD",
@@ -139567,6 +139546,27 @@
           "predicted_starter": true,
           "confirmed_starter": false,
           "expected_minutes": 75.61955503512881,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.0,
+          "expected_shots_on_target": 0.0,
+          "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
+          "player_id": 241,
+          "name": "McNeil",
+          "position": "MID",
+          "anytime_goal_prob": 0.10291643122068295,
+          "anytime_goal_prob_pre_availability": 0.10291643122068295,
+          "anytime_assist_prob": 0.10816082997370358,
+          "anytime_goal_contribution_prob": 0.19994573457562592,
+          "status": "a",
+          "news": "",
+          "confidence": "current",
+          "predicted_starter": false,
+          "confirmed_starter": false,
+          "expected_minutes": 46.85890243902439,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -216437,27 +216437,6 @@
       ],
       "away_players": [
         {
-          "player_id": 223,
-          "name": "Mateta",
-          "position": "FWD",
-          "anytime_goal_prob": 0.3403510193215695,
-          "anytime_goal_prob_pre_availability": 0.42577266699172533,
-          "anytime_assist_prob": 0.09730534408841429,
-          "anytime_goal_contribution_prob": 0.4045383903640559,
-          "status": "d",
-          "news": "Thigh injury - 75% chance of playing",
-          "confidence": "prior_season",
-          "predicted_starter": true,
-          "confirmed_starter": false,
-          "expected_minutes": 50.383189655172416,
-          "is_penalty_taker": true,
-          "is_set_piece_taker": false,
-          "expected_shots": 0.1172628264532266,
-          "expected_shots_on_target": 0.0,
-          "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
           "player_id": 211,
           "name": "Yeremy",
           "position": "MID",
@@ -216482,16 +216461,16 @@
           "player_id": 222,
           "name": "Strand Larsen",
           "position": "FWD",
-          "anytime_goal_prob": 0.14988002378334986,
+          "anytime_goal_prob": 0.11465983733141183,
           "anytime_goal_prob_pre_availability": 0.14988002378334986,
-          "anytime_assist_prob": 0.06935988766247114,
-          "anytime_goal_contribution_prob": 0.20884424983335936,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.052484494554093764,
+          "anytime_goal_contribution_prob": 0.16112646827751187,
+          "status": "d",
+          "news": "Ankle injury - 75% chance of playing",
           "confidence": "current",
           "predicted_starter": false,
           "confirmed_starter": false,
-          "expected_minutes": 32.207572815533986,
+          "expected_minutes": 24.15567961165049,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -216597,6 +216576,27 @@
           "predicted_starter": false,
           "confirmed_starter": false,
           "expected_minutes": 46.85890243902439,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.0,
+          "expected_shots_on_target": 0.0,
+          "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
+          "player_id": 210,
+          "name": "Wharton",
+          "position": "MID",
+          "anytime_goal_prob": 0.06014404318743549,
+          "anytime_goal_prob_pre_availability": 0.06014404318743549,
+          "anytime_assist_prob": 0.11453205154292723,
+          "anytime_goal_contribution_prob": 0.16778767407601936,
+          "status": "a",
+          "news": "",
+          "confidence": "current",
+          "predicted_starter": true,
+          "confirmed_starter": false,
+          "expected_minutes": 75.61955503512881,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -219687,27 +219687,6 @@
     "Kfee-AmEt-ydyG": {
       "home_players": [
         {
-          "player_id": 223,
-          "name": "Mateta",
-          "position": "FWD",
-          "anytime_goal_prob": 0.3199860595121644,
-          "anytime_goal_prob_pre_availability": 0.40201481947715767,
-          "anytime_assist_prob": 0.11954926075091354,
-          "anytime_goal_contribution_prob": 0.4012812233978009,
-          "status": "d",
-          "news": "Thigh injury - 75% chance of playing",
-          "confidence": "prior_season",
-          "predicted_starter": true,
-          "confirmed_starter": false,
-          "expected_minutes": 50.383189655172416,
-          "is_penalty_taker": true,
-          "is_set_piece_taker": false,
-          "expected_shots": 0.15261521150337287,
-          "expected_shots_on_target": 0.0,
-          "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
           "player_id": 211,
           "name": "Yeremy",
           "position": "MID",
@@ -219723,27 +219702,6 @@
           "expected_minutes": 60.885062240663906,
           "is_penalty_taker": false,
           "is_set_piece_taker": true,
-          "expected_shots": 0.0,
-          "expected_shots_on_target": 0.0,
-          "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
-          "player_id": 222,
-          "name": "Strand Larsen",
-          "position": "FWD",
-          "anytime_goal_prob": 0.1354637386897085,
-          "anytime_goal_prob_pre_availability": 0.1354637386897085,
-          "anytime_assist_prob": 0.08377552265586818,
-          "anytime_goal_contribution_prob": 0.20789071583592833,
-          "status": "a",
-          "news": "",
-          "confidence": "current",
-          "predicted_starter": false,
-          "confirmed_starter": false,
-          "expected_minutes": 32.207572815533986,
-          "is_penalty_taker": false,
-          "is_set_piece_taker": false,
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
@@ -219813,6 +219771,27 @@
           "expected_saves": 0.0
         },
         {
+          "player_id": 222,
+          "name": "Strand Larsen",
+          "position": "FWD",
+          "anytime_goal_prob": 0.10342337868940421,
+          "anytime_goal_prob_pre_availability": 0.1354637386897085,
+          "anytime_assist_prob": 0.06351372355600327,
+          "anytime_goal_contribution_prob": 0.16036829836210087,
+          "status": "d",
+          "news": "Ankle injury - 75% chance of playing",
+          "confidence": "current",
+          "predicted_starter": false,
+          "confirmed_starter": false,
+          "expected_minutes": 24.15567961165049,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.0,
+          "expected_shots_on_target": 0.0,
+          "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
           "player_id": 224,
           "name": "Nketiah",
           "position": "FWD",
@@ -219847,6 +219826,27 @@
           "predicted_starter": true,
           "confirmed_starter": false,
           "expected_minutes": 75.61955503512881,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.0,
+          "expected_shots_on_target": 0.0,
+          "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
+          "player_id": 241,
+          "name": "McNeil",
+          "position": "MID",
+          "anytime_goal_prob": 0.08176012299112889,
+          "anytime_goal_prob_pre_availability": 0.08176012299112889,
+          "anytime_assist_prob": 0.08597872874612189,
+          "anytime_goal_contribution_prob": 0.16070922030034696,
+          "status": "a",
+          "news": "",
+          "confidence": "current",
+          "predicted_starter": false,
+          "confirmed_starter": false,
+          "expected_minutes": 46.85890243902439,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -220395,16 +220395,16 @@
           "player_id": 183,
           "name": "Rudoni",
           "position": "MID",
-          "anytime_goal_prob": 0.2438629394952011,
+          "anytime_goal_prob": 0.18913156745619586,
           "anytime_goal_prob_pre_availability": 0.2438629394952011,
-          "anytime_assist_prob": 0.2624861515395368,
-          "anytime_goal_contribution_prob": 0.4423384465435236,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.2041565712441954,
+          "anytime_goal_contribution_prob": 0.3546756863744941,
+          "status": "d",
+          "news": "Shoulder injury - 75% chance of playing",
           "confidence": "current",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 70.49174193548387,
+          "expected_minutes": 52.868806451612905,
           "is_penalty_taker": true,
           "is_set_piece_taker": true,
           "expected_shots": 0.0,
@@ -224604,16 +224604,16 @@
           "player_id": 183,
           "name": "Rudoni",
           "position": "MID",
-          "anytime_goal_prob": 0.25563664859611057,
+          "anytime_goal_prob": 0.19861956200491437,
           "anytime_goal_prob_pre_availability": 0.25563664859611057,
-          "anytime_assist_prob": 0.2784629308778537,
-          "anytime_goal_contribution_prob": 0.46291424906609946,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.2171221855894111,
+          "anytime_goal_contribution_prob": 0.372617034191007,
+          "status": "d",
+          "news": "Shoulder injury - 75% chance of playing",
           "confidence": "current",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 70.49174193548387,
+          "expected_minutes": 52.868806451612905,
           "is_penalty_taker": true,
           "is_set_piece_taker": true,
           "expected_shots": 0.0,
@@ -248495,27 +248495,6 @@
           "expected_saves": 0.0
         },
         {
-          "player_id": 183,
-          "name": "Rudoni",
-          "position": "MID",
-          "anytime_goal_prob": 0.25385889173021847,
-          "anytime_goal_prob_pre_availability": 0.25385889173021847,
-          "anytime_assist_prob": 0.29429265430247054,
-          "anytime_goal_contribution_prob": 0.4734427389671195,
-          "status": "a",
-          "news": "",
-          "confidence": "current",
-          "predicted_starter": true,
-          "confirmed_starter": false,
-          "expected_minutes": 70.49174193548387,
-          "is_penalty_taker": true,
-          "is_set_piece_taker": true,
-          "expected_shots": 0.0,
-          "expected_shots_on_target": 0.0,
-          "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
           "player_id": 599,
           "name": "Cherif",
           "position": "FWD",
@@ -248531,6 +248510,27 @@
           "expected_minutes": 45.58474226804124,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
+          "expected_shots": 0.0,
+          "expected_shots_on_target": 0.0,
+          "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
+          "player_id": 183,
+          "name": "Rudoni",
+          "position": "MID",
+          "anytime_goal_prob": 0.1971845423841414,
+          "anytime_goal_prob_pre_availability": 0.25385889173021847,
+          "anytime_assist_prob": 0.23003944209914418,
+          "anytime_goal_contribution_prob": 0.3818637623626626,
+          "status": "d",
+          "news": "Shoulder injury - 75% chance of playing",
+          "confidence": "current",
+          "predicted_starter": true,
+          "confirmed_starter": false,
+          "expected_minutes": 52.868806451612905,
+          "is_penalty_taker": true,
+          "is_set_piece_taker": true,
           "expected_shots": 0.0,
           "expected_shots_on_target": 0.0,
           "anytime_shot_on_target_prob": 0.0,
@@ -249626,27 +249626,6 @@
       ],
       "away_players": [
         {
-          "player_id": 223,
-          "name": "Mateta",
-          "position": "FWD",
-          "anytime_goal_prob": 0.3321705386504221,
-          "anytime_goal_prob_pre_availability": 0.4162582369820751,
-          "anytime_assist_prob": 0.09386902971789524,
-          "anytime_goal_contribution_prob": 0.39485904220433166,
-          "status": "d",
-          "news": "Thigh injury - 75% chance of playing",
-          "confidence": "prior_season",
-          "predicted_starter": true,
-          "confirmed_starter": false,
-          "expected_minutes": 50.383189655172416,
-          "is_penalty_taker": true,
-          "is_set_piece_taker": false,
-          "expected_shots": 0.11291061059432694,
-          "expected_shots_on_target": 0.0,
-          "anytime_shot_on_target_prob": 0.0,
-          "expected_saves": 0.0
-        },
-        {
           "player_id": 211,
           "name": "Yeremy",
           "position": "MID",
@@ -249671,16 +249650,16 @@
           "player_id": 222,
           "name": "Strand Larsen",
           "position": "FWD",
-          "anytime_goal_prob": 0.1447411701372292,
+          "anytime_goal_prob": 0.11064904661013608,
           "anytime_goal_prob_pre_availability": 0.1447411701372292,
-          "anytime_assist_prob": 0.06687369203749016,
-          "anytime_goal_contribution_prob": 0.20193548573781628,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.05058666926363353,
+          "anytime_goal_contribution_prob": 0.15563834914856634,
+          "status": "d",
+          "news": "Ankle injury - 75% chance of playing",
           "confidence": "current",
           "predicted_starter": false,
           "confirmed_starter": false,
-          "expected_minutes": 32.207572815533986,
+          "expected_minutes": 24.15567961165049,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -249786,6 +249765,27 @@
           "predicted_starter": false,
           "confirmed_starter": false,
           "expected_minutes": 46.85890243902439,
+          "is_penalty_taker": false,
+          "is_set_piece_taker": false,
+          "expected_shots": 0.0,
+          "expected_shots_on_target": 0.0,
+          "anytime_shot_on_target_prob": 0.0,
+          "expected_saves": 0.0
+        },
+        {
+          "player_id": 210,
+          "name": "Wharton",
+          "position": "MID",
+          "anytime_goal_prob": 0.05797781736522256,
+          "anytime_goal_prob_pre_availability": 0.05797781736522256,
+          "anytime_assist_prob": 0.11052544651622576,
+          "anytime_goal_contribution_prob": 0.16209523972912088,
+          "status": "a",
+          "news": "",
+          "confidence": "current",
+          "predicted_starter": true,
+          "confirmed_starter": false,
+          "expected_minutes": 75.61955503512881,
           "is_penalty_taker": false,
           "is_set_piece_taker": false,
           "expected_shots": 0.0,
@@ -252321,16 +252321,16 @@
           "player_id": 183,
           "name": "Rudoni",
           "position": "MID",
-          "anytime_goal_prob": 0.24387205266719325,
+          "anytime_goal_prob": 0.18913889707440346,
           "anytime_goal_prob_pre_availability": 0.24387205266719325,
-          "anytime_assist_prob": 0.2624985562959018,
-          "anytime_goal_contribution_prob": 0.4423545472170388,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.20416661064679287,
+          "anytime_goal_contribution_prob": 0.3546896601640428,
+          "status": "d",
+          "news": "Shoulder injury - 75% chance of playing",
           "confidence": "current",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 70.49174193548387,
+          "expected_minutes": 52.868806451612905,
           "is_penalty_taker": true,
           "is_set_piece_taker": true,
           "expected_shots": 0.0,
@@ -253517,16 +253517,16 @@
           "player_id": 183,
           "name": "Rudoni",
           "position": "MID",
-          "anytime_goal_prob": 0.2021699205771592,
+          "anytime_goal_prob": 0.15582438209497962,
           "anytime_goal_prob_pre_availability": 0.2021699205771592,
-          "anytime_assist_prob": 0.21755640631023665,
-          "anytime_goal_contribution_prob": 0.3757429655026031,
-          "status": "a",
-          "news": "",
+          "anytime_assist_prob": 0.16806426516632844,
+          "anytime_goal_contribution_prob": 0.29770013698951814,
+          "status": "d",
+          "news": "Shoulder injury - 75% chance of playing",
           "confidence": "current",
           "predicted_starter": true,
           "confirmed_starter": false,
-          "expected_minutes": 70.49174193548387,
+          "expected_minutes": 52.868806451612905,
           "is_penalty_taker": true,
           "is_set_piece_taker": true,
           "expected_shots": 0.0,
@@ -289553,8 +289553,8 @@
           "name": "Mateta",
           "team": "Crystal Palace",
           "position": "FWD",
-          "status": "d",
-          "chance_of_playing": 75,
+          "status": "i",
+          "chance_of_playing": 0,
           "minutes": 489,
           "starts": 7,
           "goals": 5,
@@ -289567,15 +289567,15 @@
           "ict": 44.9,
           "bps": 144,
           "bonus": 7,
-          "news": "Thigh injury - 75% chance of playing",
+          "news": "Hamstring injury - Unknown return date",
           "quality_rating": 57.1,
           "form_rating": 13.5,
           "live_form_rating": 77.0,
           "live_form_vs_quality": 19.9,
           "overall_rating": 70.6,
-          "current_impact_rating": 35.7,
+          "current_impact_rating": 0.0,
           "rating_driver": "Expected goals",
-          "rating_expected_minutes": 60.6,
+          "rating_expected_minutes": 0.0,
           "rating_status": "established",
           "rating_evidence_minutes": 7615.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -289713,8 +289713,8 @@
           "name": "Rudoni",
           "team": "Coventry",
           "position": "MID",
-          "status": "a",
-          "chance_of_playing": 100,
+          "status": "d",
+          "chance_of_playing": 75,
           "minutes": 1215,
           "starts": 15,
           "goals": 4,
@@ -289727,15 +289727,15 @@
           "ict": 113.5,
           "bps": 322,
           "bonus": 7,
-          "news": "",
+          "news": "Shoulder injury - 75% chance of playing",
           "quality_rating": 58.7,
           "form_rating": 11.2,
           "live_form_rating": 57.2,
           "live_form_vs_quality": -1.5,
           "overall_rating": 69.9,
-          "current_impact_rating": 56.8,
+          "current_impact_rating": 32.0,
           "rating_driver": "Expected goal involvements",
-          "rating_expected_minutes": 73.1,
+          "rating_expected_minutes": 54.9,
           "rating_status": "limited",
           "rating_evidence_minutes": 1215.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -292050,7 +292050,7 @@
           "team": "Crystal Palace",
           "position": "DEF",
           "status": "d",
-          "chance_of_playing": 25,
+          "chance_of_playing": 50,
           "minutes": 1098,
           "starts": 13,
           "goals": 2,
@@ -292063,15 +292063,15 @@
           "ict": 53.0,
           "bps": 105,
           "bonus": 3,
-          "news": "Knee injury - 25% chance of playing",
+          "news": "Knee injury - 50% chance of playing",
           "quality_rating": 57.4,
           "form_rating": 6.4,
           "live_form_rating": 22.1,
           "live_form_vs_quality": -35.3,
           "overall_rating": 63.8,
-          "current_impact_rating": 3.2,
+          "current_impact_rating": 12.6,
           "rating_driver": "Clean sheets",
-          "rating_expected_minutes": 17.8,
+          "rating_expected_minutes": 35.6,
           "rating_status": "established",
           "rating_evidence_minutes": 10645.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -292753,8 +292753,8 @@
           "name": "McAtee",
           "team": "Nott'm Forest",
           "position": "MID",
-          "status": "i",
-          "chance_of_playing": 0,
+          "status": "d",
+          "chance_of_playing": 75,
           "minutes": 995,
           "starts": 12,
           "goals": 0,
@@ -292767,15 +292767,15 @@
           "ict": 55.0,
           "bps": 197,
           "bonus": 1,
-          "news": "Hamstring injury - Expected back 2 Jan",
+          "news": "Hamstring injury - 75% chance of playing",
           "quality_rating": 55.7,
           "form_rating": 6.3,
           "live_form_rating": 21.2,
           "live_form_vs_quality": -34.5,
           "overall_rating": 62.0,
-          "current_impact_rating": 0.0,
+          "current_impact_rating": 27.9,
           "rating_driver": "Bonus Point System",
-          "rating_expected_minutes": 0.0,
+          "rating_expected_minutes": 54.0,
           "rating_status": "established",
           "rating_evidence_minutes": 3438.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -294097,8 +294097,8 @@
           "name": "Canvot",
           "team": "Crystal Palace",
           "position": "DEF",
-          "status": "d",
-          "chance_of_playing": 75,
+          "status": "a",
+          "chance_of_playing": 100,
           "minutes": 1007,
           "starts": 11,
           "goals": 0,
@@ -294111,15 +294111,15 @@
           "ict": 29.6,
           "bps": 71,
           "bonus": 0,
-          "news": "Illness - 75% chance of playing",
+          "news": "",
           "quality_rating": 53.3,
           "form_rating": 4.6,
           "live_form_rating": 31.1,
           "live_form_vs_quality": -22.2,
           "overall_rating": 57.9,
-          "current_impact_rating": 24.5,
+          "current_impact_rating": 43.5,
           "rating_driver": "Clean sheets",
-          "rating_expected_minutes": 50.7,
+          "rating_expected_minutes": 67.6,
           "rating_status": "established",
           "rating_evidence_minutes": 2338.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -296049,8 +296049,8 @@
           "name": "Chilwell",
           "team": "Crystal Palace",
           "position": "DEF",
-          "status": "d",
-          "chance_of_playing": 75,
+          "status": "i",
+          "chance_of_playing": 0,
           "minutes": 314,
           "starts": 3,
           "goals": 1,
@@ -296063,15 +296063,15 @@
           "ict": 13.8,
           "bps": 57,
           "bonus": 0,
-          "news": "Leg injury - 75% chance of playing",
+          "news": "Calf injury - Unknown return date",
           "quality_rating": 52.4,
           "form_rating": 0.0,
           "live_form_rating": 32.9,
           "live_form_vs_quality": -19.5,
           "overall_rating": 52.4,
-          "current_impact_rating": 20.4,
+          "current_impact_rating": 0.0,
           "rating_driver": "Expected goal involvements",
-          "rating_expected_minutes": 46.7,
+          "rating_expected_minutes": 0.0,
           "rating_status": "limited",
           "rating_evidence_minutes": 1320.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -298129,8 +298129,8 @@
           "name": "Strand Larsen",
           "team": "Crystal Palace",
           "position": "FWD",
-          "status": "a",
-          "chance_of_playing": 100,
+          "status": "d",
+          "chance_of_playing": 75,
           "minutes": 712,
           "starts": 8,
           "goals": 3,
@@ -298143,15 +298143,15 @@
           "ict": 42.4,
           "bps": 172,
           "bonus": 3,
-          "news": "",
+          "news": "Ankle injury - 75% chance of playing",
           "quality_rating": 34.6,
           "form_rating": 9.5,
           "live_form_rating": 26.6,
           "live_form_vs_quality": -8.0,
           "overall_rating": 44.1,
-          "current_impact_rating": 33.7,
+          "current_impact_rating": 19.0,
           "rating_driver": "Expected goals",
-          "rating_expected_minutes": 68.8,
+          "rating_expected_minutes": 51.6,
           "rating_status": "established",
           "rating_evidence_minutes": 5600.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -299153,8 +299153,8 @@
           "name": "Dominguez",
           "team": "Nott'm Forest",
           "position": "MID",
-          "status": "i",
-          "chance_of_playing": 0,
+          "status": "d",
+          "chance_of_playing": 75,
           "minutes": 74,
           "starts": 1,
           "goals": 0,
@@ -299167,15 +299167,15 @@
           "ict": 1.4,
           "bps": 11,
           "bonus": 0,
-          "news": "Muscular injury - Expected back 30 Dec",
+          "news": "Muscular injury - 75% chance of playing",
           "quality_rating": 37.0,
           "form_rating": 0.0,
           "live_form_rating": 14.0,
           "live_form_vs_quality": -23.0,
           "overall_rating": 37.0,
-          "current_impact_rating": 0.0,
+          "current_impact_rating": 18.0,
           "rating_driver": "Bonus Point System",
-          "rating_expected_minutes": 0.0,
+          "rating_expected_minutes": 58.3,
           "rating_status": "established",
           "rating_evidence_minutes": 4685.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -304177,8 +304177,8 @@
           "name": "J.Araujo",
           "team": "Bournemouth",
           "position": "DEF",
-          "status": "i",
-          "chance_of_playing": 0,
+          "status": "a",
+          "chance_of_playing": 100,
           "minutes": 0,
           "starts": 0,
           "goals": 0,
@@ -304191,15 +304191,15 @@
           "ict": 0.0,
           "bps": 0,
           "bonus": 0,
-          "news": "Thigh injury - Unknown return date",
+          "news": "",
           "quality_rating": null,
           "form_rating": 0.0,
           "live_form_rating": 18.5,
           "live_form_vs_quality": null,
           "overall_rating": null,
-          "current_impact_rating": 0.0,
+          "current_impact_rating": 5.1,
           "rating_driver": "Bonus Point System",
-          "rating_expected_minutes": 0.0,
+          "rating_expected_minutes": 25.0,
           "rating_status": "provisional",
           "rating_evidence_minutes": 492.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -304369,8 +304369,8 @@
           "name": "Furo",
           "team": "Brentford",
           "position": "FWD",
-          "status": "i",
-          "chance_of_playing": 0,
+          "status": "d",
+          "chance_of_playing": 75,
           "minutes": 0,
           "starts": 0,
           "goals": 0,
@@ -304383,15 +304383,15 @@
           "ict": 0.0,
           "bps": 0,
           "bonus": 0,
-          "news": "Foot injury - Expected back 26 Dec",
+          "news": "Foot injury - 75% chance of playing",
           "quality_rating": null,
           "form_rating": 0.0,
           "live_form_rating": 14.0,
           "live_form_vs_quality": null,
           "overall_rating": null,
-          "current_impact_rating": 0.0,
+          "current_impact_rating": 2.2,
           "rating_driver": "Bonus Point System",
-          "rating_expected_minutes": 0.0,
+          "rating_expected_minutes": 18.8,
           "rating_status": "provisional",
           "rating_evidence_minutes": 1.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -307249,8 +307249,8 @@
           "name": "Leoni",
           "team": "Liverpool",
           "position": "DEF",
-          "status": "i",
-          "chance_of_playing": 0,
+          "status": "d",
+          "chance_of_playing": 50,
           "minutes": 0,
           "starts": 0,
           "goals": 0,
@@ -307263,15 +307263,15 @@
           "ict": 0.0,
           "bps": 0,
           "bonus": 0,
-          "news": "Knee injury - Expected back 30 Dec",
+          "news": "Knee injury - 50% chance of playing",
           "quality_rating": null,
           "form_rating": 0.0,
           "live_form_rating": 18.5,
           "live_form_vs_quality": null,
           "overall_rating": null,
-          "current_impact_rating": 0.0,
+          "current_impact_rating": 1.3,
           "rating_driver": "Clean sheets",
-          "rating_expected_minutes": 0.0,
+          "rating_expected_minutes": 12.5,
           "rating_status": "provisional",
           "rating_evidence_minutes": 0.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -309754,8 +309754,8 @@
             "name": "Mateta",
             "team": "Crystal Palace",
             "position": "FWD",
-            "status": "d",
-            "chance_of_playing": 75,
+            "status": "i",
+            "chance_of_playing": 0,
             "minutes": 489,
             "starts": 7,
             "goals": 5,
@@ -309768,15 +309768,15 @@
             "ict": 44.9,
             "bps": 144,
             "bonus": 7,
-            "news": "Thigh injury - 75% chance of playing",
+            "news": "Hamstring injury - Unknown return date",
             "quality_rating": 57.1,
             "form_rating": 13.5,
             "live_form_rating": 77.0,
             "live_form_vs_quality": 19.9,
             "overall_rating": 70.6,
-            "current_impact_rating": 35.7,
+            "current_impact_rating": 0.0,
             "rating_driver": "Expected goals",
-            "rating_expected_minutes": 60.6,
+            "rating_expected_minutes": 0.0,
             "rating_status": "established",
             "rating_evidence_minutes": 7615.0,
             "rating_model_source": "data_led_multiseason_role_evidence"
@@ -322428,7 +322428,7 @@
   "fpl": {
     "projections": {
       "gameweek": 17,
-      "generated_at": "2026-12-23T15:45:03.903154+00:00",
+      "generated_at": "2026-12-23T17:49:39.582959+00:00",
       "model_source": "hybrid_match_context_baseline",
       "data_freshness": "live official FPL API + independent pre-match scoreline model",
       "players": [
@@ -324513,38 +324513,6 @@
           ]
         },
         {
-          "player_id": 223,
-          "name": "Jean-Philippe Mateta",
-          "web_name": "Mateta",
-          "team": "Crystal Palace",
-          "team_id": 8,
-          "position": "FWD",
-          "price": 6.4,
-          "status": "d",
-          "news": "Thigh injury - 75% chance of playing",
-          "availability": 0.75,
-          "expected_minutes": 60.6,
-          "projected_points": 4.16,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": true,
-              "difficulty": 4,
-              "expected_goals": 1.09,
-              "clean_sheet_probability": 0.089,
-              "expected_minutes": 60.6,
-              "opponent": "Arsenal",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "61 expected minutes",
-            "form 7.0",
-            "1.09 expected team goals"
-          ]
-        },
-        {
           "player_id": 415,
           "name": "Patrick Dorgu",
           "web_name": "Dorgu",
@@ -325758,38 +325726,6 @@
             "69 expected minutes",
             "form 2.4",
             "1.92 expected team goals"
-          ]
-        },
-        {
-          "player_id": 183,
-          "name": "Jack Rudoni",
-          "web_name": "Rudoni",
-          "team": "Coventry City",
-          "team_id": 7,
-          "position": "MID",
-          "price": 5.1,
-          "status": "a",
-          "news": "",
-          "availability": 1.0,
-          "expected_minutes": 73.1,
-          "projected_points": 3.88,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": true,
-              "difficulty": 3,
-              "expected_goals": 1.14,
-              "clean_sheet_probability": 0.146,
-              "expected_minutes": 73.1,
-              "opponent": "Chelsea",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "73 expected minutes",
-            "form 4.8",
-            "1.14 expected team goals"
           ]
         },
         {
@@ -328321,6 +328257,38 @@
           ]
         },
         {
+          "player_id": 183,
+          "name": "Jack Rudoni",
+          "web_name": "Rudoni",
+          "team": "Coventry City",
+          "team_id": 7,
+          "position": "MID",
+          "price": 5.1,
+          "status": "d",
+          "news": "Shoulder injury - 75% chance of playing",
+          "availability": 0.75,
+          "expected_minutes": 54.9,
+          "projected_points": 3.42,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": true,
+              "difficulty": 3,
+              "expected_goals": 1.14,
+              "clean_sheet_probability": 0.146,
+              "expected_minutes": 54.9,
+              "opponent": "Chelsea",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "55 expected minutes",
+            "form 4.8",
+            "1.14 expected team goals"
+          ]
+        },
+        {
           "player_id": 69,
           "name": "Alex Scott",
           "web_name": "Scott",
@@ -330593,38 +330561,6 @@
           ]
         },
         {
-          "player_id": 222,
-          "name": "J\u00f8rgen Strand Larsen",
-          "web_name": "Strand Larsen",
-          "team": "Crystal Palace",
-          "team_id": 8,
-          "position": "FWD",
-          "price": 5.9,
-          "status": "a",
-          "news": "",
-          "availability": 1.0,
-          "expected_minutes": 68.8,
-          "projected_points": 2.95,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": true,
-              "difficulty": 4,
-              "expected_goals": 1.09,
-              "clean_sheet_probability": 0.089,
-              "expected_minutes": 68.8,
-              "opponent": "Arsenal",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "69 expected minutes",
-            "form 1.4",
-            "1.09 expected team goals"
-          ]
-        },
-        {
           "player_id": 182,
           "name": "Aur\u00e8le Amenda",
           "web_name": "Amenda",
@@ -331969,6 +331905,38 @@
           ]
         },
         {
+          "player_id": 203,
+          "name": "Jaydee Canvot",
+          "web_name": "Canvot",
+          "team": "Crystal Palace",
+          "team_id": 8,
+          "position": "DEF",
+          "price": 4.7,
+          "status": "a",
+          "news": "",
+          "availability": 1.0,
+          "expected_minutes": 67.6,
+          "projected_points": 2.7,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": true,
+              "difficulty": 4,
+              "expected_goals": 1.09,
+              "clean_sheet_probability": 0.089,
+              "expected_minutes": 67.6,
+              "opponent": "Arsenal",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "68 expected minutes",
+            "form 1.4",
+            "1.09 expected team goals"
+          ]
+        },
+        {
           "player_id": 241,
           "name": "Dwight McNeil",
           "web_name": "McNeil",
@@ -332254,6 +332222,38 @@
             "74 expected minutes",
             "form 1.4",
             "1.17 expected team goals"
+          ]
+        },
+        {
+          "player_id": 486,
+          "name": "James McAtee",
+          "web_name": "McAtee",
+          "team": "Nott'm Forest",
+          "team_id": 18,
+          "position": "MID",
+          "price": 5.5,
+          "status": "d",
+          "news": "Hamstring injury - 75% chance of playing",
+          "availability": 0.75,
+          "expected_minutes": 54.0,
+          "projected_points": 2.56,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": false,
+              "difficulty": 3,
+              "expected_goals": 1.16,
+              "clean_sheet_probability": 0.164,
+              "expected_minutes": 54.0,
+              "opponent": "Man Utd",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "54 expected minutes",
+            "form 0.8",
+            "1.16 expected team goals"
           ]
         },
         {
@@ -332574,6 +332574,38 @@
             "59 expected minutes",
             "form 0.2",
             "1.40 expected team goals"
+          ]
+        },
+        {
+          "player_id": 222,
+          "name": "J\u00f8rgen Strand Larsen",
+          "web_name": "Strand Larsen",
+          "team": "Crystal Palace",
+          "team_id": 8,
+          "position": "FWD",
+          "price": 5.9,
+          "status": "d",
+          "news": "Ankle injury - 75% chance of playing",
+          "availability": 0.75,
+          "expected_minutes": 51.6,
+          "projected_points": 2.48,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": true,
+              "difficulty": 4,
+              "expected_goals": 1.09,
+              "clean_sheet_probability": 0.089,
+              "expected_minutes": 51.6,
+              "opponent": "Arsenal",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "52 expected minutes",
+            "form 1.4",
+            "1.09 expected team goals"
           ]
         },
         {
@@ -333025,67 +333057,35 @@
           ]
         },
         {
-          "player_id": 203,
-          "name": "Jaydee Canvot",
-          "web_name": "Canvot",
-          "team": "Crystal Palace",
-          "team_id": 8,
-          "position": "DEF",
+          "player_id": 487,
+          "name": "Nicol\u00e1s Dom\u00ednguez",
+          "web_name": "Dominguez",
+          "team": "Nott'm Forest",
+          "team_id": 18,
+          "position": "MID",
           "price": 4.7,
           "status": "d",
-          "news": "Illness - 75% chance of playing",
+          "news": "Muscular injury - 75% chance of playing",
           "availability": 0.75,
-          "expected_minutes": 50.7,
-          "projected_points": 2.29,
+          "expected_minutes": 58.3,
+          "projected_points": 2.24,
           "fixture_count": 1,
           "fixtures": [
             {
-              "was_home": true,
-              "difficulty": 4,
-              "expected_goals": 1.09,
-              "clean_sheet_probability": 0.089,
-              "expected_minutes": 50.7,
-              "opponent": "Arsenal",
+              "was_home": false,
+              "difficulty": 3,
+              "expected_goals": 1.16,
+              "clean_sheet_probability": 0.164,
+              "expected_minutes": 58.3,
+              "opponent": "Man Utd",
               "model_source": "independent_scoreline"
             }
           ],
           "drivers": [
             "1 fixture",
-            "51 expected minutes",
-            "form 1.4",
-            "1.09 expected team goals"
-          ]
-        },
-        {
-          "player_id": 643,
-          "name": "Ben Chilwell",
-          "web_name": "Chilwell",
-          "team": "Crystal Palace",
-          "team_id": 8,
-          "position": "DEF",
-          "price": 4.3,
-          "status": "d",
-          "news": "Leg injury - 75% chance of playing",
-          "availability": 0.75,
-          "expected_minutes": 46.7,
-          "projected_points": 2.23,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": true,
-              "difficulty": 4,
-              "expected_goals": 1.09,
-              "clean_sheet_probability": 0.089,
-              "expected_minutes": 46.7,
-              "opponent": "Arsenal",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "47 expected minutes",
-            "form 1.6",
-            "1.09 expected team goals"
+            "58 expected minutes",
+            "form 0.0",
+            "1.16 expected team goals"
           ]
         },
         {
@@ -333598,6 +333598,38 @@
             "25 expected minutes",
             "form 0.4",
             "1.59 expected team goals"
+          ]
+        },
+        {
+          "player_id": 204,
+          "name": "Tyrick Mitchell",
+          "web_name": "Mitchell",
+          "team": "Crystal Palace",
+          "team_id": 8,
+          "position": "DEF",
+          "price": 4.2,
+          "status": "d",
+          "news": "Knee injury - 50% chance of playing",
+          "availability": 0.5,
+          "expected_minutes": 35.6,
+          "projected_points": 1.63,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": true,
+              "difficulty": 4,
+              "expected_goals": 1.09,
+              "clean_sheet_probability": 0.089,
+              "expected_minutes": 35.6,
+              "opponent": "Arsenal",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "36 expected minutes",
+            "form 0.4",
+            "1.09 expected team goals"
           ]
         },
         {
@@ -335464,6 +335496,38 @@
           "team_id": 3,
           "position": "DEF",
           "price": 4.9,
+          "status": "a",
+          "news": "",
+          "availability": 1.0,
+          "expected_minutes": 25.0,
+          "projected_points": 1.28,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": false,
+              "difficulty": 3,
+              "expected_goals": 1.4,
+              "clean_sheet_probability": 0.221,
+              "expected_minutes": 25.0,
+              "opponent": "Spurs",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "25 expected minutes",
+            "form 0.0",
+            "1.40 expected team goals"
+          ]
+        },
+        {
+          "player_id": 65,
+          "name": "Juli\u00e1n Araujo Z\u00fa\u00f1iga",
+          "web_name": "J.Araujo",
+          "team": "Bournemouth",
+          "team_id": 3,
+          "position": "DEF",
+          "price": 4.4,
           "status": "a",
           "news": "",
           "availability": 1.0,
@@ -338145,18 +338209,18 @@
           ]
         },
         {
-          "player_id": 204,
-          "name": "Tyrick Mitchell",
-          "web_name": "Mitchell",
+          "player_id": 223,
+          "name": "Jean-Philippe Mateta",
+          "web_name": "Mateta",
           "team": "Crystal Palace",
           "team_id": 8,
-          "position": "DEF",
-          "price": 4.2,
-          "status": "d",
-          "news": "Knee injury - 25% chance of playing",
-          "availability": 0.25,
-          "expected_minutes": 17.8,
-          "projected_points": 0.84,
+          "position": "FWD",
+          "price": 6.4,
+          "status": "i",
+          "news": "Hamstring injury - Unknown return date",
+          "availability": 0.0,
+          "expected_minutes": 0.0,
+          "projected_points": 0.88,
           "fixture_count": 1,
           "fixtures": [
             {
@@ -338164,15 +338228,15 @@
               "difficulty": 4,
               "expected_goals": 1.09,
               "clean_sheet_probability": 0.089,
-              "expected_minutes": 17.8,
+              "expected_minutes": 0.0,
               "opponent": "Arsenal",
               "model_source": "independent_scoreline"
             }
           ],
           "drivers": [
             "1 fixture",
-            "18 expected minutes",
-            "form 0.4",
+            "0 expected minutes",
+            "form 7.0",
             "1.09 expected team goals"
           ]
         },
@@ -338302,6 +338366,70 @@
             "19 expected minutes",
             "form 0.0",
             "1.09 expected team goals"
+          ]
+        },
+        {
+          "player_id": 107,
+          "name": "Kaye Furo",
+          "web_name": "Furo",
+          "team": "Brentford",
+          "team_id": 4,
+          "position": "FWD",
+          "price": 4.4,
+          "status": "d",
+          "news": "Foot injury - 75% chance of playing",
+          "availability": 0.75,
+          "expected_minutes": 18.8,
+          "projected_points": 0.68,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": false,
+              "difficulty": 2,
+              "expected_goals": 1.7,
+              "clean_sheet_probability": 0.311,
+              "expected_minutes": 18.8,
+              "opponent": "Ipswich Town",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "19 expected minutes",
+            "form 0.0",
+            "1.70 expected team goals"
+          ]
+        },
+        {
+          "player_id": 363,
+          "name": "Giovanni Leoni",
+          "web_name": "Leoni",
+          "team": "Liverpool",
+          "team_id": 14,
+          "position": "DEF",
+          "price": 3.9,
+          "status": "d",
+          "news": "Knee injury - 50% chance of playing",
+          "availability": 0.5,
+          "expected_minutes": 12.5,
+          "projected_points": 0.66,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": false,
+              "difficulty": 3,
+              "expected_goals": 1.82,
+              "clean_sheet_probability": 0.226,
+              "expected_minutes": 12.5,
+              "opponent": "Hull City",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "12 expected minutes",
+            "form 0.0",
+            "1.82 expected team goals"
           ]
         },
         {
@@ -338753,6 +338881,38 @@
           ]
         },
         {
+          "player_id": 643,
+          "name": "Ben Chilwell",
+          "web_name": "Chilwell",
+          "team": "Crystal Palace",
+          "team_id": 8,
+          "position": "DEF",
+          "price": 4.3,
+          "status": "i",
+          "news": "Calf injury - Unknown return date",
+          "availability": 0.0,
+          "expected_minutes": 0.0,
+          "projected_points": 0.2,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": true,
+              "difficulty": 4,
+              "expected_goals": 1.09,
+              "clean_sheet_probability": 0.089,
+              "expected_minutes": 0.0,
+              "opponent": "Arsenal",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "0 expected minutes",
+            "form 1.6",
+            "1.09 expected team goals"
+          ]
+        },
+        {
           "player_id": 549,
           "name": "Chemsdine Talbi",
           "web_name": "Talbi",
@@ -338942,38 +339102,6 @@
             "0 expected minutes",
             "form 0.8",
             "1.17 expected team goals"
-          ]
-        },
-        {
-          "player_id": 486,
-          "name": "James McAtee",
-          "web_name": "McAtee",
-          "team": "Nott'm Forest",
-          "team_id": 18,
-          "position": "MID",
-          "price": 5.5,
-          "status": "i",
-          "news": "Hamstring injury - Expected back 2 Jan",
-          "availability": 0.0,
-          "expected_minutes": 0.0,
-          "projected_points": 0.1,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": false,
-              "difficulty": 3,
-              "expected_goals": 1.16,
-              "clean_sheet_probability": 0.164,
-              "expected_minutes": 0.0,
-              "opponent": "Man Utd",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "0 expected minutes",
-            "form 0.8",
-            "1.16 expected team goals"
           ]
         },
         {
@@ -339745,38 +339873,6 @@
           ]
         },
         {
-          "player_id": 65,
-          "name": "Juli\u00e1n Araujo Z\u00fa\u00f1iga",
-          "web_name": "J.Araujo",
-          "team": "Bournemouth",
-          "team_id": 3,
-          "position": "DEF",
-          "price": 4.4,
-          "status": "i",
-          "news": "Thigh injury - Unknown return date",
-          "availability": 0.0,
-          "expected_minutes": 0.0,
-          "projected_points": 0.0,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": false,
-              "difficulty": 3,
-              "expected_goals": 1.4,
-              "clean_sheet_probability": 0.221,
-              "expected_minutes": 0.0,
-              "opponent": "Spurs",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "0 expected minutes",
-            "form 0.0",
-            "1.40 expected team goals"
-          ]
-        },
-        {
           "player_id": 76,
           "name": "Alex T\u00f3th",
           "web_name": "T\u00f3th.A",
@@ -339978,38 +340074,6 @@
           "price": 4.3,
           "status": "i",
           "news": "Ankle injury - Unknown return date",
-          "availability": 0.0,
-          "expected_minutes": 0.0,
-          "projected_points": 0.0,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": false,
-              "difficulty": 2,
-              "expected_goals": 1.7,
-              "clean_sheet_probability": 0.311,
-              "expected_minutes": 0.0,
-              "opponent": "Ipswich Town",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "0 expected minutes",
-            "form 0.0",
-            "1.70 expected team goals"
-          ]
-        },
-        {
-          "player_id": 107,
-          "name": "Kaye Furo",
-          "web_name": "Furo",
-          "team": "Brentford",
-          "team_id": 4,
-          "position": "FWD",
-          "price": 4.4,
-          "status": "i",
-          "news": "Foot injury - Expected back 26 Dec",
           "availability": 0.0,
           "expected_minutes": 0.0,
           "projected_points": 0.0,
@@ -342561,38 +342625,6 @@
           ]
         },
         {
-          "player_id": 363,
-          "name": "Giovanni Leoni",
-          "web_name": "Leoni",
-          "team": "Liverpool",
-          "team_id": 14,
-          "position": "DEF",
-          "price": 3.9,
-          "status": "i",
-          "news": "Knee injury - Expected back 30 Dec",
-          "availability": 0.0,
-          "expected_minutes": 0.0,
-          "projected_points": 0.0,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": false,
-              "difficulty": 3,
-              "expected_goals": 1.82,
-              "clean_sheet_probability": 0.226,
-              "expected_minutes": 0.0,
-              "opponent": "Hull City",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "0 expected minutes",
-            "form 0.0",
-            "1.82 expected team goals"
-          ]
-        },
-        {
           "player_id": 365,
           "name": "Calvin Ramsay",
           "web_name": "Ramsay",
@@ -343594,38 +343626,6 @@
           "price": 5.5,
           "status": "u",
           "news": "Has joined Lille on loan for the rest of the season",
-          "availability": 0.0,
-          "expected_minutes": 0.0,
-          "projected_points": 0.0,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": false,
-              "difficulty": 3,
-              "expected_goals": 1.16,
-              "clean_sheet_probability": 0.164,
-              "expected_minutes": 0.0,
-              "opponent": "Man Utd",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "0 expected minutes",
-            "form 0.0",
-            "1.16 expected team goals"
-          ]
-        },
-        {
-          "player_id": 487,
-          "name": "Nicol\u00e1s Dom\u00ednguez",
-          "web_name": "Dominguez",
-          "team": "Nott'm Forest",
-          "team_id": 18,
-          "position": "MID",
-          "price": 4.7,
-          "status": "i",
-          "news": "Muscular injury - Expected back 30 Dec",
           "availability": 0.0,
           "expected_minutes": 0.0,
           "projected_points": 0.0,
