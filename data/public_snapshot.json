@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:00:41.718753+00:00",
+  "generated_at": "2026-12-30T18:23:29.477988+00:00",
   "model_fingerprint": "38d8e310d6f6316d0951a40c95e0f4ed51eebba2ee04dd34a0c17d27ad09a9ad",
   "calibration": {
     "model": {
@@ -8599,8 +8599,39 @@
           "has_live_odds": false,
           "value_bet_flags": [],
           "home_player_events": [],
-          "away_player_events": [],
-          "player_events_pending": true
+          "away_player_events": [
+            {
+              "name": "Stach",
+              "goals": 2,
+              "assists": 0
+            },
+            {
+              "name": "Calvert-Lewin",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "name": "Elvedi",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "name": "Justin",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "name": "Longstaff",
+              "goals": 0,
+              "assists": 2
+            },
+            {
+              "name": "Wilson",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "player_events_pending": false
         },
         {
           "event_id": "180",
@@ -8620,9 +8651,31 @@
           "made_before_kickoff": true,
           "has_live_odds": false,
           "value_bet_flags": [],
-          "home_player_events": [],
-          "away_player_events": [],
-          "player_events_pending": true
+          "home_player_events": [
+            {
+              "name": "Marmoush",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "name": "Tel",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "away_player_events": [
+            {
+              "name": "Kostoulas",
+              "goals": 1,
+              "assists": 0
+            },
+            {
+              "name": "Gro\u00df",
+              "goals": 0,
+              "assists": 1
+            }
+          ],
+          "player_events_pending": false
         },
         {
           "event_id": "174",
@@ -8644,7 +8697,7 @@
           "value_bet_flags": [],
           "home_player_events": [],
           "away_player_events": [],
-          "player_events_pending": true
+          "player_events_pending": false
         },
         {
           "event_id": "00DO-AmEt-jjX4",
@@ -12984,7 +13037,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -36411,7 +36464,76 @@
             "hit": true
           }
         ],
-        "player_calls": []
+        "player_calls": [
+          {
+            "name": "Gro\u00df",
+            "team": "Brighton",
+            "goal_probability": 0.3414463408876155,
+            "assist_probability": 0.40418148508927254,
+            "contribution_probability": 0.6076215368386335,
+            "goals": 0,
+            "assists": 1,
+            "goal_hit": false,
+            "assist_hit": true,
+            "goal_called": true,
+            "assist_called": true,
+            "contribution_called": true,
+            "is_recommended": true,
+            "contribution_hit": true,
+            "provenance": "reconstructed"
+          },
+          {
+            "name": "Kostoulas",
+            "team": "Brighton",
+            "goal_probability": 0.3872456599741375,
+            "assist_probability": 0.09993041257313262,
+            "contribution_probability": 0.4484784539788995,
+            "goals": 1,
+            "assists": 0,
+            "goal_hit": true,
+            "assist_hit": false,
+            "goal_called": true,
+            "assist_called": false,
+            "contribution_called": true,
+            "is_recommended": true,
+            "contribution_hit": true,
+            "provenance": "reconstructed"
+          },
+          {
+            "name": "Marmoush",
+            "team": "Tottenham",
+            "goal_probability": 0.3549561919089764,
+            "assist_probability": 0.1905096688481973,
+            "contribution_probability": 0.4778432741809775,
+            "goals": 1,
+            "assists": 0,
+            "goal_hit": true,
+            "assist_hit": false,
+            "goal_called": true,
+            "assist_called": false,
+            "contribution_called": true,
+            "is_recommended": true,
+            "contribution_hit": true,
+            "provenance": "reconstructed"
+          },
+          {
+            "name": "Tel",
+            "team": "Tottenham",
+            "goal_probability": 0.15777276145511787,
+            "assist_probability": 0.2004583033881615,
+            "contribution_probability": 0.3266042047611214,
+            "goals": 0,
+            "assists": 1,
+            "goal_hit": false,
+            "assist_hit": true,
+            "goal_called": false,
+            "assist_called": true,
+            "contribution_called": true,
+            "is_recommended": false,
+            "contribution_hit": true,
+            "provenance": "reconstructed"
+          }
+        ]
       },
       "actual_stats": null,
       "pre_match_value_bets": []
@@ -36462,7 +36584,7 @@
       "away_2plus_prob": 0.24276502930088675,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -36649,7 +36771,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -37259,7 +37381,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "btts_yes",
@@ -37476,7 +37598,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -37712,7 +37834,7 @@
       "away_2plus_prob": 0.4745693870735799,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -70100,7 +70222,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -73615,7 +73737,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -76887,7 +77009,7 @@
       "away_2plus_prob": 0.41987680166669455,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -77100,7 +77222,7 @@
       "away_2plus_prob": 0.2804279170685916,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -77299,7 +77421,7 @@
       "away_2plus_prob": 0.34295642757334616,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -83948,7 +84070,7 @@
       "away_2plus_prob": 0.32428539915862453,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -84757,7 +84879,7 @@
       "away_2plus_prob": 0.356887532134372,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -84986,7 +85108,7 @@
       "away_2plus_prob": 0.3854017196040885,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -85199,7 +85321,7 @@
       "away_2plus_prob": 0.32188402467554417,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -85458,7 +85580,7 @@
       "away_2plus_prob": 0.35704351793988226,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -86354,7 +86476,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -87250,7 +87372,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -87480,7 +87602,7 @@
       "away_2plus_prob": 0.4560997165834515,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -88038,7 +88160,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -88289,7 +88411,7 @@
       "away_2plus_prob": 0.5092796112315849,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -88502,7 +88624,7 @@
       "away_2plus_prob": 0.30476628298779374,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -88733,7 +88855,7 @@
         "over_2_5"
       ],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -88999,7 +89121,7 @@
       "away_2plus_prob": 0.38640753135027567,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -89857,7 +89979,7 @@
       "away_2plus_prob": 0.3991987668391299,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -90072,7 +90194,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -90338,7 +90460,7 @@
       "away_2plus_prob": 0.2186669691133787,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -91648,7 +91770,7 @@
       "away_2plus_prob": 0.5212997747658704,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -92170,7 +92292,7 @@
       "away_2plus_prob": 0.3933675992069626,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -92355,7 +92477,7 @@
       "away_2plus_prob": 0.4082497065354499,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -92542,7 +92664,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -92808,7 +92930,7 @@
       "away_2plus_prob": 0.36371221207805005,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -93346,7 +93468,7 @@
       "away_2plus_prob": 0.38457393617755775,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -93592,7 +93714,7 @@
         "home_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "home_win",
@@ -93831,7 +93953,7 @@
         "btts_yes"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -107908,7 +108030,7 @@
       "away_2plus_prob": 0.57024199142621,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -108121,7 +108243,7 @@
       "away_2plus_prob": 0.6315752844830184,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -108951,7 +109073,7 @@
       "away_2plus_prob": 0.34934368253677517,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -110132,7 +110254,7 @@
         "away_win"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "away_win",
@@ -110680,7 +110802,7 @@
       "away_2plus_prob": 0.28053166653870204,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -111286,7 +111408,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -111881,7 +112003,7 @@
         "over_2_5"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "over_2_5",
@@ -112789,7 +112911,7 @@
         "btts_no"
       ],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": {
         "market": "under_2_5",
@@ -113680,7 +113802,7 @@
       "away_2plus_prob": 0.24827628434165072,
       "value_bet_flags": [],
       "has_live_odds": true,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -113873,7 +113995,7 @@
       "away_2plus_prob": 0.27301560088110643,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -114086,7 +114208,7 @@
       "away_2plus_prob": 0.27043783079216543,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -116455,7 +116577,7 @@
       "away_2plus_prob": 0.22567969764770954,
       "value_bet_flags": [],
       "has_live_odds": false,
-      "odds_fetched_at": "2026-12-30T15:56:56.701181Z",
+      "odds_fetched_at": "2026-12-30T18:20:32.922550Z",
       "odds_is_stale": false,
       "recommended_bet": null,
       "score_grid": [
@@ -291714,8 +291836,8 @@
           "name": "Boscagli",
           "team": "Brighton",
           "position": "DEF",
-          "status": "d",
-          "chance_of_playing": 75,
+          "status": "a",
+          "chance_of_playing": 100,
           "minutes": 1125,
           "starts": 15,
           "goals": 0,
@@ -291728,15 +291850,15 @@
           "ict": 61.0,
           "bps": 286,
           "bonus": 2,
-          "news": "Unspecified injury - 75% chance of playing",
+          "news": "",
           "quality_rating": 64.6,
           "form_rating": 10.9,
           "live_form_rating": 48.2,
           "live_form_vs_quality": -16.4,
           "overall_rating": 75.5,
-          "current_impact_rating": 36.3,
+          "current_impact_rating": 64.6,
           "rating_driver": "Bonus Point System",
-          "rating_expected_minutes": 57.8,
+          "rating_expected_minutes": 77.0,
           "rating_status": "limited",
           "rating_evidence_minutes": 1924.0,
           "rating_model_source": "data_led_multiseason_role_evidence"
@@ -324936,7 +325058,7 @@
   "fpl": {
     "projections": {
       "gameweek": 19,
-      "generated_at": "2026-12-30T16:00:41.647206+00:00",
+      "generated_at": "2026-12-30T18:23:29.396262+00:00",
       "model_source": "hybrid_match_context_baseline",
       "data_freshness": "live official FPL API + independent pre-match scoreline model",
       "players": [
@@ -326829,6 +326951,38 @@
           ]
         },
         {
+          "player_id": 114,
+          "name": "Olivier Boscagli",
+          "web_name": "Boscagli",
+          "team": "Brighton",
+          "team_id": 5,
+          "position": "DEF",
+          "price": 4.5,
+          "status": "a",
+          "news": "",
+          "availability": 1.0,
+          "expected_minutes": 77.0,
+          "projected_points": 4.28,
+          "fixture_count": 1,
+          "fixtures": [
+            {
+              "was_home": true,
+              "difficulty": 2,
+              "expected_goals": 2.09,
+              "clean_sheet_probability": 0.264,
+              "expected_minutes": 77.0,
+              "opponent": "Man Utd",
+              "model_source": "independent_scoreline"
+            }
+          ],
+          "drivers": [
+            "1 fixture",
+            "77 expected minutes",
+            "form 3.3",
+            "2.09 expected team goals"
+          ]
+        },
+        {
           "player_id": 359,
           "name": "Joe Gomez",
           "web_name": "Gomez",
@@ -328074,38 +328228,6 @@
             "66 expected minutes",
             "form 3.0",
             "2.17 expected team goals"
-          ]
-        },
-        {
-          "player_id": 114,
-          "name": "Olivier Boscagli",
-          "web_name": "Boscagli",
-          "team": "Brighton",
-          "team_id": 5,
-          "position": "DEF",
-          "price": 4.5,
-          "status": "d",
-          "news": "Unspecified injury - 75% chance of playing",
-          "availability": 0.75,
-          "expected_minutes": 57.8,
-          "projected_points": 3.96,
-          "fixture_count": 1,
-          "fixtures": [
-            {
-              "was_home": true,
-              "difficulty": 2,
-              "expected_goals": 2.09,
-              "clean_sheet_probability": 0.264,
-              "expected_minutes": 57.8,
-              "opponent": "Man Utd",
-              "model_source": "independent_scoreline"
-            }
-          ],
-          "drivers": [
-            "1 fixture",
-            "58 expected minutes",
-            "form 3.3",
-            "2.09 expected team goals"
           ]
         },
         {
